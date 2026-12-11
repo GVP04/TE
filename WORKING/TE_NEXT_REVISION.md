@@ -177,3 +177,8 @@
 ## Прямая проекция пространства на выбранных парах измерений — 11.12.2026
 
 Автор согласовал для исследовательского раздела «Проекции» проекта 3.2.1 P [определение и его границу](TE_3.2.1_P.md#direct-space-projection-on-selected-pairs), а также [пример к условию сохранения результата](TE_3.2.1_P.md#midpoint-pair-example). [Обоснование](TE_3.2.1_P_CHANGES.md#justification-direct-space-projection-on-selected-pairs) · [Частичное закрытие Q-17_R](RESEARCH.md#q-17-direct-traces-result).
+
+<a id="decision-projection-construction-identity-limit"></a>
+## Граница вывода о тождестве построений — 11.12.2026
+
+Автор согласовал включение положения «[Граница вывода о тождестве построений](TE_3.2.1_P.md#projection-construction-identity-limit)» после примера с серединой пары и уточнение открытой части [Q-17_R](RESEARCH.md#q-17-direct-traces-result). [Обоснование](TE_3.2.1_P_CHANGES.md#justification-projection-construction-identity-limit) · [Задание № 3](https://github.com/GVP04/TE/issues/3).
