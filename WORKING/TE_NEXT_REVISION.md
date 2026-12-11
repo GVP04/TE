@@ -167,3 +167,8 @@
 ## Прямые проекции и однозначность восстановления следов — 11.12.2026
 
 Автор согласовал [следствие](TE_3.2.1_P.md#recovery-of-direct-traces) для «Проекций» проекта 3.2.1 P и частичное закрытие Q-17_R. [Доказательство](TE_3.2.1_P_CHANGES.md#proof-recovery-of-direct-traces) приведено в обосновании изменения. Объём результата указан в [реестре вопросов](TE_3.2.1_P.md#sec-5-1) и [исследовательской записи](RESEARCH.md#q-17-direct-traces-result).
+
+<a id="decision-equality-of-direct-projections"></a>
+## Совпадение прямых проецирований в двух построениях — 11.12.2026
+
+Автор согласовал [следствие определения прямого следа](TE_3.2.1_P.md#equality-of-direct-projections) для раздела «Проекции» проекта 3.2.1 P и уточнение открытой части [Q-17_R](RESEARCH.md#q-17-direct-traces-result). [Обоснование](TE_3.2.1_P_CHANGES.md#justification-equality-of-direct-projections).
