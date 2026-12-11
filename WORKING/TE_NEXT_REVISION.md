@@ -157,3 +157,8 @@
 ## Различимость позиций по прямым следам — 11.12.2026
 
 Автор согласовал [два абзаца о различимости позиций по прямым следам](TE_3.2.1_P.md#direct-trace-distinguishability) для раздела «Проекции» проекта 3.2.1 P. Положение размещено после определения следа, перед переходом к отображению. [Обоснование и контрпример](TE_3.2.1_P_CHANGES.md#justification-direct-trace-distinguishability).
+
+<a id="decision-direct-projection-result-preservation"></a>
+## Сохранение результата прямого проецирования — 11.12.2026
+
+Автор согласовал [третий абзац «Перехода к отображению»](TE_3.2.1_P.md#direct-projection-result-preservation) для исследовательского раздела «Проекции» проекта 3.2.1 P. [Текст до внесения](https://github.com/GVP04/TE/blob/85c340c347f4a5863ec5171b635a13cfc9021f37/WORKING/TE_3.2.1_P.md#transition-to-representation) · [Обоснование](TE_3.2.1_P_CHANGES.md#justification-direct-projection-result-preservation).
