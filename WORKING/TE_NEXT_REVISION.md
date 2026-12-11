@@ -172,3 +172,8 @@
 ## Совпадение прямых проецирований в двух построениях — 11.12.2026
 
 Автор согласовал [следствие определения прямого следа](TE_3.2.1_P.md#equality-of-direct-projections) для раздела «Проекции» проекта 3.2.1 P и уточнение открытой части [Q-17_R](RESEARCH.md#q-17-direct-traces-result). [Обоснование](TE_3.2.1_P_CHANGES.md#justification-equality-of-direct-projections).
+
+<a id="decision-direct-space-projection-on-selected-pairs"></a>
+## Прямая проекция пространства на выбранных парах измерений — 11.12.2026
+
+Автор согласовал для исследовательского раздела «Проекции» проекта 3.2.1 P [определение и его границу](TE_3.2.1_P.md#direct-space-projection-on-selected-pairs), а также [пример к условию сохранения результата](TE_3.2.1_P.md#midpoint-pair-example). [Обоснование](TE_3.2.1_P_CHANGES.md#justification-direct-space-projection-on-selected-pairs) · [Частичное закрытие Q-17_R](RESEARCH.md#q-17-direct-traces-result).
