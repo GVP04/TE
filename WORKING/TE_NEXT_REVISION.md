@@ -162,3 +162,8 @@
 ## Сохранение результата прямого проецирования — 11.12.2026
 
 Автор согласовал [третий абзац «Перехода к отображению»](TE_3.2.1_P.md#direct-projection-result-preservation) для исследовательского раздела «Проекции» проекта 3.2.1 P. [Текст до внесения](https://github.com/GVP04/TE/blob/85c340c347f4a5863ec5171b635a13cfc9021f37/WORKING/TE_3.2.1_P.md#transition-to-representation) · [Обоснование](TE_3.2.1_P_CHANGES.md#justification-direct-projection-result-preservation).
+
+<a id="decision-recovery-of-direct-traces"></a>
+## Прямые проекции и однозначность восстановления следов — 11.12.2026
+
+Автор согласовал [следствие](TE_3.2.1_P.md#recovery-of-direct-traces) для «Проекций» проекта 3.2.1 P и частичное закрытие Q-17_R. [Доказательство](TE_3.2.1_P_CHANGES.md#proof-recovery-of-direct-traces) приведено в обосновании изменения. Объём результата указан в [реестре вопросов](TE_3.2.1_P.md#sec-5-1) и [исследовательской записи](RESEARCH.md#q-17-direct-traces-result).
