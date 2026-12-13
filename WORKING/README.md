@@ -29,11 +29,15 @@
 
 ## Текущая точка продолжения
 
-[Передача по п. 11 от 13.12.2026](HANDOFF_TE_APPENDICES_2026-12-13.md) · [Решения для следующей редакции ТЕ](TE_NEXT_REVISION.md#decision-section-appendix) · [Порядок ведения приложений](../TE_TE_WORK_PROTOCOL.md#section-appendix-structure).
+[Пункты 13–15 приняты 13.12.2026](TE_NEXT_REVISION.md#decision-appendices-13-15). Все три вопроса из [передачи по п. 11](HANDOFF_TE_APPENDICES_2026-12-13.md#pending) решены. [Сборник «Проекции» 1.0](TE_NEXT_REVISION.md#decision-projections-appendix) признан приложением к разделу «Проекции». Состав и файлы выпуска сохранены. [Порядок ведения приложений](../TE_TE_WORK_PROTOCOL.md#section-appendix-structure) закреплён в профильном протоколе.
 
-В [переданном проекте 3.3.1 P](TE_3.3.1_P.md) уже есть [описание пояснительных исследований](TE_3.3.1_P.md#sec-0-1-studies) и [S-23](TE_3.3.1_P.md#unit-s-23). После его формирования Автор согласовал разграничение приложений и прикладных направлений. Эти решения зафиксированы для следующей редакции. В профильный протокол внесены правила ведения приложений, включая [контрольные суммы](../TE_TE_WORK_PROTOCOL.md#appendix-checksums).
+**Следующий этап — подготовка обновлённого проекта ТЕ.** Основа — [переданная редакция 3.3.1 P](TE_3.3.1_P.md). При подготовке учесть следующие решения из реестра.
 
-Принято [уточнение о статусе](TE_NEXT_REVISION.md#decision-appendix-status-display). В ТЕ достаточно общей формулировки, в самом приложении указание сохраняется. По [оставшимся вопросам](HANDOFF_TE_APPENDICES_2026-12-13.md#pending) рассмотреть одним пакетом отнесение сборника «Проекции» 1.0 к приложениям, остальную часть правки § 0.1 и формулировку по Q-18_R в § 5.2. [Предыдущая передача](HANDOFF_TE_3.3.1_P_2026-12-13.md).
+- В § 0.1 последовательно разместить [границы](TE_NEXT_REVISION.md#decision-scope-applied-directions), [описание приложения](TE_NEXT_REVISION.md#decision-section-appendix) и [связь приложений с ТЕ](TE_NEXT_REVISION.md#decision-appendix-references). Указание о неканоническом статусе оставить [один раз](TE_NEXT_REVISION.md#decision-appendix-status-display).
+- Учесть [§ 0.2](TE_NEXT_REVISION.md#decision-purpose-te), [название раздела](TE_NEXT_REVISION.md#decision-applied-directions-title), [реестр прикладных направлений](TE_NEXT_REVISION.md#decision-applied-directions-registry), [наименование TE-LEMS](TE_NEXT_REVISION.md#decision-te-lems-name) и [§ 5.2](TE_NEXT_REVISION.md#decision-q18-influence).
+- Уточнить [§ 0.3](TE_3.3.1_P.md#sec-0-3) по S-12. [S-23](TE_3.3.1_P.md#unit-s-23) уже входит в проект.
+
+[Предыдущая передача](HANDOFF_TE_3.3.1_P_2026-12-13.md).
 
 ## Точка продолжения после выпуска 3.3.0 C от 12.12.2026
 
