@@ -4,6 +4,15 @@
 
 **Источник фиксаций:** [рабочий контекст до разграничения документов](https://github.com/GVP04/TE/blob/72e9385b71c2c4c4a2e54654fb0bd94b704a09ee/WORKING/README.md). Текущий порядок работы — [README.md](README.md).
 
+<a id="project-3-3-2-p"></a>
+## Проектная редакция ТЕ 3.3.2 P — 13.12.2026
+
+**Решение Автора.** Сформировать [ТЕ 3.3.2 P](TE_3.3.2_P.md) на основе [ТЕ 3.3.1 P](https://github.com/GVP04/TE/blob/39a128f924d72a04d6eb959e75f31210ee90adbf/WORKING/TE_3.3.1_P.md), включить принятые изменения, обновить [§ 0.3](TE_3.3.2_P.md#sec-0-3) и передать проект группе. Действует [ТЕ 3.3.0 C](../TE_3.3.0_C.md).
+
+В проекте учтены [границы ТЕ](#decision-scope-applied-directions), [описание приложения к разделу](#decision-section-appendix), [однократное указание статуса](#decision-appendix-status-display), [направление ссылок](#decision-appendix-references) и [цель ТЕ](#decision-purpose-te). Обновлены [название раздела](#decision-applied-directions-title), [реестр прикладных направлений](#decision-applied-directions-registry), [наименование TE-LEMS](#decision-te-lems-name) и [область влияния Q-18_R](#decision-q18-influence). Текст [S-23](TE_3.3.2_P.md#unit-s-23) сохранён. [Решение о статусе сборника](#decision-projections-appendix) остаётся в реестре.
+
+[Передача контекста](HANDOFF_TE_3.3.2_P_2026-12-13.md) · [Указатель группы и задание на выдачу](https://github.com/GVP04/TE-GROUP/blob/main/README.md#te-3-3-2-p).
+
 <a id="decision-appendices-13-15"></a>
 ## Приложения к разделам ТЕ и область влияния Q-18_R. Пункты 13–15 — 13.12.2026
 

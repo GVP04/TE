@@ -29,15 +29,11 @@
 
 ## Текущая точка продолжения
 
-[Пункты 13–15 приняты 13.12.2026](TE_NEXT_REVISION.md#decision-appendices-13-15). Все три вопроса из [передачи по п. 11](HANDOFF_TE_APPENDICES_2026-12-13.md#pending) решены. [Сборник «Проекции» 1.0](TE_NEXT_REVISION.md#decision-projections-appendix) признан приложением к разделу «Проекции». Состав и файлы выпуска сохранены. [Порядок ведения приложений](../TE_TE_WORK_PROTOCOL.md#section-appendix-structure) закреплён в профильном протоколе.
+**[ТЕ 3.3.2 P от 13.12.2026](TE_3.3.2_P.md)** · [Изменения и основания](TE_3.3.2_P.md#sec-0-3) · [Решение Автора](TE_NEXT_REVISION.md#project-3-3-2-p) · [Передача по п. 11](HANDOFF_TE_3.3.2_P_2026-12-13.md).
 
-**Следующий этап — подготовка обновлённого проекта ТЕ.** Основа — [переданная редакция 3.3.1 P](TE_3.3.1_P.md). При подготовке учесть следующие решения из реестра.
+В проект внесены все согласованные изменения по приложениям и прикладным направлениям. [Предыдущий проект 3.3.1 P](https://github.com/GVP04/TE/blob/39a128f924d72a04d6eb959e75f31210ee90adbf/WORKING/TE_3.3.1_P.md) сохранён. Действует [ТЕ 3.3.0 C](../TE_3.3.0_C.md).
 
-- В § 0.1 последовательно разместить [границы](TE_NEXT_REVISION.md#decision-scope-applied-directions), [описание приложения](TE_NEXT_REVISION.md#decision-section-appendix) и [связь приложений с ТЕ](TE_NEXT_REVISION.md#decision-appendix-references). Указание о неканоническом статусе оставить [один раз](TE_NEXT_REVISION.md#decision-appendix-status-display).
-- Учесть [§ 0.2](TE_NEXT_REVISION.md#decision-purpose-te), [название раздела](TE_NEXT_REVISION.md#decision-applied-directions-title), [реестр прикладных направлений](TE_NEXT_REVISION.md#decision-applied-directions-registry), [наименование TE-LEMS](TE_NEXT_REVISION.md#decision-te-lems-name) и [§ 5.2](TE_NEXT_REVISION.md#decision-q18-influence).
-- Уточнить [§ 0.3](TE_3.3.1_P.md#sec-0-3) по S-12. [S-23](TE_3.3.1_P.md#unit-s-23) уже входит в проект.
-
-[Предыдущая передача](HANDOFF_TE_3.3.1_P_2026-12-13.md).
+[Указатель TE-GROUP](https://github.com/GVP04/TE-GROUP/blob/main/README.md#te-3-3-2-p) содержит ссылку на задание по размещению 3.3.2 P на NAS. При продолжении проверить незавершённую часть передачи по отчёту. Научные вопросы и их статусы приведены в [§ 5.1](TE_3.3.2_P.md#sec-5-1).
 
 ## Точка продолжения после выпуска 3.3.0 C от 12.12.2026
 
