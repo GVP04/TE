@@ -33,7 +33,10 @@
 
 Для следующей редакции согласованы [правило § 0.4](TE_NEXT_REVISION.md#decision-name-id-repetition), [M-04 и § 3.2](TE_NEXT_REVISION.md#decision-m04-elements), [N-06_R в §§ 2.2.2 и 4.1](TE_NEXT_REVISION.md#decision-n06-combination-primitives), [строка K-A7 в реестре дна Основания и вопрос Q-07](TE_NEXT_REVISION.md#decision-k-a7-q07-names).
 
-**[Пакет из 27 правок по § 0.4](TE_NAMES_PACKAGE_2026-12-14.md#package)** представлен для одного решения Автора. [За пределами пакета](TE_NAMES_PACKAGE_2026-12-14.md#outside) · [Точка продолжения по п. 11](TE_NAMES_PACKAGE_2026-12-14.md#next-step). Тексты 3.3.2 P и 3.3.0 C сохранены.
+**[Все 27 правок по § 0.4 утверждены одним решением](TE_NEXT_REVISION.md#decision-names-package-27)** для следующей редакции ТЕ. [Полное сравнение](TE_NAMES_PACKAGE_2026-12-14.md#package) содержит 30 вставок. Тексты 3.3.2 P и 3.3.0 C сохранены.
+
+<a id="names-next-step"></a>
+**Продолжение по п. 11 от 14.12.2026.** После [согласования пакета](TE_NEXT_REVISION.md#decision-names-package-27) остаются [вопросы, требующие содержательного разбора](TE_NAMES_PACKAGE_2026-12-14.md#outside). Первый вопрос — соотношение [примитива P3·4](TE_3.3.2_P.md#unit-p3) и [имени N-17_R·4](TE_3.3.2_P.md#names-classification). [Предложение об изъятии P3](TE_3.3.2_P.md#draft-classification) остаётся в «Черновиках». Список источников для § 0.6 пока не согласован. [Предшествующая передача](TE_NAMES_PACKAGE_2026-12-14.md#next-step) сохраняет ссылки на решения и выполненные задания.
 
 **[ТЕ 3.3.2 P от 13.12.2026](TE_3.3.2_P.md)** · [Изменения и основания](TE_3.3.2_P.md#sec-0-3) · [Решение Автора](TE_NEXT_REVISION.md#project-3-3-2-p) · [Передача по п. 11](HANDOFF_TE_3.3.2_P_2026-12-13.md).
 
