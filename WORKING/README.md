@@ -35,9 +35,11 @@
 
 Выдача ТЕ 3.3.2 P на NAS и сигнал подтверждены [отчётом № 23](https://github.com/GVP04/TE-GROUP/issues/23#issuecomment-7676604739). Научные вопросы и их статусы приведены в [§ 5.1](TE_3.3.2_P.md#sec-5-1).
 
-**[Приложение к «Проекциям» 1.1](https://github.com/GVP04/TE/blob/fac330a58f94fc0ed2c33e9d00ad86f35fab1a57/STUDIES/PROJECTIONS/README.md)** · [Идентификация внешних ресурсов](../TE_TE_WORK_PROTOCOL.md#external-resource-identification) · [Текущая передача по п. 11](HANDOFF_TE_PROJECTIONS_1.1_2026-12-13.md).
+**[Приложение к «Проекциям» 1.2 от 14.12.2026](../STUDIES/PROJECTIONS/README.md)** · [Сводный PDF](../STUDIES/PROJECTIONS/Projections_Studies.pdf) · [Идентификация внешних ресурсов](../TE_TE_WORK_PROTOCOL.md#external-resource-identification).
 
-Приложению и исследованию № 001 присвоены GUID. Редакция исследования 1.0 сохранена. При продолжении проверить [отчёт о выдаче приложения по № 24](https://github.com/GVP04/TE-GROUP/issues/24).
+Автор согласовал включение исследований [№ 002. Минимальность двухполюсного представления](../STUDIES/PROJECTIONS/002_Minimum_Centres.md) и [№ 003. Выбор поля трёхмерной свёртки](../STUDIES/PROJECTIONS/003_Field_Choice.md). Все три исследования имеют редакцию 1.0 и привязаны к ТЕ 3.3.0 C. GUID приложения и № 001 сохранены, файлы № 001 не изменены. Приложение и материалы не имеют канонического статуса.
+
+[Указатель и задание на выдачу](https://github.com/GVP04/TE-GROUP/blob/main/README.md#te-projections-studies) · [Предыдущая редакция 1.1](https://github.com/GVP04/TE/blob/fac330a58f94fc0ed2c33e9d00ad86f35fab1a57/STUDIES/PROJECTIONS/README.md) · [Отчёт № 24](https://github.com/GVP04/TE-GROUP/issues/24#issuecomment-7689244559) · [Передача контекста 1.1](HANDOFF_TE_PROJECTIONS_1.1_2026-12-13.md).
 
 ## Точка продолжения после выпуска 3.3.0 C от 12.12.2026
 
