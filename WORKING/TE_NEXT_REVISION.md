@@ -4,6 +4,17 @@
 
 **Источник фиксаций:** [рабочий контекст до разграничения документов](https://github.com/GVP04/TE/blob/72e9385b71c2c4c4a2e54654fb0bd94b704a09ee/WORKING/README.md). Текущий порядок работы — [README.md](README.md).
 
+<a id="decision-instances-package-9"></a>
+## Концепт-возможность и концепт-экземпляр. Утверждение девяти формулировок — 14.12.2026
+
+**Решение Автора.** Для следующей редакции ТЕ одним решением утверждены все тексты «Стало» в [пунктах 1–9 сопоставления от 14.12.2026](https://github.com/GVP04/TE/blob/d40985f95a3d33c1956fe2216f39284e9d12c23b/WORKING/TE_INSTANCES_REVIEW_2026-12-14.md#package). Они реализуют [принцип разграничения](#decision-possibility-instance-principle) и заменяют [прежнюю формулировку классификации](#decision-microverse-classification).
+
+**[§ 2.1. Область классификации](https://github.com/GVP04/TE/blob/d40985f95a3d33c1956fe2216f39284e9d12c23b/WORKING/TE_INSTANCES_REVIEW_2026-12-14.md#comparison-1).** Примитив «Концепт-возможность» (P3·4) сохраняется. Экземпляры образуют выделенное при задании микровселенной подмножество концептов-возможностей. Для каждого его элемента обязательны оба требования к различениям. Одного выполнения этих требований недостаточно для включения в подмножество.
+
+**[§ 0.4. Концепт-экземпляр](https://github.com/GVP04/TE/blob/d40985f95a3d33c1956fe2216f39284e9d12c23b/WORKING/TE_INSTANCES_REVIEW_2026-12-14.md#comparison-2).** Вместо N-16_R согласована запись N-25_R с сохранением исследовательского статуса. Отдельное имя «Концепт-возможность» (N-17_R) для дополнения исключается. Номера N-16 и N-17 сохраняются в истории без повторного использования.
+
+**Связанные изменения.** Приняты [три блока «Черновиков»](https://github.com/GVP04/TE/blob/d40985f95a3d33c1956fe2216f39284e9d12c23b/WORKING/TE_INSTANCES_REVIEW_2026-12-14.md#comparison-3), [итоги](https://github.com/GVP04/TE/blob/d40985f95a3d33c1956fe2216f39284e9d12c23b/WORKING/TE_INSTANCES_REVIEW_2026-12-14.md#comparison-6), [указатель § 3.1](https://github.com/GVP04/TE/blob/d40985f95a3d33c1956fe2216f39284e9d12c23b/WORKING/TE_INSTANCES_REVIEW_2026-12-14.md#comparison-7), [направление исследования единственности вхождения](https://github.com/GVP04/TE/blob/d40985f95a3d33c1956fe2216f39284e9d12c23b/WORKING/TE_INSTANCES_REVIEW_2026-12-14.md#comparison-8) и [запись § 0.3](https://github.com/GVP04/TE/blob/d40985f95a3d33c1956fe2216f39284e9d12c23b/WORKING/TE_INSTANCES_REVIEW_2026-12-14.md#comparison-9). В итогах и вопросе о вхождении применять совмещённые тексты пунктов 6 и 8, учитывающие пункты 27 и 9 [ранее утверждённого пакета](#decision-names-package-27). Состав дна сохранён. Вопрос Q-19_R·4 остаётся открытым.
+
 <a id="decision-possibility-instance-principle"></a>
 ## Концепт-возможность и концепт-экземпляр. Принцип разграничения — 14.12.2026
 
