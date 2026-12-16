@@ -4,6 +4,15 @@
 
 **Источник фиксаций:** [рабочий контекст до разграничения документов](https://github.com/GVP04/TE/blob/72e9385b71c2c4c4a2e54654fb0bd94b704a09ee/WORKING/README.md). Текущий порядок работы — [README.md](README.md).
 
+<a id="decision-transducer"></a>
+## Абстракции. Трансдуктор — 16.12.2026
+
+**Решение Автора.** Для следующей редакции ТЕ согласована формулировка определения «Трансдуктор».
+
+> **Трансдуктор** — концепт-возможность ([P3·4](https://github.com/GVP04/TE/blob/main/WORKING/TE_3.3.3_P.md#unit-p3)), состав ([N-11_RC·4](https://github.com/GVP04/TE/blob/main/WORKING/TE_3.3.3_P.md?plain=1#L1795)) которого задан концептом-перечислением ([см. N-02_RC·4](https://github.com/GVP04/TE/blob/main/WORKING/TE_3.3.3_P.md?plain=1#L1786)) Функций ([K-D28_R·4](https://github.com/GVP04/TE/blob/main/WORKING/TE_NEXT_REVISION.md#decision-k-d28)).
+>
+> Трансдуктор устанавливает проецирование между участвующими концептами в различных направлениях.
+
 <a id="decision-k-d28"></a>
 ## Абстракции. Функция (K-D28_R·4) — 16.12.2026
 
