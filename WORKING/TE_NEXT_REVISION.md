@@ -9,7 +9,7 @@
 
 **Решение Автора.** В следующей редакции ТЕ включить в [§ 2.3 «Определения»](https://github.com/GVP04/TE/blob/f9f73be63f587c2faa5142543567f5d950a39cdb/WORKING/TE_3.3.3_P.md#sec-2-3) после [K-D26_R·4](https://github.com/GVP04/TE/blob/f9f73be63f587c2faa5142543567f5d950a39cdb/WORKING/TE_3.3.3_P.md#unit-k-d26) исходную формулировку Автора со ссылками на основания. Статус — исследовательский.
 
-> **Функция** — концепт-возможность ([P3·4](https://github.com/GVP04/TE/blob/f9f73be63f587c2faa5142543567f5d950a39cdb/WORKING/TE_3.3.3_P.md#unit-p3)), в состав ([N-11_RC·4](https://github.com/GVP04/TE/blob/f9f73be63f587c2faa5142543567f5d950a39cdb/WORKING/TE_3.3.3_P.md?plain=1#L1795)) которого входят два концепта-перечисления концептов в качестве параметров — вход и выход.  
+> **Функция** — концепт-возможность ([P3·4](https://github.com/GVP04/TE/blob/f9f73be63f587c2faa5142543567f5d950a39cdb/WORKING/TE_3.3.3_P.md#unit-p3)), в состав ([N-11_RC·4](https://github.com/GVP04/TE/blob/f9f73be63f587c2faa5142543567f5d950a39cdb/WORKING/TE_3.3.3_P.md?plain=1#L1795)) которого входят два концепта-перечисления ([см. N-02_RC·4](https://github.com/GVP04/TE/blob/f9f73be63f587c2faa5142543567f5d950a39cdb/WORKING/TE_3.3.3_P.md?plain=1#L1786)) концептов в качестве параметров — вход и выход.  
 > Функция устанавливает соответствие между концептами входа и концептами выхода.
 
 [Упорядоченность перечисления (K-S02_R·4)](https://github.com/GVP04/TE/blob/f9f73be63f587c2faa5142543567f5d950a39cdb/WORKING/TE_3.3.3_P.md#unit-k-s02).
