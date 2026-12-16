@@ -20,9 +20,16 @@
 - В доказательстве [K-T8·3](TE_3.3.3_P.md#unit-k-t8) и [§ 6 «Проекций»](TE_3.3.3_P.md#folding-part-6) внесены [три согласованные правки](TE_NEXT_REVISION.md#decision-projections-field-values). Определение «Диапазона» (N-27_R·4) сохранено.
 - [Q-19_R·4](TE_3.3.3_P.md#unit-q-19-r) и [Q-21_R·4](TE_3.3.3_P.md#unit-q-21-r) открыты. [K-C24_R·4](TE_NEXT_REVISION.md#decision-quantity-postpone) отложено. Исследовательские записи и варианты в «Черновиках» не подменяют согласованные положения.
 
+<a id="delivery-28"></a>
+## Выдача группе
+
+[Первоначальная выдача № 27](https://github.com/GVP04/TE-GROUP/issues/27#issuecomment-7772845390) предшествовала трём правкам. [Обновление № 28](https://github.com/GVP04/TE-GROUP/issues/28) подтверждено по реплике TE Workspace от 16.12.2026, 14:52:51 UTC. Размер и SHA-256 файла совпали с [закреплённым исходником](https://github.com/GVP04/TE/blob/8c585005a090b851e1f3d2f0da8156e3ea735a91/WORKING/TE_3.3.3_P.md) и [указателем группы](https://github.com/GVP04/TE-GROUP/blob/main/README.md#te-3-3-3-p). Проверен один сигнал `261216145247_TE.txt` с этой контрольной суммой, статусом проекта и адресами GitHub и NAS.
+
+[TE-RUN отклонил формат отчёта](https://github.com/GVP04/TE-GROUP/issues/28#issuecomment-7774953052). Выдача проверена независимо. Повторный запуск не требуется.
+
 <a id="next-step"></a>
 ## Точка продолжения
 
-В новом чате выполнить [START](https://github.com/GVP04/TE-GROUP/blob/main/START.md) и [START_ME](../START_ME.md). [Отчёт № 27](https://github.com/GVP04/TE-GROUP/issues/27#issuecomment-7772845390) подтверждает выдачу [файла до трёх правок](https://github.com/GVP04/TE/blob/c3930e977f11b71ee29265024f848241f99dd199/WORKING/TE_3.3.3_P.md). Для исправленного файла сверить [указатель TE-GROUP](https://github.com/GVP04/TE-GROUP/blob/main/README.md#te-3-3-3-p) и статус связанного задания. Завершение выдачи требует подтверждения SHA-256 по пути NAS и одного сигнала TE в отчёте TE-RUN. Запуск производит Автор. Принятые операции не повторять.
+В новом чате выполнить [START](https://github.com/GVP04/TE-GROUP/blob/main/START.md) и [START_ME](../START_ME.md).
 
 При продолжении работы исходить из [реестра вопросов проекта](TE_3.3.3_P.md#sec-5-1). [Отложенная проверка имён и ссылок](README.md#deferred-names-and-references) не возобновлялась.
