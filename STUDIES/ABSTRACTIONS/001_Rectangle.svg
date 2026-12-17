@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 194" width="1000" height="194" role="img" aria-labelledby="ttl ds">
+  <title id="ttl">Наименьшая и наибольшая длины сторон</title>
+  <desc id="ds">У квадрата длины сторон совпадают. У прямоугольника с неравными смежными сторонами результаты различаются.</desc>
+  <rect x="0" y="0" width="1000" height="194" fill="#F1F6F7" />
+  <line x1="452" y1="22" x2="452" y2="172" stroke="#B1C7CC" stroke-width="1.5" />
+  <text x="28" y="39" fill="#16324A" font-family="IBM Plex Sans, Arial, sans-serif" font-size="24" font-weight="700">Квадрат</text>
+  <rect x="28" y="74" width="72" height="72" fill="#FCFEFE" />
+  <line x1="28" y1="74" x2="100" y2="74" stroke="#16324A" stroke-width="2" />
+  <line x1="28" y1="74" x2="28" y2="146" stroke="#16324A" stroke-width="2" />
+  <line x1="100" y1="74" x2="100" y2="146" stroke="#006D69" stroke-width="5" />
+  <line x1="28" y1="146" x2="100" y2="146" stroke="#B04318" stroke-width="5" />
+  <text x="131" y="89" fill="#006D69" font-family="IBM Plex Sans, Arial, sans-serif" font-size="19" font-weight="700">Первая Функция</text>
+  <line x1="327" y1="83" x2="399" y2="83" stroke="#006D69" stroke-width="5" />
+  <line x1="327" y1="75" x2="327" y2="91" stroke="#006D69" stroke-width="2" />
+  <line x1="399" y1="75" x2="399" y2="91" stroke="#006D69" stroke-width="2" />
+  <text x="131" y="143" fill="#B04318" font-family="IBM Plex Sans, Arial, sans-serif" font-size="19" font-weight="700">Вторая Функция</text>
+  <line x1="327" y1="137" x2="399" y2="137" stroke="#B04318" stroke-width="5" />
+  <line x1="327" y1="129" x2="327" y2="145" stroke="#B04318" stroke-width="2" />
+  <line x1="399" y1="129" x2="399" y2="145" stroke="#B04318" stroke-width="2" />
+  <text x="484" y="39" fill="#16324A" font-family="IBM Plex Sans, Arial, sans-serif" font-size="24" font-weight="700">Прямоугольник</text>
+  <rect x="484" y="74" width="124" height="72" fill="#FCFEFE" />
+  <line x1="484" y1="74" x2="608" y2="74" stroke="#16324A" stroke-width="2" />
+  <line x1="484" y1="74" x2="484" y2="146" stroke="#16324A" stroke-width="2" />
+  <line x1="608" y1="74" x2="608" y2="146" stroke="#006D69" stroke-width="5" />
+  <line x1="484" y1="146" x2="608" y2="146" stroke="#B04318" stroke-width="5" />
+  <text x="644" y="89" fill="#006D69" font-family="IBM Plex Sans, Arial, sans-serif" font-size="19" font-weight="700">Первая Функция</text>
+  <line x1="840" y1="83" x2="912" y2="83" stroke="#006D69" stroke-width="5" />
+  <line x1="840" y1="75" x2="840" y2="91" stroke="#006D69" stroke-width="2" />
+  <line x1="912" y1="75" x2="912" y2="91" stroke="#006D69" stroke-width="2" />
+  <text x="644" y="143" fill="#B04318" font-family="IBM Plex Sans, Arial, sans-serif" font-size="19" font-weight="700">Вторая Функция</text>
+  <line x1="840" y1="137" x2="964" y2="137" stroke="#B04318" stroke-width="5" />
+  <line x1="840" y1="129" x2="840" y2="145" stroke="#B04318" stroke-width="2" />
+  <line x1="964" y1="129" x2="964" y2="145" stroke="#B04318" stroke-width="2" />
+</svg>

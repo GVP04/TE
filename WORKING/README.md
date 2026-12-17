@@ -44,6 +44,11 @@
 
 Для продолжения остаётся вопрос об основании проецирования между концептами. [K-D10·1](../TE_3.3.0_C.md#unit-k-d10) относится к позициям измерений. [План пояснительного исследования о Функции](RESEARCH.md#abstractions-function-plan).
 
+<a id="abstractions-studies"></a>
+**[Приложение к «Абстракциям» 1.0 от 17.12.2026](../STUDIES/ABSTRACTIONS/README.md)** · [Сводный PDF](../STUDIES/ABSTRACTIONS/Abstractions_Studies.pdf) · [№ 001. Функция. Непрозрачность и универсальность](../STUDIES/ABSTRACTIONS/001_Function.md) · [PDF исследования](../STUDIES/ABSTRACTIONS/001_Function.pdf).
+
+Исследование 1.0 относится к [ТЕ 3.3.4 P](TE_3.3.4_P.md#level-abstractions) с учётом [согласованного изменения K-D28_R·4](TE_NEXT_REVISION.md#decision-k-d28-projection). Приложение и материал не имеют канонического статуса. [Указатель группы](https://github.com/GVP04/TE-GROUP/blob/main/README.md#te-abstractions-studies).
+
 [Вопросы § 5.1](TE_3.3.4_P.md#sec-5-1) сохраняют свои статусы. [Общая проверка имён и ссылок](#deferred-names-and-references) отложена.
 
 ## Предыдущий проект и решения, учтённые в 3.3.4 P
