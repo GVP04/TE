@@ -11,7 +11,7 @@
 
 **Рабочий список типов концептов**
 
-1. Концепт-функция. [Функция (K-D28_R·4)](TE_3.3.4_P.md#unit-k-d28) · [Решение](TE_NEXT_REVISION.md#decision-k-d28).
+1. Концепт-функция. [Функция (K-D28_R·4)](TE_3.3.4_P.md#unit-k-d28) · [Решение](TE_NEXT_REVISION.md#decision-k-d28) · [Формулировка для следующей редакции](TE_NEXT_REVISION.md#decision-k-d28-projection).
 2. [Трансдуктор (K-D29_R·4)](TE_3.3.4_P.md#unit-k-d29) · [Решение](TE_NEXT_REVISION.md#decision-transducer).
 
 [Размещение обоих определений в проекте 3.3.4 P от 17.12.2026](TE_NEXT_REVISION.md#decision-k-d28-k-d29-order).

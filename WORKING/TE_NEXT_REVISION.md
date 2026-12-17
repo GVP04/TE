@@ -4,6 +4,25 @@
 
 **Источник фиксаций:** [рабочий контекст до разграничения документов](https://github.com/GVP04/TE/blob/72e9385b71c2c4c4a2e54654fb0bd94b704a09ee/WORKING/README.md). Текущий порядок работы — [README.md](README.md).
 
+<a id="decision-k-d28-projection"></a>
+## Абстракции. Функция (K-D28_R·4). Проецирование входа на выход — 17.12.2026
+
+**Решение Автора.** В следующей редакции ТЕ заменить второе предложение [K-D28_R·4](https://github.com/GVP04/TE/blob/b3ba66c9932c86a2c6efea4e1ff9ac690b9b4fd7/WORKING/TE_3.3.4_P.md#unit-k-d28) в [§ 2.3 «Абстракций»](https://github.com/GVP04/TE/blob/b3ba66c9932c86a2c6efea4e1ff9ac690b9b4fd7/WORKING/TE_3.3.4_P.md#sec-2-3). Первое предложение, ссылки, идентификатор и исследовательский статус сохраняются.
+
+**Было** · [ТЕ 3.3.4 P](https://github.com/GVP04/TE/blob/b3ba66c9932c86a2c6efea4e1ff9ac690b9b4fd7/WORKING/TE_3.3.4_P.md#unit-k-d28)
+
+> **K-D28_R·4. Функция** — концепт-возможность ([P3·4](https://github.com/GVP04/TE/blob/b3ba66c9932c86a2c6efea4e1ff9ac690b9b4fd7/WORKING/TE_3.3.4_P.md#unit-p3)), в состав ([N-11_RC·4](https://github.com/GVP04/TE/blob/b3ba66c9932c86a2c6efea4e1ff9ac690b9b4fd7/WORKING/TE_3.3.4_P.md#unit-n-11)) которого входят два концепта-перечисления ([см. N-02_RC·4](https://github.com/GVP04/TE/blob/b3ba66c9932c86a2c6efea4e1ff9ac690b9b4fd7/WORKING/TE_3.3.4_P.md#unit-n-02)) концептов в качестве параметров — вход и выход.  
+> Функция устанавливает соответствие между концептами входа и концептами выхода.
+
+**Стало**
+
+> **K-D28_R·4. Функция** — концепт-возможность ([P3·4](https://github.com/GVP04/TE/blob/b3ba66c9932c86a2c6efea4e1ff9ac690b9b4fd7/WORKING/TE_3.3.4_P.md#unit-p3)), в состав ([N-11_RC·4](https://github.com/GVP04/TE/blob/b3ba66c9932c86a2c6efea4e1ff9ac690b9b4fd7/WORKING/TE_3.3.4_P.md#unit-n-11)) которого входят два концепта-перечисления ([см. N-02_RC·4](https://github.com/GVP04/TE/blob/b3ba66c9932c86a2c6efea4e1ff9ac690b9b4fd7/WORKING/TE_3.3.4_P.md#unit-n-02)) концептов в качестве параметров — вход и выход.  
+> Функция проецирует вход на выход в установленном ею порядке.
+
+**Обоснование.** Вторая фраза прямо указывает на проецирование входа на выход в порядке, установленном Функцией.
+
+При подготовке следующей редакции отразить замену в [§ 0.3](https://github.com/GVP04/TE/blob/b3ba66c9932c86a2c6efea4e1ff9ac690b9b4fd7/WORKING/TE_3.3.4_P.md#sec-0-3) по [S-12](../TE_3.3.0_C.md#unit-s-12). [Определение Трансдуктора (K-D29_R·4)](https://github.com/GVP04/TE/blob/b3ba66c9932c86a2c6efea4e1ff9ac690b9b4fd7/WORKING/TE_3.3.4_P.md#unit-k-d29) сохраняется.
+
 <a id="project-3-3-4-p"></a>
 ## Проектная редакция ТЕ 3.3.4 P — 17.12.2026
 

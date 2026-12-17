@@ -40,6 +40,8 @@
 <a id="delivery-29"></a>
 **Выдача группе 17.12.2026.** [Отчёт № 29](https://github.com/GVP04/TE-GROUP/issues/29#issuecomment-7797033442) подтверждает размещение файла на NAS и проверку одного сигнала TE. По реплике TE Workspace от 17.12.2026, 06:12:02 UTC размер (250624 байт) и SHA-256 совпали с [исходным файлом](https://github.com/GVP04/TE/blob/b3ba66c9932c86a2c6efea4e1ff9ac690b9b4fd7/WORKING/TE_3.3.4_P.md) и [указателем группы](https://github.com/GVP04/TE-GROUP/blob/main/README.md#te-3-3-4-p).
 
+**Для следующей редакции ТЕ — 17.12.2026.** [Согласована замена второго предложения определения «Функция» (K-D28_R·4)](TE_NEXT_REVISION.md#decision-k-d28-projection).
+
 Для продолжения остаётся вопрос об основании проецирования между концептами. [K-D10·1](../TE_3.3.0_C.md#unit-k-d10) относится к позициям измерений. [План пояснительного исследования о Функции](RESEARCH.md#abstractions-function-plan).
 
 [Вопросы § 5.1](TE_3.3.4_P.md#sec-5-1) сохраняют свои статусы. [Общая проверка имён и ссылок](#deferred-names-and-references) отложена.
