@@ -44,6 +44,8 @@
 
 Для продолжения остаётся вопрос об основании проецирования между концептами. [K-D10·1](../TE_3.3.0_C.md#unit-k-d10) относится к позициям измерений. [План пояснительного исследования о Функции](RESEARCH.md#abstractions-function-plan).
 
+**Исследование от 18.12.2026.** Автор принял за основу дальнейшего исследования [гипотезу «Связь макроуровней»](RESEARCH.md#functions-macrolevels). Решение о включении положений в § 2.7 не принималось.
+
 <a id="abstractions-studies"></a>
 **[Приложение к «Абстракциям» 1.0 от 17.12.2026](../STUDIES/ABSTRACTIONS/README.md)** · [Сводный PDF](../STUDIES/ABSTRACTIONS/Abstractions_Studies.pdf) · [№ 001. Функция. Непрозрачность и универсальность](../STUDIES/ABSTRACTIONS/001_Function.md) · [PDF исследования](../STUDIES/ABSTRACTIONS/001_Function.pdf).
 
