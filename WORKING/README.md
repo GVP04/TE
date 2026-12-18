@@ -50,6 +50,8 @@
 
 **Итоги — 18.12.2026.** Для следующей редакции ТЕ [согласовано исправление первого предложения общих «Итогов»](TE_NEXT_REVISION.md#decision-summary-self-determination). Формы допустимого применения общего принципа самоопределения отнесены к Началу.
 
+**Абстракции — 18.12.2026.** Для следующей редакции ТЕ [три определения перенесены из «Абстракций» в «Черновики»](TE_NEXT_REVISION.md#decision-abstractions-definitions-drafts) — [определение дополнительного измерения через конститутивную инвариантность](TE_NEXT_REVISION.md#unit-k-d06), [нейтральность как ортогональность](TE_NEXT_REVISION.md#unit-k-d08) и [необратимость через нулевую дельту](TE_NEXT_REVISION.md#unit-k-d09). Формулировки и область применения сохранены.
+
 <a id="abstractions-studies"></a>
 **[Приложение к «Абстракциям» 1.0 от 17.12.2026](../STUDIES/ABSTRACTIONS/README.md)** · [Сводный PDF](../STUDIES/ABSTRACTIONS/Abstractions_Studies.pdf) · [№ 001. Функция. Непрозрачность и универсальность](../STUDIES/ABSTRACTIONS/001_Function.md) · [PDF исследования](../STUDIES/ABSTRACTIONS/001_Function.pdf).
 
