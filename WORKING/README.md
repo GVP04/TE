@@ -48,6 +48,8 @@
 
 **Проекции — 18.12.2026.** Для следующей редакции ТЕ [согласованы четыре имени с каноническим статусом в § 0.4](TE_NEXT_REVISION.md#decision-projections-geometry-names) — Точка, [Прямая в измерении A](TE_NEXT_REVISION.md#decision-line-in-dimension), Ось и Система координат.
 
+**Итоги — 18.12.2026.** Для следующей редакции ТЕ [согласовано исправление первого предложения общих «Итогов»](TE_NEXT_REVISION.md#decision-summary-self-determination). Формы допустимого применения общего принципа самоопределения отнесены к Началу.
+
 <a id="abstractions-studies"></a>
 **[Приложение к «Абстракциям» 1.0 от 17.12.2026](../STUDIES/ABSTRACTIONS/README.md)** · [Сводный PDF](../STUDIES/ABSTRACTIONS/Abstractions_Studies.pdf) · [№ 001. Функция. Непрозрачность и универсальность](../STUDIES/ABSTRACTIONS/001_Function.md) · [PDF исследования](../STUDIES/ABSTRACTIONS/001_Function.pdf).
 
