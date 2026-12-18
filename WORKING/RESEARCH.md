@@ -13,6 +13,10 @@
 >
 > Проецирование между макроуровнями возможно в различных направлениях.
 
+<a id="functions-projection-definition"></a>
+
+> **Проецирование и определение.** Проецирование концепта A на концепт B посредством Функции ([K-D28_R·4](https://github.com/GVP04/TE/blob/main/WORKING/TE_NEXT_REVISION.md#decision-k-d28-projection)) само по себе не устанавливает, что A является источником определения B ([K-D12·1](https://github.com/GVP04/TE/blob/main/TE_3.3.0_C.md#unit-k-d12)).
+
 **Вопрос исследования.** Что именно сохраняется при инкапсуляции и относительно какого макроуровня?
 
 [Инкапсуляция (D4·1)](../TE_3.3.0_C.md#unit-d4) · [Макроуровень (N-07_RC·4)](https://github.com/GVP04/TE/blob/5bbed50079c16479ac5c9db77fe7b12853e75dab/WORKING/TE_3.3.4_P.md?plain=1#L1811) · [Функция (K-D28_R·4) в согласованной формулировке для следующей редакции](TE_NEXT_REVISION.md#decision-k-d28-projection) · [Трансдуктор (K-D29_R·4)](TE_3.3.4_P.md#unit-k-d29)
