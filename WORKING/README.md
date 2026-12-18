@@ -52,6 +52,8 @@
 
 **Абстракции — 18.12.2026.** Для следующей редакции ТЕ [три определения перенесены из «Абстракций» в «Черновики»](TE_NEXT_REVISION.md#decision-abstractions-definitions-drafts) — [определение дополнительного измерения через конститутивную инвариантность](TE_NEXT_REVISION.md#unit-k-d06), [нейтральность как ортогональность](TE_NEXT_REVISION.md#unit-k-d08) и [необратимость через нулевую дельту](TE_NEXT_REVISION.md#unit-k-d09). Формулировки и область применения сохранены.
 
+**Абстракции — 18.12.2026.** Для следующей редакции ТЕ [соглашение о нулевой операции исключено без замены](TE_NEXT_REVISION.md#decision-zero-operation-removal). Согласованы изменения в основаниях «Абстракций», указателе типов и реестре отклонений.
+
 <a id="abstractions-studies"></a>
 **[Приложение к «Абстракциям» 1.0 от 17.12.2026](../STUDIES/ABSTRACTIONS/README.md)** · [Сводный PDF](../STUDIES/ABSTRACTIONS/Abstractions_Studies.pdf) · [№ 001. Функция. Непрозрачность и универсальность](../STUDIES/ABSTRACTIONS/001_Function.md) · [PDF исследования](../STUDIES/ABSTRACTIONS/001_Function.pdf).
 
