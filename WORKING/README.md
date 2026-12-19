@@ -54,6 +54,8 @@
 
 **Абстракции — 18.12.2026.** Для следующей редакции ТЕ [соглашение о нулевой операции исключено без замены](TE_NEXT_REVISION.md#decision-zero-operation-removal). Согласованы изменения в основаниях «Абстракций», указателе типов и реестре отклонений.
 
+**Проекции — 19.12.2026.** [Симметрия и различимость преобразований при проецировании](RESEARCH.md#symmetry-projections-2026-12-19). По [заданию TE-MATH](https://github.com/GVP04/TE-GROUP/blob/c771dd1001f0b4a2ceac576ee39db7f6b4a8f325/EXCHANGE/TO/TE/TE-MATH_to_TE_Symmetry_2026-12-19.md) проверены условия обратимости действия на следах и оба контрольных примера. Предложение к тексту представлено Автору. Вопрос о симметрии различения остаётся открытым.
+
 <a id="abstractions-studies"></a>
 **[Приложение к «Абстракциям» 1.0 от 17.12.2026](../STUDIES/ABSTRACTIONS/README.md)** · [Сводный PDF](../STUDIES/ABSTRACTIONS/Abstractions_Studies.pdf) · [№ 001. Функция. Непрозрачность и универсальность](../STUDIES/ABSTRACTIONS/001_Function.md) · [PDF исследования](../STUDIES/ABSTRACTIONS/001_Function.pdf).
 
