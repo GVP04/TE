@@ -58,12 +58,14 @@
 
 **Абстракции — 19.12.2026.** Для следующей редакции ТЕ согласованы все 14 пунктов [переноса имени «Макроуровень» (N-21_R·4) в основную таблицу § 0.4](TE_NEXT_REVISION.md#decision-macrolevel-n21), включая [положение «Комбинация как основание абстракции» в § 2.2.2](TE_NEXT_REVISION.md#decision-combination-macrolevels). Номера и статусы N-09_RC·4, N-10_RC·4 и K-D04_RC·4 сохраняются.
 
+**Абстракции — 19.12.2026.** Для следующей редакции ТЕ [согласована формулировка имени «Изолят» (N-29_R·4)](TE_NEXT_REVISION.md#decision-isolate-n29). Пояснение сохраняется без изменений.
+
 <a id="abstractions-studies"></a>
 **[Приложение к «Абстракциям» 1.0 от 17.12.2026](../STUDIES/ABSTRACTIONS/README.md)** · [Сводный PDF](../STUDIES/ABSTRACTIONS/Abstractions_Studies.pdf) · [№ 001. Функция. Непрозрачность и универсальность](../STUDIES/ABSTRACTIONS/001_Function.md) · [PDF исследования](../STUDIES/ABSTRACTIONS/001_Function.pdf).
 
 Исследование 1.0 относится к [ТЕ 3.3.4 P](TE_3.3.4_P.md#level-abstractions) с учётом [согласованного изменения K-D28_R·4](TE_NEXT_REVISION.md#decision-k-d28-projection). Приложение и материал не имеют канонического статуса. [Указатель группы](https://github.com/GVP04/TE-GROUP/blob/main/README.md#te-abstractions-studies).
 
-**19.12.2026.** Для следующей редакции исследования № 001 [в перечень параметров Функции в § 2 добавлен Изолят](TE_NEXT_REVISION.md#decision-study-001-function-parameters) и [согласована замена второго предложения § 4 «Непрозрачность Функции»](TE_NEXT_REVISION.md#decision-study-001-function-opacity). Определение Изолята будет рассмотрено отдельно.
+**19.12.2026.** Для следующей редакции исследования № 001 [в перечень параметров Функции в § 2 добавлен Изолят](TE_NEXT_REVISION.md#decision-study-001-function-parameters) и [согласована замена второго предложения § 4 «Непрозрачность Функции»](TE_NEXT_REVISION.md#decision-study-001-function-opacity).
 
 [Вопросы § 5.1](TE_3.3.4_P.md#sec-5-1) сохраняют свои статусы. [Общая проверка имён и ссылок](#deferred-names-and-references) отложена.
 
