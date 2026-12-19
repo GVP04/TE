@@ -63,6 +63,8 @@
 
 Исследование 1.0 относится к [ТЕ 3.3.4 P](TE_3.3.4_P.md#level-abstractions) с учётом [согласованного изменения K-D28_R·4](TE_NEXT_REVISION.md#decision-k-d28-projection). Приложение и материал не имеют канонического статуса. [Указатель группы](https://github.com/GVP04/TE-GROUP/blob/main/README.md#te-abstractions-studies).
 
+**19.12.2026.** Для следующей редакции исследования № 001 [согласована замена второго предложения § 4 «Непрозрачность Функции»](TE_NEXT_REVISION.md#decision-study-001-function-opacity).
+
 [Вопросы § 5.1](TE_3.3.4_P.md#sec-5-1) сохраняют свои статусы. [Общая проверка имён и ссылок](#deferred-names-and-references) отложена.
 
 ## Предыдущий проект и решения, учтённые в 3.3.4 P
