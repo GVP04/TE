@@ -56,7 +56,7 @@
 
 **Проекции — 19.12.2026.** [Симметрия и различимость преобразований при проецировании](RESEARCH.md#symmetry-projections-2026-12-19). По [заданию TE-MATH](https://github.com/GVP04/TE-GROUP/blob/c771dd1001f0b4a2ceac576ee39db7f6b4a8f325/EXCHANGE/TO/TE/TE-MATH_to_TE_Symmetry_2026-12-19.md) проверены условия обратимости действия на следах и оба контрольных примера. Исследование остаётся вне текста ТЕ. Для следующей редакции [согласовано уточнение заголовка примера с тремя центрами](TE_NEXT_REVISION.md#decision-symmetry-three-centres). Формулировка о знаке шкалы сохраняется. Вопрос о симметрии различения остаётся открытым.
 
-**Абстракции — 19.12.2026.** Для следующей редакции ТЕ [согласована формулировка «Комбинация как основание абстракции»](TE_NEXT_REVISION.md#decision-combination-macrolevels) в § 2.2.2. Из предложений по переносу имени «Макроуровень» согласован пункт 3.
+**Абстракции — 19.12.2026.** Для следующей редакции ТЕ согласованы все 14 пунктов [переноса имени «Макроуровень» (N-21_R·4) в основную таблицу § 0.4](TE_NEXT_REVISION.md#decision-macrolevel-n21), включая [положение «Комбинация как основание абстракции» в § 2.2.2](TE_NEXT_REVISION.md#decision-combination-macrolevels). Номера и статусы N-09_RC·4, N-10_RC·4 и K-D04_RC·4 сохраняются.
 
 <a id="abstractions-studies"></a>
 **[Приложение к «Абстракциям» 1.0 от 17.12.2026](../STUDIES/ABSTRACTIONS/README.md)** · [Сводный PDF](../STUDIES/ABSTRACTIONS/Abstractions_Studies.pdf) · [№ 001. Функция. Непрозрачность и универсальность](../STUDIES/ABSTRACTIONS/001_Function.md) · [PDF исследования](../STUDIES/ABSTRACTIONS/001_Function.pdf).
