@@ -40,6 +40,9 @@
 
 [Вопрос о критерии тождества при неединичных результатах снят](TE_NEXT_REVISION.md#decision-q08-removal). Вопрос о роли пространства концепта остаётся открытым. [Реестр вопросов](TE_3.3.5_P.md#sec-5-1) · [Исследование о различимости позиций](RESEARCH.md#q-09-projection-orthogonality) · [Отложенная проверка имён и ссылок](#deferred-names-and-references).
 
+<a id="delivery-32"></a>
+**Выдача группе 20.12.2026.** [Отчёт № 32](https://github.com/GVP04/TE-GROUP/issues/32#issuecomment-7891342775) подтверждает размещение проекта 3.3.5 P и приложения к «Абстракциям» 1.1 на NAS, сохранение редакции 1.0 в архиве и проверку одного сигнала TE. По реплике TE Workspace сверены SHA-256 всех шести файлов выдачи и пяти файлов архива. [Указатель группы](https://github.com/GVP04/TE-GROUP/blob/main/README.md#te-3-3-5-p).
+
 <a id="abstractions-studies"></a>
 **[Приложение к «Абстракциям» 1.1 от 20.12.2026](../STUDIES/ABSTRACTIONS/README.md)** · [Сводный PDF](../STUDIES/ABSTRACTIONS/Abstractions_Studies.pdf) · [№ 001. Функция. Непрозрачность и универсальность · 1.1](../STUDIES/ABSTRACTIONS/001_Function.md) · [PDF исследования](../STUDIES/ABSTRACTIONS/001_Function.pdf).
 
