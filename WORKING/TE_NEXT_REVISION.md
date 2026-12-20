@@ -73,6 +73,8 @@
 
 **Границы решения.** Изменение относится к приложению без канонического статуса. Вопрос [Q-08 «Критерий тождества при неединичных результатах»](https://github.com/GVP04/TE/blob/402a79ffa73319cd4c62fd5f4e4113755ead3bc2/WORKING/TE_3.3.4_P.md#sec-5-1) остаётся открытым.
 
+*Статус Q-08 указан на момент согласования § 6. [Последующее решение о снятии Q-08](#decision-q08-removal).*
+
 [Рабочий текст и основания § 6](RESEARCH.md#abstractions-function-square-verdicts) · [Уточнение § 2](#decision-study-001-function-parameters) · [Уточнение § 4](#decision-study-001-function-opacity)
 
 <a id="decision-range-n27-canon"></a>
