@@ -13,7 +13,7 @@
 
 [Неопределённость (N-15·1)](https://github.com/GVP04/TE/blob/4df0a680b9acc14cd1c86d39abe17d31238628dd/TE_3.3.0_C.md?plain=1#L1656) · [Предмет и отношение при употреблении имени](https://github.com/GVP04/TE/blob/4df0a680b9acc14cd1c86d39abe17d31238628dd/TE_3.3.0_C.md?plain=1#L409-L413) · [Различимость позиций по прямым следам (K-C10·3)](https://github.com/GVP04/TE/blob/4df0a680b9acc14cd1c86d39abe17d31238628dd/TE_3.3.0_C.md#unit-k-c10)
 
-**Статус.** [Q-08 «Критерий тождества при неединичных результатах»](https://github.com/GVP04/TE/blob/4df0a680b9acc14cd1c86d39abe17d31238628dd/WORKING/TE_3.3.4_P.md#sec-5-1) остаётся открытым. Решение о включении положения в текст ТЕ не принималось.
+**Статус.** [Q-08 «Критерий тождества при неединичных результатах»](https://github.com/GVP04/TE/blob/4df0a680b9acc14cd1c86d39abe17d31238628dd/WORKING/TE_3.3.4_P.md#sec-5-1) [снят решением Автора от 20.12.2026](TE_NEXT_REVISION.md#decision-q08-removal). Решение о включении положения в текст ТЕ не принималось.
 
 <a id="symmetry-projections-2026-12-19"></a>
 ## Симметрия и различимость преобразований при проецировании — 19.12.2026
@@ -625,7 +625,7 @@ $$
 <a id="abstractions-function-square-verdicts"></a>
 #### Пример с квадратом для приложения к «Абстракциям» — 20.12.2026
 
-**Статус.** Автор [согласовал место и полный текст § 6](TE_NEXT_REVISION.md#decision-study-001-function-square-verdicts) для следующей редакции [исследования № 001 «Функция. Непрозрачность и универсальность»](https://github.com/GVP04/TE/blob/402a79ffa73319cd4c62fd5f4e4113755ead3bc2/STUDIES/ABSTRACTIONS/001_Function.md). Раздел следует после [§ 5 «Универсальность Функции»](https://github.com/GVP04/TE/blob/402a79ffa73319cd4c62fd5f4e4113755ead3bc2/STUDIES/ABSTRACTIONS/001_Function.md?plain=1#L87-L102), перед перечнем файлов оснований. Редакция 1.0 сохранена. [Q-08 «Критерий тождества при неединичных результатах»](#q-08-uncertainty-identity) остаётся открытым.
+**Статус.** Автор [согласовал место и полный текст § 6](TE_NEXT_REVISION.md#decision-study-001-function-square-verdicts) для следующей редакции [исследования № 001 «Функция. Непрозрачность и универсальность»](https://github.com/GVP04/TE/blob/402a79ffa73319cd4c62fd5f4e4113755ead3bc2/STUDIES/ABSTRACTIONS/001_Function.md). Раздел следует после [§ 5 «Универсальность Функции»](https://github.com/GVP04/TE/blob/402a79ffa73319cd4c62fd5f4e4113755ead3bc2/STUDIES/ABSTRACTIONS/001_Function.md?plain=1#L87-L102), перед перечнем файлов оснований. Редакция 1.0 сохранена. [Q-08 «Критерий тождества при неединичных результатах»](#q-08-uncertainty-identity) [снят решением Автора от 20.12.2026](TE_NEXT_REVISION.md#decision-q08-removal).
 
 **Основания.** Исследовательский раздел «Абстракции» проекта ТЕ 3.3.4 P — [вердикт и постановка сравнения (M-06·4, M-07·4)](https://github.com/GVP04/TE/blob/012005343bce1849a858b32fb75f96ea66913774/WORKING/TE_3.3.4_P.md#unit-m-06), [локальность вердиктов (K-D05·4)](https://github.com/GVP04/TE/blob/012005343bce1849a858b32fb75f96ea66913774/WORKING/TE_3.3.4_P.md#unit-k-d05), [критерий сравнения (K-D07·4)](https://github.com/GVP04/TE/blob/012005343bce1849a858b32fb75f96ea66913774/WORKING/TE_3.3.4_P.md#unit-k-d07). Учтены согласованные для следующей редакции [формулировка определения Функции](https://github.com/GVP04/TE/blob/012005343bce1849a858b32fb75f96ea66913774/WORKING/TE_NEXT_REVISION.md#decision-k-d28-projection) и [имя «Макроуровень»](https://github.com/GVP04/TE/blob/012005343bce1849a858b32fb75f96ea66913774/WORKING/TE_NEXT_REVISION.md#decision-macrolevel-n21).
 
