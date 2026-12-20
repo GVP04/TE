@@ -1,6 +1,6 @@
 # Пояснительные исследования к разделу «Абстракции»
 
-**Редакция приложения 1.0** · 17.12.2026 · [Сводный PDF](Abstractions_Studies.pdf)
+**Редакция приложения 1.1** · 20.12.2026 · [Сводный PDF](Abstractions_Studies.pdf)
 
 **GUID приложения** — `95b05f84-9740-4a66-a717-858e7f177957`
 
@@ -14,11 +14,11 @@
 
 **GUID материала** — `e5270baa-0d41-45fa-af31-8945172750c9`
 
-**Редакция исследования 1.0** · 17.12.2026
+**Редакция исследования 1.1** · 20.12.2026
 
-**Основание** — [ТЕ 3.3.4 P · Абстракции](https://github.com/GVP04/TE/blob/59395f944126ea263798ee47444d45f951a6bf7f/WORKING/TE_3.3.4_P.md#level-abstractions) с учётом [согласованного изменения K-D28_R·4 от 17.12.2026](https://github.com/GVP04/TE/blob/59395f944126ea263798ee47444d45f951a6bf7f/WORKING/TE_NEXT_REVISION.md#decision-k-d28-projection).
+**Основание** — [ТЕ 3.3.5 P · Абстракции](https://github.com/GVP04/TE/blob/51e3cf65b7023829c5fa7b0300aa629994b235a1/WORKING/TE_3.3.5_P.md#level-abstractions).
 
-Исследуются универсальность Функции, возможность использования Функций в качестве параметров других Функций, пределы доступности их внутреннего устройства и достаточность результатов применения для установления тождества Функций.
+Исследуются универсальность Функции, возможность использования Функций в качестве параметров других Функций, пределы доступности их внутреннего устройства и достаточность результатов применения для установления тождества Функций. В § 6 на примере сторон и вершин квадрата показана зависимость вердикта о тождестве от макроуровня сравнения.
 
 **Файлы исследования** — [Markdown](001_Function.md) · [PDF](001_Function.pdf) · [Схема к примеру](001_Rectangle.svg).
 
@@ -28,7 +28,7 @@
 
 | Файл | SHA-256 |
 |---|---|
-| [001_Function.md](001_Function.md) | `a86ddce8035dc763d7e5a54abe57cdbd975b35dce82740d8199aa8ffd88282be` |
-| [001_Function.pdf](001_Function.pdf) | `6e2f58b29be7b6efb280f209ce72a452a047d822fdc10440ac629c819e029cf8` |
+| [001_Function.md](001_Function.md) | `3a681971fdb648d95be00e3346877aaf93ed9c66904617fdc85c3332acb37ae5` |
+| [001_Function.pdf](001_Function.pdf) | `41a4dc9e1de14325f13c334e38e677ea44d68fb8b44cc69df796c3b34fd14715` |
 | [001_Rectangle.svg](001_Rectangle.svg) | `8f560a70dee23f5cf39c089eee0820459f892fbd6aedb626670e1e4d4c41f743` |
-| [Abstractions_Studies.pdf](Abstractions_Studies.pdf) | `b78c66df9a8251816dfc8456c790bb79ec58721e1a2504faf7cddab7dc89ab1d` |
+| [Abstractions_Studies.pdf](Abstractions_Studies.pdf) | `b25031b666897a168d75b6b5dcfd0576075cb51afdb4c79f24994613f26e6daa` |

@@ -40,6 +40,11 @@
 
 [Вопрос о критерии тождества при неединичных результатах снят](TE_NEXT_REVISION.md#decision-q08-removal). Вопрос о роли пространства концепта остаётся открытым. [Реестр вопросов](TE_3.3.5_P.md#sec-5-1) · [Исследование о различимости позиций](RESEARCH.md#q-09-projection-orthogonality) · [Отложенная проверка имён и ссылок](#deferred-names-and-references).
 
+<a id="abstractions-studies"></a>
+**[Приложение к «Абстракциям» 1.1 от 20.12.2026](../STUDIES/ABSTRACTIONS/README.md)** · [Сводный PDF](../STUDIES/ABSTRACTIONS/Abstractions_Studies.pdf) · [№ 001. Функция. Непрозрачность и универсальность · 1.1](../STUDIES/ABSTRACTIONS/001_Function.md) · [PDF исследования](../STUDIES/ABSTRACTIONS/001_Function.pdf).
+
+[Основание — ТЕ 3.3.5 P](TE_3.3.5_P.md#level-abstractions). В § 2 добавлен Изолят, в § 4 уточнены пределы непрозрачности на макроуровне рассмотрения. В § 6 на примере квадрата сопоставлены вердикты о тождестве сторон и вершин. Приложение и исследование не имеют канонического статуса. [Состав изменений](TE_NEXT_REVISION.md#studies-abstractions-1-1) · [Указатель группы](https://github.com/GVP04/TE-GROUP/blob/main/README.md#te-abstractions-studies).
+
 ## Предыдущий проект и решения, учтённые в 3.3.5 P
 
 <a id="project-3-3-4-p"></a>
@@ -82,8 +87,7 @@
 
 **Регламент — 20.12.2026.** Для следующей редакции ТЕ [согласовано дополнение к S-24 «Приложения к ТЕ и её прикладным направлениям»](TE_NEXT_REVISION.md#decision-s-24-main-text) об отборе материала для основного изложения и согласовании его исключения с переносом в приложение или без переноса.
 
-<a id="abstractions-studies"></a>
-**[Приложение к «Абстракциям» 1.0 от 17.12.2026](../STUDIES/ABSTRACTIONS/README.md)** · [Сводный PDF](../STUDIES/ABSTRACTIONS/Abstractions_Studies.pdf) · [№ 001. Функция. Непрозрачность и универсальность](../STUDIES/ABSTRACTIONS/001_Function.md) · [PDF исследования](../STUDIES/ABSTRACTIONS/001_Function.pdf).
+**[Приложение к «Абстракциям» 1.0 от 17.12.2026](https://github.com/GVP04/TE/blob/931d52d937c338cc1540c7f0a077d20a7694698e/STUDIES/ABSTRACTIONS/README.md)** · [Сводный PDF](https://github.com/GVP04/TE/blob/931d52d937c338cc1540c7f0a077d20a7694698e/STUDIES/ABSTRACTIONS/Abstractions_Studies.pdf) · [№ 001. Функция. Непрозрачность и универсальность](https://github.com/GVP04/TE/blob/931d52d937c338cc1540c7f0a077d20a7694698e/STUDIES/ABSTRACTIONS/001_Function.md) · [PDF исследования](https://github.com/GVP04/TE/blob/931d52d937c338cc1540c7f0a077d20a7694698e/STUDIES/ABSTRACTIONS/001_Function.pdf).
 
 Исследование 1.0 относится к [ТЕ 3.3.4 P](TE_3.3.4_P.md#level-abstractions) с учётом [согласованного изменения K-D28_R·4](TE_NEXT_REVISION.md#decision-k-d28-projection). Приложение и материал не имеют канонического статуса. [Указатель группы](https://github.com/GVP04/TE-GROUP/blob/main/README.md#te-abstractions-studies).
 

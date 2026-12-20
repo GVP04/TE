@@ -1,17 +1,17 @@
 # Функция. Непрозрачность и универсальность
 
-**Исследование № 001** · Редакция 1.0 · 17.12.2026  
+**Исследование № 001** · Редакция 1.1 · 20.12.2026  
 **Статус** — пояснительное исследование без канонического статуса.
 
 | Основание | Сведения |
 |---|---|
-| Редакция и раздел | [ТЕ 3.3.4 P · Абстракции](https://github.com/GVP04/TE/blob/59395f944126ea263798ee47444d45f951a6bf7f/WORKING/TE_3.3.4_P.md#level-abstractions) |
-| Предмет | [Функция (K-D28_R·4)](https://github.com/GVP04/TE/blob/59395f944126ea263798ee47444d45f951a6bf7f/WORKING/TE_3.3.4_P.md#unit-k-d28) с учётом [решения от 17.12.2026](https://github.com/GVP04/TE/blob/59395f944126ea263798ee47444d45f951a6bf7f/WORKING/TE_NEXT_REVISION.md#decision-k-d28-projection) |
-| Положения проекта | [P3·4](https://github.com/GVP04/TE/blob/59395f944126ea263798ee47444d45f951a6bf7f/WORKING/TE_3.3.4_P.md#unit-p3), [N-02_RC·4](https://github.com/GVP04/TE/blob/59395f944126ea263798ee47444d45f951a6bf7f/WORKING/TE_3.3.4_P.md#unit-n-02), [N-07_RC·4](https://github.com/GVP04/TE/blob/59395f944126ea263798ee47444d45f951a6bf7f/WORKING/TE_3.3.4_P.md?plain=1#L1811), [N-11_RC·4](https://github.com/GVP04/TE/blob/59395f944126ea263798ee47444d45f951a6bf7f/WORKING/TE_3.3.4_P.md#unit-n-11), [N-24_R·4](https://github.com/GVP04/TE/blob/59395f944126ea263798ee47444d45f951a6bf7f/WORKING/TE_3.3.4_P.md#names-isolated), [K-D29_R·4](https://github.com/GVP04/TE/blob/59395f944126ea263798ee47444d45f951a6bf7f/WORKING/TE_3.3.4_P.md#unit-k-d29) |
-| Положения ТЕ 3.3.0 C | [K-D02·1](https://github.com/GVP04/TE/blob/59395f944126ea263798ee47444d45f951a6bf7f/TE_3.3.0_C.md#unit-k-d02), [K-D12·1](https://github.com/GVP04/TE/blob/59395f944126ea263798ee47444d45f951a6bf7f/TE_3.3.0_C.md#unit-k-d12), [K-A6·1](https://github.com/GVP04/TE/blob/59395f944126ea263798ee47444d45f951a6bf7f/TE_3.3.0_C.md#unit-k-a6), [K-C22·3](https://github.com/GVP04/TE/blob/59395f944126ea263798ee47444d45f951a6bf7f/TE_3.3.0_C.md#unit-k-c22) |
-| Источник текста | [Согласованные материалы исследования от 17.12.2026](https://github.com/GVP04/TE/blob/59395f944126ea263798ee47444d45f951a6bf7f/WORKING/RESEARCH.md#abstractions-function-plan) |
+| Редакция и раздел | [ТЕ 3.3.5 P · Абстракции](https://github.com/GVP04/TE/blob/51e3cf65b7023829c5fa7b0300aa629994b235a1/WORKING/TE_3.3.5_P.md#level-abstractions) |
+| Предмет | [Функция (K-D28_R·4)](https://github.com/GVP04/TE/blob/51e3cf65b7023829c5fa7b0300aa629994b235a1/WORKING/TE_3.3.5_P.md#unit-k-d28) |
+| Положения проекта | [K-D30·4](https://github.com/GVP04/TE/blob/51e3cf65b7023829c5fa7b0300aa629994b235a1/WORKING/TE_3.3.5_P.md#unit-k-d30), [N-02_RC·4](https://github.com/GVP04/TE/blob/51e3cf65b7023829c5fa7b0300aa629994b235a1/WORKING/TE_3.3.5_P.md#unit-n-02), [N-21_R·4](https://github.com/GVP04/TE/blob/51e3cf65b7023829c5fa7b0300aa629994b235a1/WORKING/TE_3.3.5_P.md#unit-n-21), [N-11_RC·4](https://github.com/GVP04/TE/blob/51e3cf65b7023829c5fa7b0300aa629994b235a1/WORKING/TE_3.3.5_P.md#unit-n-11), [N-29_R·4](https://github.com/GVP04/TE/blob/51e3cf65b7023829c5fa7b0300aa629994b235a1/WORKING/TE_3.3.5_P.md#unit-n-29), [K-D29_R·4](https://github.com/GVP04/TE/blob/51e3cf65b7023829c5fa7b0300aa629994b235a1/WORKING/TE_3.3.5_P.md#unit-k-d29) |
+| Положения ТЕ 3.3.0 C | [K-D02·1](https://github.com/GVP04/TE/blob/51e3cf65b7023829c5fa7b0300aa629994b235a1/TE_3.3.0_C.md#unit-k-d02), [K-D12·1](https://github.com/GVP04/TE/blob/51e3cf65b7023829c5fa7b0300aa629994b235a1/TE_3.3.0_C.md#unit-k-d12), [K-A6·1](https://github.com/GVP04/TE/blob/51e3cf65b7023829c5fa7b0300aa629994b235a1/TE_3.3.0_C.md#unit-k-a6), [K-C22·3](https://github.com/GVP04/TE/blob/51e3cf65b7023829c5fa7b0300aa629994b235a1/TE_3.3.0_C.md#unit-k-c22) |
+| Источники текста | [Основа исследования](https://github.com/GVP04/TE/blob/51e3cf65b7023829c5fa7b0300aa629994b235a1/WORKING/RESEARCH.md#abstractions-function-plan) · [§ 2](https://github.com/GVP04/TE/blob/51e3cf65b7023829c5fa7b0300aa629994b235a1/WORKING/TE_NEXT_REVISION.md#decision-study-001-function-parameters) · [§ 4](https://github.com/GVP04/TE/blob/51e3cf65b7023829c5fa7b0300aa629994b235a1/WORKING/TE_NEXT_REVISION.md#decision-study-001-function-opacity) · [§ 6](https://github.com/GVP04/TE/blob/51e3cf65b7023829c5fa7b0300aa629994b235a1/WORKING/TE_NEXT_REVISION.md#decision-study-001-function-square-verdicts) |
 
-**[Формулировка для следующей редакции ТЕ](https://github.com/GVP04/TE/blob/59395f944126ea263798ee47444d45f951a6bf7f/WORKING/TE_NEXT_REVISION.md#decision-k-d28-projection)**
+**[Из определения Функции](https://github.com/GVP04/TE/blob/51e3cf65b7023829c5fa7b0300aa629994b235a1/WORKING/TE_3.3.5_P.md#unit-k-d28)**
 
 > Функция проецирует вход на выход в установленном ею порядке.
 
@@ -34,7 +34,7 @@
 
 Первая Функция определяет наименьшую из длин сторон, вторая — наибольшую.
 
-Пусть описанием Изолята ([N-24_R·4](https://github.com/GVP04/TE/blob/59395f944126ea263798ee47444d45f951a6bf7f/WORKING/TE_3.3.4_P.md#names-isolated)) предусмотрена доступность результатов применения этих Функций только к квадратам.
+Пусть описанием Изолята ([N-29_R·4](https://github.com/GVP04/TE/blob/51e3cf65b7023829c5fa7b0300aa629994b235a1/WORKING/TE_3.3.5_P.md#names-isolated)) предусмотрена доступность результатов применения этих Функций только к квадратам.
 
 Независимо от размеров и количества рассмотренных квадратов результаты применения обеих Функций совпадают.
 
@@ -46,11 +46,11 @@
 
 ## 2. Что может быть параметром Функции?
 
-Вход и выход Функции представляют собой концепты-перечисления концептов ([K-D28_R·4](https://github.com/GVP04/TE/blob/59395f944126ea263798ee47444d45f951a6bf7f/WORKING/TE_NEXT_REVISION.md#decision-k-d28-projection)).
+Вход и выход Функции представляют собой концепты-перечисления концептов ([K-D28_R·4](https://github.com/GVP04/TE/blob/51e3cf65b7023829c5fa7b0300aa629994b235a1/WORKING/TE_3.3.5_P.md#unit-k-d28)).
 
 В перечисление могут входить концепты, представляющие число, геометрическую фигуру, совокупность концептов.
 
-Сама Функция, Трансдуктор и макроуровень ([N-07_RC·4](https://github.com/GVP04/TE/blob/59395f944126ea263798ee47444d45f951a6bf7f/WORKING/TE_3.3.4_P.md?plain=1#L1811)), являясь концептами-возможностями, также могут входить в эти перечисления.
+Сама Функция, Трансдуктор, макроуровень ([N-21_R·4](https://github.com/GVP04/TE/blob/51e3cf65b7023829c5fa7b0300aa629994b235a1/WORKING/TE_3.3.5_P.md#unit-n-21)) и Изолят ([N-29_R·4](https://github.com/GVP04/TE/blob/51e3cf65b7023829c5fa7b0300aa629994b235a1/WORKING/TE_3.3.5_P.md#unit-n-29)) также могут входить в эти перечисления.
 
 Таким образом, Функция может быть как средством проецирования, так и предметом проецирования другой Функции.
 
@@ -68,19 +68,19 @@
 
 Такое построение позволяет описывать иерархии Функций без введения дополнительного типа концепта.
 
-*Основание примера — TE-LEMS, [LEMS-K-A4_R·6](https://github.com/GVP04/TE/blob/59395f944126ea263798ee47444d45f951a6bf7f/WORKING/RESEARCH.md#abstractions-function-choice).*
+*Основание примера — TE-LEMS, [LEMS-K-A4_R·6](https://github.com/GVP04/TE/blob/51e3cf65b7023829c5fa7b0300aa629994b235a1/WORKING/RESEARCH.md#abstractions-function-choice).*
 
 ## 4. Непрозрачность Функции
 
 Знание внутреннего устройства Функции может не требоваться для её применения.
 
-Пределы такой непрозрачности определяются описанием Изолята ([N-24_R·4](https://github.com/GVP04/TE/blob/59395f944126ea263798ee47444d45f951a6bf7f/WORKING/TE_3.3.4_P.md#names-isolated)).
+Пределы непрозрачности Функции на макроуровне рассмотрения ([N-10_RC·4](https://github.com/GVP04/TE/blob/51e3cf65b7023829c5fa7b0300aa629994b235a1/WORKING/TE_3.3.5_P.md#unit-n-10)) определяются описанием Изолята ([N-29_R·4](https://github.com/GVP04/TE/blob/51e3cf65b7023829c5fa7b0300aa629994b235a1/WORKING/TE_3.3.5_P.md#unit-n-29)).
 
 Если при одинаковых входных данных и условиях полученный результат допустим для одной из двух рассматриваемых Функций и недопустим для другой, то по этому результату Функции различимы.
 
 Совпадение результатов само по себе не устанавливает тождества Функций.
 
-Подобная граница вывода установлена в [K-C22·3](https://github.com/GVP04/TE/blob/59395f944126ea263798ee47444d45f951a6bf7f/TE_3.3.0_C.md#unit-k-c22). При указанных в нём условиях различные построения сохраняют одинаковые прямые проекции, набор конфигураций и правило восстановления прямого результата.
+Подобная граница вывода установлена в [K-C22·3](https://github.com/GVP04/TE/blob/51e3cf65b7023829c5fa7b0300aa629994b235a1/TE_3.3.0_C.md#unit-k-c22). При указанных в нём условиях различные построения сохраняют одинаковые прямые проекции, набор конфигураций и правило восстановления прямого результата.
 
 Для использования результата различие построений может оказаться несущественным. Для восстановления самого построения оно существенно.
 
@@ -101,10 +101,40 @@
 
 **Универсальность Функции состоит в независимости её общего определения от предметного содержания участвующих концептов и конкретного порядка проецирования.**
 
+## 6. Локальность вердикта о тождестве
+
+Рассмотрим квадрат ABCD. Функция ([K-D28_R·4](https://github.com/GVP04/TE/blob/51e3cf65b7023829c5fa7b0300aa629994b235a1/WORKING/TE_3.3.5_P.md#unit-k-d28)) проецирует сторону квадрата на одну из её вершин. При каждом применении допустим выбор любой из двух вершин этой стороны.
+
+На макроуровне ([N-21_R·4](https://github.com/GVP04/TE/blob/51e3cf65b7023829c5fa7b0300aa629994b235a1/WORKING/TE_3.3.5_P.md#unit-n-21)) входа различимы все четыре стороны квадрата, на макроуровне выхода — все четыре вершины.
+
+В каждой строке таблицы показаны два применения одной и той же Функции.
+
+| Стороны на входе | Вердикт о сторонах | Вершины на выходе | Вердикт о вершинах |
+|---|---|---|---|
+| AB, AD | Нетождественны | A, A | Тождественны |
+| AB, AB | Тождественны | A, B | Нетождественны |
+| AB, AB | Тождественны | A, A | Тождественны |
+| AB, CD | Нетождественны | A, C | Нетождественны |
+
+В первой строке у разных сторон AB и AD выбрана их общая вершина A. Во второй строке у одной и той же стороны AB выбраны разные вершины.
+
+**Что можно установить по выбранным вершинам?**
+
+Предположим, что известны только квадрат, правило проецирования и две полученные вершины.
+
+Если получены A и B, Функцию могли применить дважды к стороне AB или сначала к стороне AD, затем к стороне BC.
+
+Если получены A и C, стороны заведомо различны. Ни одна сторона квадрата не соединяет эти противоположные вершины. При этом для A возможны стороны AB и AD, а для C — BC и CD.
+
+**Вывод.** При одном и том же порядке проецирования возможны все четыре сочетания вердиктов. Вердикт о тождестве относится к макроуровню сравнения ([K-D05·4](https://github.com/GVP04/TE/blob/51e3cf65b7023829c5fa7b0300aa629994b235a1/WORKING/TE_3.3.5_P.md#unit-k-d05)). Сам по себе он не определяет вердикта на другом макроуровне.
+
+Пары (A, B) и (A, C) дают один и тот же вердикт о вершинах. Только для противоположных вершин правило проецирования позволяет установить различие сторон, не устанавливая каждую из них в отдельности.
+
 ## Файлы оснований
 
 | Файл | SHA-256 |
 |---|---|
-| [TE_3.3.4_P.md](https://github.com/GVP04/TE/blob/59395f944126ea263798ee47444d45f951a6bf7f/WORKING/TE_3.3.4_P.md) | `281dc8633f2903f19353604b32b4ffa047fbeca6283d2db833176a6011bd893b` |
-| [TE_3.3.0_C.md](https://github.com/GVP04/TE/blob/59395f944126ea263798ee47444d45f951a6bf7f/TE_3.3.0_C.md) | `8070a63f6541ecbdb3e77576f318fd39d3a67b77c7afee81dafada8d9e5f2d51` |
-| [TE_NEXT_REVISION.md](https://github.com/GVP04/TE/blob/59395f944126ea263798ee47444d45f951a6bf7f/WORKING/TE_NEXT_REVISION.md#decision-k-d28-projection) | `02e0e676c31bd71d5ef9df0eaeed6ef6edb5e60077fd87915eb770c72bbd80a7` |
+| [TE_3.3.5_P.md](https://github.com/GVP04/TE/blob/51e3cf65b7023829c5fa7b0300aa629994b235a1/WORKING/TE_3.3.5_P.md) | `d2dcc6e9515384d0d8ca8bc209f4b37865b9a639974432f4286fe457ba12aa72` |
+| [TE_3.3.0_C.md](https://github.com/GVP04/TE/blob/51e3cf65b7023829c5fa7b0300aa629994b235a1/TE_3.3.0_C.md) | `8070a63f6541ecbdb3e77576f318fd39d3a67b77c7afee81dafada8d9e5f2d51` |
+| [TE_NEXT_REVISION.md](https://github.com/GVP04/TE/blob/51e3cf65b7023829c5fa7b0300aa629994b235a1/WORKING/TE_NEXT_REVISION.md) | `a95d9aba7104dd8aab5569e39dc70acc1706362b817560b1e75937f7c40e0826` |
+| [RESEARCH.md](https://github.com/GVP04/TE/blob/51e3cf65b7023829c5fa7b0300aa629994b235a1/WORKING/RESEARCH.md) | `b7f50c76040322a6733f5973f2c5161838db312af8b98044ce688d5e9fce8ce4` |

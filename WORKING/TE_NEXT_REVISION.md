@@ -13,6 +13,13 @@
 
 Статус редакции — проект. Действует [ТЕ 3.3.0 C](../TE_3.3.0_C.md).
 
+<a id="studies-abstractions-1-1"></a>
+## Приложение к «Абстракциям» 1.1 — 20.12.2026
+
+В [исследовании № 001 «Функция. Непрозрачность и универсальность» редакции 1.1](../STUDIES/ABSTRACTIONS/001_Function.md) учтены [пункт 10 пакета к K-D30](RESEARCH.md#k-d30-10), [решение об Изоляте](#decision-isolate-n29), [дополнение перечня параметров в § 2](#decision-study-001-function-parameters) и [уточнение § 4](#decision-study-001-function-opacity). После § 5 включён [§ 6 «Локальность вердикта о тождестве»](#decision-study-001-function-square-verdicts).
+
+[Приложение 1.1](../STUDIES/ABSTRACTIONS/README.md) и материал не имеют канонического статуса. Основание — [проект ТЕ 3.3.5 P](TE_3.3.5_P.md). [Редакция 1.0](https://github.com/GVP04/TE/blob/931d52d937c338cc1540c7f0a077d20a7694698e/STUDIES/ABSTRACTIONS/README.md) сохранена в истории.
+
 <a id="decision-s-24-main-text"></a>
 ## S-24. Отбор материала для основного изложения — 20.12.2026
 
