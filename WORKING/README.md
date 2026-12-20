@@ -66,6 +66,8 @@
 
 **Исследование — 20.12.2026.** По [Q-09 «Роль пространства концепта»](TE_3.3.4_P.md#sec-5-1) согласована [формулировка о различимости позиций при проецировании](RESEARCH.md#q-09-projection-orthogonality). Вопрос остаётся открытым.
 
+**Абстракции — 20.12.2026.** Для следующей редакции ТЕ [принято каноническое определение «Концепт-возможность» (K-D30·4) вместо примитива P3](TE_NEXT_REVISION.md#decision-k-d30). [Зависимые изменения](RESEARCH.md#k-d30-dependencies) подготовлены для согласования. Классификация экземпляров сохранена.
+
 <a id="abstractions-studies"></a>
 **[Приложение к «Абстракциям» 1.0 от 17.12.2026](../STUDIES/ABSTRACTIONS/README.md)** · [Сводный PDF](../STUDIES/ABSTRACTIONS/Abstractions_Studies.pdf) · [№ 001. Функция. Непрозрачность и универсальность](../STUDIES/ABSTRACTIONS/001_Function.md) · [PDF исследования](../STUDIES/ABSTRACTIONS/001_Function.pdf).
 
