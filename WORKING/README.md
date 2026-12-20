@@ -60,6 +60,8 @@
 
 **Абстракции — 19.12.2026.** Для следующей редакции ТЕ [согласована формулировка имени «Изолят» (N-29_R·4)](TE_NEXT_REVISION.md#decision-isolate-n29). Пояснение сохраняется без изменений.
 
+**Абстракции — 20.12.2026.** Для следующей редакции ТЕ [установлен канонический статус имени «Диапазон» (N-27·4)](TE_NEXT_REVISION.md#decision-range-n27-canon). Формулировка имени сохранена. K-D26_R·4 и K-D27_R·4 остаются исследовательскими.
+
 <a id="abstractions-studies"></a>
 **[Приложение к «Абстракциям» 1.0 от 17.12.2026](../STUDIES/ABSTRACTIONS/README.md)** · [Сводный PDF](../STUDIES/ABSTRACTIONS/Abstractions_Studies.pdf) · [№ 001. Функция. Непрозрачность и универсальность](../STUDIES/ABSTRACTIONS/001_Function.md) · [PDF исследования](../STUDIES/ABSTRACTIONS/001_Function.pdf).
 
