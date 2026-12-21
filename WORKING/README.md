@@ -33,6 +33,8 @@
 
 ## Текущая точка продолжения
 
+**21.12.2026. [План доработки и развития ТЕ](RESEARCH.md#development-plan-2026-12-21) согласован.** Начата [ревизия построения абстракций](RESEARCH.md#development-1-1). [Первая проверка и продолжение](RESEARCH.md#audit-quantity-range-2026-12-21) · [Очередность восьми работ](RESEARCH.md#development-sequence-2026-12-21).
+
 <a id="project-3-3-5-p"></a>
 **[ТЕ 3.3.5 P от 20.12.2026](TE_3.3.5_P.md)** · [Изменения и основания](TE_3.3.5_P.md#sec-0-3) · [Решение Автора](TE_NEXT_REVISION.md#project-3-3-5-p) · [Пакет из 11 пунктов](RESEARCH.md#k-d30-dependencies).
 
