@@ -33,6 +33,11 @@
 
 ## Текущая точка продолжения
 
+<a id="continuation-km4-2026-12-22"></a>
+### 22.12.2026. Проекции. Метод общей проекции
+
+В [исследовательский блок «Проекций»](https://github.com/GVP04/TE/blob/working-q18-removal/WORKING/TE_3.3.5_P.md#unit-k-m4) после пояснения «Совпадение проекций» включён метод общей проекции (K-M4_R·3). [Решение Автора, формулировка и обоснование](TE_NEXT_REVISION.md#decision-km4-common-projection).
+
 <a id="continuation-ka1-2026-12-22"></a>
 ### 22.12.2026. [Пункт 1.2. Дополнительное измерение](RESEARCH.md#development-1-2)
 
