@@ -38,7 +38,9 @@
 
 По указанию Автора [вопрос о построении конкретных абстракций и проверке применимости положений (Q-18_R·4) исключён из рабочего текста](https://github.com/GVP04/TE/blob/working-q18-removal/WORKING/TE_3.3.5_P.md#sec-5-1). [Решение и полное сопоставление для следующей редакции](TE_NEXT_REVISION.md#decision-q18-removal) · [Изменения в § 0.3](https://github.com/GVP04/TE/blob/working-q18-removal/WORKING/TE_3.3.5_P.md#sec-0-3).
 
-[Пункт 1.1 исследовательского плана](RESEARCH.md#development-1-1) сохраняется. Действует [ТЕ 3.3.0 C](../TE_CURRENT.md). [Проект 3.3.5 P, переданный группе](https://github.com/GVP04/TE/blob/f8eaab212f87e0e2eb83c93d1536a0ec8bd794d3/WORKING/TE_3.3.5_P.md), сохранён без изменений.
+**Следующий пункт — [1.2 «Дополнительное измерение»](RESEARCH.md#development-1-2).**
+
+Действует [ТЕ 3.3.0 C](../TE_CURRENT.md). [Проект 3.3.5 P, переданный группе](https://github.com/GVP04/TE/blob/f8eaab212f87e0e2eb83c93d1536a0ec8bd794d3/WORKING/TE_3.3.5_P.md), сохранён без изменений.
 
 ### Предыдущие этапы работы
 
