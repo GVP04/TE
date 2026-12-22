@@ -33,16 +33,21 @@
 
 ## Текущая точка продолжения
 
-<a id="continuation-q18-removal-2026-12-22"></a>
-### 22.12.2026. Исключение вопроса о построении конкретных абстракций
+<a id="continuation-ka1-2026-12-22"></a>
+### 22.12.2026. [Пункт 1.2. Дополнительное измерение](RESEARCH.md#development-1-2)
 
-По указанию Автора [вопрос о построении конкретных абстракций и проверке применимости положений (Q-18_R·4) исключён из рабочего текста](https://github.com/GVP04/TE/blob/working-q18-removal/WORKING/TE_3.3.5_P.md#sec-5-1). [Решение и полное сопоставление для следующей редакции](TE_NEXT_REVISION.md#decision-q18-removal) · [Изменения в § 0.3](https://github.com/GVP04/TE/blob/working-q18-removal/WORKING/TE_3.3.5_P.md#sec-0-3).
+В [рабочем тексте](https://github.com/GVP04/TE/blob/working-q18-removal/WORKING/TE_3.3.5_P.md#unit-k-a1) уточнён первый пункт примечания к определённости операции (K-A1·4). [Решение Автора и сопоставление](TE_NEXT_REVISION.md#decision-ka1-position).
 
-**Следующий пункт — [1.2 «Дополнительное измерение»](RESEARCH.md#development-1-2).**
+**Далее по [плану исследования](RESEARCH.md#abstractions-additional-dimension-plan)** — на конкретном примере проверить, при каких условиях введённого измерения достаточно для определённости операции.
 
 Действует [ТЕ 3.3.0 C](../TE_CURRENT.md). [Проект 3.3.5 P, переданный группе](https://github.com/GVP04/TE/blob/f8eaab212f87e0e2eb83c93d1536a0ec8bd794d3/WORKING/TE_3.3.5_P.md), сохранён без изменений.
 
 ### Предыдущие этапы работы
+
+<a id="continuation-q18-removal-2026-12-22"></a>
+#### 22.12.2026. Исключение вопроса о построении конкретных абстракций
+
+По указанию Автора [вопрос о построении конкретных абстракций и проверке применимости положений (Q-18_R·4) исключён из рабочего текста](https://github.com/GVP04/TE/blob/working-q18-removal/WORKING/TE_3.3.5_P.md#sec-5-1). [Решение и полное сопоставление для следующей редакции](TE_NEXT_REVISION.md#decision-q18-removal) · [Изменения в § 0.3](https://github.com/GVP04/TE/blob/working-q18-removal/WORKING/TE_3.3.5_P.md#sec-0-3).
 
 <a id="continuation-q18-2026-12-22"></a>
 #### 22.12.2026. Обсуждение до указания об исключении вопроса
