@@ -33,21 +33,30 @@
 
 ## Текущая точка продолжения
 
-<a id="continuation-km4-2026-12-22"></a>
-### 22.12.2026. Проекции. Метод общей проекции
+<a id="continuation-acceptance-2026-12-22"></a>
+### 22.12.2026. Приёмка результатов и выбор направления исследования
 
-В [исследовательский блок «Проекций»](https://github.com/GVP04/TE/blob/working-q18-removal/WORKING/TE_3.3.5_P.md#unit-k-m4) после пояснения «Совпадение проекций» включён метод общей проекции (K-M4_R·3). [Решение Автора, формулировка и обоснование](TE_NEXT_REVISION.md#decision-km4-common-projection).
+[Согласовано рассмотрение связи как самостоятельного метода научного поиска](TE_NEXT_REVISION.md#decision-acceptance-research-direction). [Предварительный разбор и границы вывода](RESEARCH.md#acceptance-research-direction).
 
-<a id="continuation-ka1-2026-12-22"></a>
-### 22.12.2026. [Пункт 1.2. Дополнительное измерение](RESEARCH.md#development-1-2)
+**К обсуждению.** Какая проверка позволит различить возможные причины расхождения с исходными условиями модели?
 
-В [рабочем тексте](https://github.com/GVP04/TE/blob/working-q18-removal/WORKING/TE_3.3.5_P.md#unit-k-a1) уточнён первый пункт примечания к определённости операции (K-A1·4). [Решение Автора и сопоставление](TE_NEXT_REVISION.md#decision-ka1-position).
-
-**Далее по [плану исследования](RESEARCH.md#abstractions-additional-dimension-plan)** — на конкретном примере проверить, при каких условиях введённого измерения достаточно для определённости операции.
+[Пункт 1.2 «Дополнительное измерение»](RESEARCH.md#development-1-2) остаётся открытым. Подготовка [материала приложения](RESEARCH.md#abstractions-additional-dimension-plan) отложена до появления подходящих результатов в ТЕ или прикладных направлениях.
 
 Действует [ТЕ 3.3.0 C](../TE_CURRENT.md). [Проект 3.3.5 P, переданный группе](https://github.com/GVP04/TE/blob/f8eaab212f87e0e2eb83c93d1536a0ec8bd794d3/WORKING/TE_3.3.5_P.md), сохранён без изменений.
 
 ### Предыдущие этапы работы
+
+<a id="continuation-km4-2026-12-22"></a>
+#### 22.12.2026. Проекции. Метод общей проекции
+
+В [исследовательский блок «Проекций»](https://github.com/GVP04/TE/blob/working-q18-removal/WORKING/TE_3.3.5_P.md#unit-k-m4) после пояснения «Совпадение проекций» включён метод общей проекции (K-M4_R·3). [Решение Автора, формулировка и обоснование](TE_NEXT_REVISION.md#decision-km4-common-projection).
+
+<a id="continuation-ka1-2026-12-22"></a>
+#### 22.12.2026. [Пункт 1.2. Дополнительное измерение](RESEARCH.md#development-1-2)
+
+В [рабочем тексте](https://github.com/GVP04/TE/blob/working-q18-removal/WORKING/TE_3.3.5_P.md#unit-k-a1) уточнён первый пункт примечания к определённости операции (K-A1·4). [Решение Автора и сопоставление](TE_NEXT_REVISION.md#decision-ka1-position).
+
+**Далее по [плану исследования](RESEARCH.md#abstractions-additional-dimension-plan)** — на конкретном примере проверить, при каких условиях введённого измерения достаточно для определённости операции.
 
 <a id="continuation-q18-removal-2026-12-22"></a>
 #### 22.12.2026. Исключение вопроса о построении конкретных абстракций
