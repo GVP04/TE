@@ -9,7 +9,7 @@
 | [TE_CURRENT.md](../TE_CURRENT.md) | Указатель действующей редакции и статусов |
 | [ТЕ 3.3.6 P](https://github.com/GVP04/TE/blob/a8065713a805527d902ab5400ea669552de826b3/WORKING/TE_3.3.6_P.md) | Проектная редакция от 23.12.2026, переданная группе |
 | [ТЕ 3.3.5 P](TE_3.3.5_P.md) | Предыдущий проект от 20.12.2026 |
-| [Передача по п. 11 в ходе пункта 1.3](HANDOFF_TE_INSTANCES_2026-12-23.md) | Текущая точка продолжения после канонизации условий проверки состава и единственности вхождения |
+| [Передача по п. 11 в ходе пункта 1.3](HANDOFF_TE_INSTANCES_2026-12-23.md) | Состояние до завершения пункта 1.3. [Текущая точка продолжения](#continuation-concept-space-2026-12-23) |
 | [Передача по п. 11 после ТЕ 3.3.6 P](HANDOFF_TE_3.3.6_P_2026-12-23.md) | Выдача проекта группе и начало пункта 1.3 |
 | [ТЕ 3.3.4 P](TE_3.3.4_P.md) | Проект от 17.12.2026 |
 | [ТЕ 3.3.3 P](TE_3.3.3_P.md) | Проект от 16.12.2026 |
@@ -36,16 +36,21 @@
 
 ## Текущая точка продолжения
 
-<a id="continuation-macrolevels-2026-12-23"></a>
-### 23.12.2026. Пункт 1.3 «Макроуровни, состав и экземпляры»
+<a id="continuation-concept-space-2026-12-23"></a>
+### 23.12.2026. Пункт 1.4 «Пространство концепта и влияние»
 
-Продолжить [пункт 1.3](RESEARCH.md#development-1-3) с проверки различимости одного экземпляра в двух составах и разных экземпляров с одинаковым содержанием в доступных проекциях. Отдельно проверить наличие и единственность пути в иерархии. [Вопрос о единственности вхождения при абстрактном моделировании реальных процессов (Q-19_R·4)](https://github.com/GVP04/TE/blob/1de10326e7dd12ce1c099a0ad946a468265d603e/WORKING/TE_3.3.6_P.md#unit-q-19-r) открыт. [Передача по п. 11](HANDOFF_TE_INSTANCES_2026-12-23.md).
+Продолжить [пункт 1.4](RESEARCH.md#development-1-4) с [вопроса о роли пространства концепта (Q-09·4)](RESEARCH.md#q-09-projection-orthogonality). Различить прямое проецирование, влияние посредством Функции и транзитное влияние. Далее сопоставить [макроуровни](RESEARCH.md#functions-macrolevels) и проверить [предложение TE-LEMS № 7 о Функциях моделирования](https://github.com/GVP04/TE/issues/7).
 
-[Подпункт «Проверка состава и единственности вхождения экземпляров»](https://github.com/GVP04/TE/blob/working-instance-composition/WORKING/TE_3.3.6_P.md#instance-composition-check) имеет [канонический статус](TE_NEXT_REVISION.md#decision-instance-composition-check-canon). [Согласованная формулировка](TE_NEXT_REVISION.md#decision-instance-composition-check) сохранена. [Запись в § 0.3](https://github.com/GVP04/TE/blob/working-instance-composition/WORKING/TE_3.3.6_P.md#sec-0-3). Переданный группе [проект 3.3.6 P](https://github.com/GVP04/TE/blob/e31f8057f675c83979d29a6fa7b33e5a5697c3fc/WORKING/TE_3.3.6_P.md) сохранён без изменений.
-
-Действует [ТЕ 3.3.0 C](../TE_CURRENT.md). Рабочие изменения после выдачи проекта 3.3.6 P находятся в ветке [working-instance-composition](https://github.com/GVP04/TE/blob/working-instance-composition/WORKING/TE_3.3.6_P.md#instance-composition-check). [Проект 3.3.5 P, переданный группе](https://github.com/GVP04/TE/blob/f8eaab212f87e0e2eb83c93d1536a0ec8bd794d3/WORKING/TE_3.3.5_P.md), сохранён без изменений.
+Действует [ТЕ 3.3.0 C](../TE_CURRENT.md). Рабочие изменения после выдачи проекта 3.3.6 P находятся в ветке [working-instance-composition](https://github.com/GVP04/TE/blob/working-instance-composition/WORKING/TE_3.3.6_P.md#instance-composition-check). [Проект 3.3.6 P, переданный группе](https://github.com/GVP04/TE/blob/e31f8057f675c83979d29a6fa7b33e5a5697c3fc/WORKING/TE_3.3.6_P.md) сохранён без изменений. [Предыдущий проект 3.3.5 P](https://github.com/GVP04/TE/blob/f8eaab212f87e0e2eb83c93d1536a0ec8bd794d3/WORKING/TE_3.3.5_P.md), сохранён без изменений.
 
 ### Предыдущие этапы работы
+
+<a id="continuation-macrolevels-2026-12-23"></a>
+#### 23.12.2026. Пункт 1.3 «Макроуровни, состав и экземпляры» завершён
+
+[Вопрос «Единственность вхождения при абстрактном моделировании реальных процессов» (Q-19_R·4)](TE_NEXT_REVISION.md#decision-q19-removal) снят за утратой необходимости. [Итог проверки и история исследования](RESEARCH.md#development-1-3) · [Передача по п. 11 до завершения пункта](HANDOFF_TE_INSTANCES_2026-12-23.md).
+
+[Подпункт «Проверка состава и единственности вхождения экземпляров»](https://github.com/GVP04/TE/blob/working-instance-composition/WORKING/TE_3.3.6_P.md#instance-composition-check) имеет [канонический статус](TE_NEXT_REVISION.md#decision-instance-composition-check-canon). [Согласованная формулировка](TE_NEXT_REVISION.md#decision-instance-composition-check) сохранена. [Запись в § 0.3](https://github.com/GVP04/TE/blob/working-instance-composition/WORKING/TE_3.3.6_P.md#sec-0-3).
 
 <a id="project-3-3-6-p"></a>
 #### 23.12.2026. Проект ТЕ 3.3.6 P
