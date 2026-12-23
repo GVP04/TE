@@ -42,6 +42,11 @@
 
 ### Предыдущие этапы работы
 
+<a id="continuation-s24-appendix-2026-12-23"></a>
+#### 23.12.2026. Приложения и реестр вопросов
+
+[Решение Автора и сопоставление текстов](TE_NEXT_REVISION.md#decision-s24-appendix-questions-2026-12-23) · [Рабочий текст правила о приложениях](https://github.com/GVP04/TE/blob/working-q18-removal/WORKING/TE_3.3.5_P.md#unit-s-24) · [Реестр вопросов](https://github.com/GVP04/TE/blob/working-q18-removal/WORKING/TE_3.3.5_P.md#sec-5-1) · [Профильный протокол ТЕ](../TE_TE_WORK_PROTOCOL.md#appendix-ideas). Классификация приложений отложена до накопления статистики.
+
 <a id="continuation-additional-dimension-2026-12-23"></a>
 #### 23.12.2026. Пункт 1.2 «Дополнительное измерение»
 
