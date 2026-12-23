@@ -4,6 +4,24 @@
 
 **Источник фиксаций:** [рабочий контекст до разграничения документов](https://github.com/GVP04/TE/blob/72e9385b71c2c4c4a2e54654fb0bd94b704a09ee/WORKING/README.md). Текущий порядок работы — [README.md](README.md).
 
+<a id="decision-instance-composition-check-canon"></a>
+## Абстракции. Канонический статус подпункта «Проверка состава и единственности вхождения экземпляров» — 23.12.2026
+
+**Решение Автора.** Установить канонический статус [подпункта целиком](https://github.com/GVP04/TE/blob/working-instance-composition/WORKING/TE_3.3.6_P.md#instance-composition-check). [Согласованный текст и место](#decision-instance-composition-check) сохраняются. Настоящее решение заменяет указание об исследовательском статусе в первоначальной записи.
+
+**Было** — [исследовательский статус](https://github.com/GVP04/TE/blob/ce3acfa22923ae6dd885151e7a2cc1eccb6ea48d/WORKING/TE_3.3.6_P.md#sec-0-3).
+
+**Стало** — [канонический статус обоих условий проверки](https://github.com/GVP04/TE/blob/working-instance-composition/WORKING/TE_3.3.6_P.md#instance-composition-check).
+
+**Обоснование по [S-07 «Честность статусов»](https://github.com/GVP04/TE/blob/59bbdeae8ef433264781c2d322f547dbb6dd2bc5/TE_3.3.0_C.md#unit-s-07).** Условия позволяют выявить разные ошибки учёта в одной и той же иерархии.
+
+1. Первое условие позволяет выявить в [составе (N-11_RC·4)](https://github.com/GVP04/TE/blob/ce3acfa22923ae6dd885151e7a2cc1eccb6ea48d/WORKING/TE_3.3.6_P.md#unit-n-11) экземпляра концепт, который в данной микровселенной не выделен как [концепт-экземпляр (N-25_R·4)](https://github.com/GVP04/TE/blob/ce3acfa22923ae6dd885151e7a2cc1eccb6ea48d/WORKING/TE_3.3.6_P.md#unit-n-25). Единственность вхождения сама по себе этого не выявляет.
+2. Второе условие позволяет выявить непосредственное вхождение одного и того же экземпляра в состав двух разных экземпляров. Оба состава при этом могут удовлетворять первому условию.
+
+**Границы решения.** Установлен статус условий проверки соблюдения [закона сохранения сущего (K-C08·2)](https://github.com/GVP04/TE/blob/ce3acfa22923ae6dd885151e7a2cc1eccb6ea48d/WORKING/TE_3.3.6_P.md#unit-k-c08). Выводимость единственности вхождения из проекций остаётся предметом [вопроса Q-19_R·4 «Единственность вхождения при абстрактном моделировании реальных процессов»](https://github.com/GVP04/TE/blob/ce3acfa22923ae6dd885151e7a2cc1eccb6ea48d/WORKING/TE_3.3.6_P.md#unit-q-19-r). Статусы [«Приёмки результатов моделирования сущего»](https://github.com/GVP04/TE/blob/ce3acfa22923ae6dd885151e7a2cc1eccb6ea48d/WORKING/TE_3.3.6_P.md#model-acceptance), используемых имён и остальных положений «Абстракций» сохранены.
+
+**Отражение в рабочем тексте.** Канонический статус указан в начале документа, в [описании блока «Абстракции»](https://github.com/GVP04/TE/blob/working-instance-composition/WORKING/TE_3.3.6_P.md#level-abstractions), у самого подпункта и в [§ 0.3 «Реестр отклонений»](https://github.com/GVP04/TE/blob/working-instance-composition/WORKING/TE_3.3.6_P.md#sec-0-3).
+
 <a id="decision-instance-composition-check"></a>
 ## Абстракции. Проверка состава и единственности вхождения экземпляров — 23.12.2026
 
