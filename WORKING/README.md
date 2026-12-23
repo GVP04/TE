@@ -39,6 +39,8 @@
 <a id="continuation-concept-space-2026-12-23"></a>
 ### 23.12.2026. Пункт 1.4 «Пространство концепта и влияние»
 
+[Решение Автора от 23.12.2026 об области рассмотрения влияния концептов](TE_NEXT_REVISION.md#decision-influence-scope-2026-12-23). Вопрос рассматривается исключительно в «Абстракциях». «Основание» и «Начало» сохранены без изменений.
+
 Продолжить [пункт 1.4](RESEARCH.md#development-1-4) с [вопроса о роли пространства концепта (Q-09·4)](RESEARCH.md#q-09-projection-orthogonality). Различить прямое проецирование, влияние посредством Функции и транзитное влияние. Далее сопоставить [макроуровни](RESEARCH.md#functions-macrolevels) и проверить [предложение TE-LEMS № 7 о Функциях моделирования](https://github.com/GVP04/TE/issues/7).
 
 Действует [ТЕ 3.3.0 C](../TE_CURRENT.md). Рабочие изменения после выдачи проекта 3.3.6 P находятся в ветке [working-instance-composition](https://github.com/GVP04/TE/blob/working-instance-composition/WORKING/TE_3.3.6_P.md#instance-composition-check). [Проект 3.3.6 P, переданный группе](https://github.com/GVP04/TE/blob/e31f8057f675c83979d29a6fa7b33e5a5697c3fc/WORKING/TE_3.3.6_P.md) сохранён без изменений. [Предыдущий проект 3.3.5 P](https://github.com/GVP04/TE/blob/f8eaab212f87e0e2eb83c93d1536a0ec8bd794d3/WORKING/TE_3.3.5_P.md), сохранён без изменений.
