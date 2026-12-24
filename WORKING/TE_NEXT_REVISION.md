@@ -4,6 +4,21 @@
 
 **Источник фиксаций:** [рабочий контекст до разграничения документов](https://github.com/GVP04/TE/blob/72e9385b71c2c4c4a2e54654fb0bd94b704a09ee/WORKING/README.md). Текущий порядок работы — [README.md](README.md).
 
+<a id="decision-n41-stage"></a>
+## Абстракции. Этап — 24.12.2026
+
+**Решение Автора.** Включить в [§ 0.4 «Реестр имён TE»](https://github.com/GVP04/TE/blob/working-instance-composition/WORKING/TE_3.3.6_P.md#sec-0-4) исследовательское имя [«Этап» (N-41_R·4)](https://github.com/GVP04/TE/blob/working-instance-composition/WORKING/TE_3.3.6_P.md#unit-n-41) непосредственно после [«Линии жизни процесса» (N-40_R·4)](https://github.com/GVP04/TE/blob/working-instance-composition/WORKING/TE_3.3.6_P.md#unit-n-40). В подразделе [«Процессы»](https://github.com/GVP04/TE/blob/working-instance-composition/WORKING/TE_3.3.6_P.md#abstractions-processes) дать ссылку на запись.
+
+**Было** — в [рабочем тексте до изменения](https://github.com/GVP04/TE/blob/bc41e30618f84d2f6e0370f07b56e4586ad74258/WORKING/TE_3.3.6_P.md#sec-0-4) запись «Этап» отсутствовала.
+
+**Стало**
+
+| Идентификатор | Имя | Формулировка |
+|---|---|---|
+| N-41_R | Этап | Имя диапазона ([N-27·4](https://github.com/GVP04/TE/blob/working-instance-composition/WORKING/TE_3.3.6_P.md#unit-n-27)) линии жизни процесса ([N-40_R·4](https://github.com/GVP04/TE/blob/working-instance-composition/WORKING/TE_3.3.6_P.md#unit-n-40)). |
+
+**Обоснование.** Для обозначения этапа достаточно [диапазона (N-27·4)](https://github.com/GVP04/TE/blob/working-instance-composition/WORKING/TE_3.3.6_P.md#unit-n-27) на [линии жизни процесса (N-40_R·4)](https://github.com/GVP04/TE/blob/working-instance-composition/WORKING/TE_3.3.6_P.md#unit-n-40). Отдельное определение интервала не требуется.
+
 <a id="decision-n40-process-lifeline"></a>
 ## Абстракции. Линия жизни процесса — 24.12.2026
 
