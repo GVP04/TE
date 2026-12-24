@@ -41,7 +41,7 @@
 
 **Точка продолжения.** В подразделе [«Процессы»](https://github.com/GVP04/TE/blob/working-instance-composition/WORKING/TE_3.3.6_P.md#abstractions-processes) после пяти имён введено исследовательское соглашение [«Состав акта» (K-S04_R·4)](https://github.com/GVP04/TE/blob/working-instance-composition/WORKING/TE_3.3.6_P.md#unit-k-s04). [Решение Автора от 24.12.2026](TE_NEXT_REVISION.md#decision-k-s04-act-composition).
 
-Следующим рассмотреть предложение Автора «Состав Акта инкапсулирован для других актов». Решение по нему пока не принято.
+К [«Линии жизни процесса» (N-40_R·4)](https://github.com/GVP04/TE/blob/working-instance-composition/WORKING/TE_3.3.6_P.md#unit-n-40) в подразделе [«Процессы»](https://github.com/GVP04/TE/blob/working-instance-composition/WORKING/TE_3.3.6_P.md#abstractions-processes) добавлен [согласованный комментарий](TE_NEXT_REVISION.md#decision-process-lifeline-encapsulation) о применимости [принципа инкапсуляции различения (K-A11_RC·3)](https://github.com/GVP04/TE/blob/working-instance-composition/WORKING/TE_3.3.6_P.md#unit-k-a11). Отдельное положение об инкапсуляции состава акта не вводилось.
 
 При рассмотрении сверить [инкапсуляцию (D4·1)](https://github.com/GVP04/TE/blob/6939ee8bbc64b3cff47407d717f20911a7eda6e5/WORKING/TE_3.3.6_P.md#unit-d4) и [Функцию (K-D28_R·4)](https://github.com/GVP04/TE/blob/6939ee8bbc64b3cff47407d717f20911a7eda6e5/WORKING/TE_3.3.6_P.md#unit-k-d28). Слово «акт» сохраняет общеупотребительное значение. Автор исключил ТЕ 2 как основание. Свойства актов самоопределения из «Начала» требуют отдельного обоснования при любом обобщении.
 
