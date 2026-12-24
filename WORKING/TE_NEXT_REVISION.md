@@ -4,6 +4,21 @@
 
 **Источник фиксаций:** [рабочий контекст до разграничения документов](https://github.com/GVP04/TE/blob/72e9385b71c2c4c4a2e54654fb0bd94b704a09ee/WORKING/README.md). Текущий порядок работы — [README.md](README.md).
 
+<a id="decision-n43-stage-result"></a>
+## Абстракции. Результат этапа — 24.12.2026
+
+**Решение Автора.** Включить в [§ 0.4 «Реестр имён TE»](https://github.com/GVP04/TE/blob/working-instance-composition/WORKING/TE_3.3.6_P.md#sec-0-4) исследовательское имя [«Результат этапа» (N-43_R·4)](https://github.com/GVP04/TE/blob/working-instance-composition/WORKING/TE_3.3.6_P.md#unit-n-43) непосредственно после [«Отображения этапа» (N-42_R·4)](https://github.com/GVP04/TE/blob/working-instance-composition/WORKING/TE_3.3.6_P.md#unit-n-42). В подразделе [«Процессы»](https://github.com/GVP04/TE/blob/working-instance-composition/WORKING/TE_3.3.6_P.md#abstractions-processes) дать ссылку на запись.
+
+**Было** — в [рабочем тексте до изменения](https://github.com/GVP04/TE/blob/c4950ad6518b101f40e7c6344b08de2719201db6/WORKING/TE_3.3.6_P.md#sec-0-4) запись «Результат этапа» отсутствовала.
+
+**Стало**
+
+| Идентификатор | Имя | Формулировка |
+|---|---|---|
+| N-43_R | Результат этапа | Имя проекции последнего акта этапа ([N-41_R·4](https://github.com/GVP04/TE/blob/working-instance-composition/WORKING/TE_3.3.6_P.md#unit-n-41)). |
+
+**Обоснование.** По уточнению Автора результатом именуется проекция последнего акта [этапа (N-41_R·4)](https://github.com/GVP04/TE/blob/working-instance-composition/WORKING/TE_3.3.6_P.md#unit-n-41). [Отображение этапа (N-42_R·4)](https://github.com/GVP04/TE/blob/working-instance-composition/WORKING/TE_3.3.6_P.md#unit-n-42) охватывает все проекции всех его актов.
+
 <a id="decision-n42-stage-representation"></a>
 ## Абстракции. Отображение этапа — 24.12.2026
 
