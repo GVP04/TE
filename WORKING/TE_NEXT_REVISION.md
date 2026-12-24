@@ -4,6 +4,21 @@
 
 **Источник фиксаций:** [рабочий контекст до разграничения документов](https://github.com/GVP04/TE/blob/72e9385b71c2c4c4a2e54654fb0bd94b704a09ee/WORKING/README.md). Текущий порядок работы — [README.md](README.md).
 
+<a id="decision-n42-stage-representation"></a>
+## Абстракции. Отображение этапа — 24.12.2026
+
+**Решение Автора.** Включить в [§ 0.4 «Реестр имён TE»](https://github.com/GVP04/TE/blob/working-instance-composition/WORKING/TE_3.3.6_P.md#sec-0-4) исследовательское имя [«Отображение этапа» (N-42_R·4)](https://github.com/GVP04/TE/blob/working-instance-composition/WORKING/TE_3.3.6_P.md#unit-n-42) непосредственно после [«Этапа» (N-41_R·4)](https://github.com/GVP04/TE/blob/working-instance-composition/WORKING/TE_3.3.6_P.md#unit-n-41). В подразделе [«Процессы»](https://github.com/GVP04/TE/blob/working-instance-composition/WORKING/TE_3.3.6_P.md#abstractions-processes) дать ссылку на запись.
+
+**Было** — в [рабочем тексте до изменения](https://github.com/GVP04/TE/blob/724ad0ee0c9c3717dcc155910d8c2dd2332f51a7/WORKING/TE_3.3.6_P.md#sec-0-4) запись «Отображение этапа» отсутствовала.
+
+**Стало**
+
+| Идентификатор | Имя | Формулировка |
+|---|---|---|
+| N-42_R | Отображение этапа | Имя всех проекций всех актов этапа ([N-41_R·4](https://github.com/GVP04/TE/blob/working-instance-composition/WORKING/TE_3.3.6_P.md#unit-n-41)). |
+
+**Обоснование.** Имя позволяет рассматривать совокупность проекций актов выделенного [этапа (N-41_R·4)](https://github.com/GVP04/TE/blob/working-instance-composition/WORKING/TE_3.3.6_P.md#unit-n-41) [процесса (N-39_R·4)](https://github.com/GVP04/TE/blob/working-instance-composition/WORKING/TE_3.3.6_P.md#unit-n-39).
+
 <a id="decision-n41-stage"></a>
 ## Абстракции. Этап — 24.12.2026
 
