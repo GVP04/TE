@@ -4,6 +4,21 @@
 
 **Источник фиксаций:** [рабочий контекст до разграничения документов](https://github.com/GVP04/TE/blob/72e9385b71c2c4c4a2e54654fb0bd94b704a09ee/WORKING/README.md). Текущий порядок работы — [README.md](README.md).
 
+<a id="decision-n40-process-lifeline"></a>
+## Абстракции. Линия жизни процесса — 24.12.2026
+
+**Решение Автора.** Включить в [§ 0.4 «Реестр имён TE»](https://github.com/GVP04/TE/blob/working-instance-composition/WORKING/TE_3.3.6_P.md#sec-0-4) исследовательское имя [«Линия жизни процесса» (N-40_R·4)](https://github.com/GVP04/TE/blob/working-instance-composition/WORKING/TE_3.3.6_P.md#unit-n-40) непосредственно после [«Процесса» (N-39_R·4)](https://github.com/GVP04/TE/blob/working-instance-composition/WORKING/TE_3.3.6_P.md#unit-n-39). В подразделе [«Процессы»](https://github.com/GVP04/TE/blob/working-instance-composition/WORKING/TE_3.3.6_P.md#abstractions-processes) дать ссылку на запись.
+
+**Было** — в [рабочем тексте до изменения](https://github.com/GVP04/TE/blob/9accc7a938975748330dab8cc04242cd39ca758e/WORKING/TE_3.3.6_P.md#sec-0-4) запись «Линия жизни процесса» отсутствовала.
+
+**Стало**
+
+| Идентификатор | Имя | Формулировка |
+|---|---|---|
+| N-40_R | Линия жизни процесса | Имя перечисляемого измерения ([N-02·4](https://github.com/GVP04/TE/blob/working-instance-composition/WORKING/TE_3.3.6_P.md#unit-n-02)) процесса ([N-39_R·4](https://github.com/GVP04/TE/blob/working-instance-composition/WORKING/TE_3.3.6_P.md#unit-n-39)), каждая позиция ([K-D02·1](https://github.com/GVP04/TE/blob/working-instance-composition/WORKING/TE_3.3.6_P.md#unit-k-d02)) которого соответствует акту. |
+
+**Обоснование.** Формулировка связывает позицию ([K-D02·1](https://github.com/GVP04/TE/blob/working-instance-composition/WORKING/TE_3.3.6_P.md#unit-k-d02)) с актом рассматриваемого процесса ([N-39_R·4](https://github.com/GVP04/TE/blob/working-instance-composition/WORKING/TE_3.3.6_P.md#unit-n-39)). Способ формирования описания процесса оставлен за пределами формулировки.
+
 <a id="decision-n39-process"></a>
 ## Абстракции. Процесс — 24.12.2026
 
