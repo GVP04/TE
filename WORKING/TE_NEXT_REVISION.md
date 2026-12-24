@@ -4,6 +4,23 @@
 
 **Источник фиксаций:** [рабочий контекст до разграничения документов](https://github.com/GVP04/TE/blob/72e9385b71c2c4c4a2e54654fb0bd94b704a09ee/WORKING/README.md). Текущий порядок работы — [README.md](README.md).
 
+<a id="decision-k-s04-act-composition"></a>
+## Абстракции. Состав акта — 24.12.2026
+
+**Решение Автора.** Включить в основное изложение «Абстракций», в подраздел [«Процессы»](https://github.com/GVP04/TE/blob/working-instance-composition/WORKING/TE_3.3.6_P.md#abstractions-processes), исследовательское соглашение [«Состав акта» (K-S04_R·4)](https://github.com/GVP04/TE/blob/working-instance-composition/WORKING/TE_3.3.6_P.md#unit-k-s04). В [§ 2.4 «Соглашения»](https://github.com/GVP04/TE/blob/working-instance-composition/WORKING/TE_3.3.6_P.md#sec-2-4) и [указателе типов § 3.1](https://github.com/GVP04/TE/blob/working-instance-composition/WORKING/TE_3.3.6_P.md#sec-3-1) дать ссылки на него.
+
+**Было** — в [рабочем тексте до изменения](https://github.com/GVP04/TE/blob/587d0da4ba17916117b5e9bf25b4d1c72febf942/WORKING/TE_3.3.6_P.md#abstractions-processes) соглашение о составе акта отсутствовало.
+
+**Стало**
+
+> **K-S04_R·4. Состав акта.**
+>
+> Акт процесса ([N-39_R·4](https://github.com/GVP04/TE/blob/working-instance-composition/WORKING/TE_3.3.6_P.md#unit-n-39)) может быть перечислением процессов и Функций ([K-D28_R·4](https://github.com/GVP04/TE/blob/working-instance-composition/WORKING/TE_3.3.6_P.md#unit-k-d28)).
+
+**Обоснование.** Соглашение устанавливает допустимость составного акта без требования обязательной сложности каждого акта.
+
+**Границы решения.** Вопрос об инкапсуляции состава акта для других актов остаётся на обсуждении.
+
 <a id="decision-n43-stage-result"></a>
 ## Абстракции. Результат этапа — 24.12.2026
 
