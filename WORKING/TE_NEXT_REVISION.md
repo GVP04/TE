@@ -4,6 +4,25 @@
 
 **Источник фиксаций:** [рабочий контекст до разграничения документов](https://github.com/GVP04/TE/blob/72e9385b71c2c4c4a2e54654fb0bd94b704a09ee/WORKING/README.md). Текущий порядок работы — [README.md](README.md).
 
+<a id="decision-process-lifeline-encapsulation"></a>
+## Абстракции. Инкапсуляция различения на линии жизни процесса — 24.12.2026
+
+**Решение Автора.** В основном изложении, в подразделе [«Процессы»](https://github.com/GVP04/TE/blob/working-instance-composition/WORKING/TE_3.3.6_P.md#abstractions-processes), добавить комментарий непосредственно под ссылкой на [«Линию жизни процесса» (N-40_R·4)](https://github.com/GVP04/TE/blob/working-instance-composition/WORKING/TE_3.3.6_P.md#unit-n-40).
+
+**Было** в [рабочем тексте до изменения](https://github.com/GVP04/TE/blob/711fbd8ea269403edf1f575b95c9e7a8c5aafe00/WORKING/TE_3.3.6_P.md#abstractions-processes)
+
+> [Линия жизни процесса (N-40_R·4)](https://github.com/GVP04/TE/blob/711fbd8ea269403edf1f575b95c9e7a8c5aafe00/WORKING/TE_3.3.6_P.md#unit-n-40)
+
+**Стало**
+
+> **[Линия жизни процесса (N-40_R·4)](https://github.com/GVP04/TE/blob/working-instance-composition/WORKING/TE_3.3.6_P.md#unit-n-40)**
+>
+> К позициям линии жизни процесса применим [принцип инкапсуляции различения (K-A11_RC·3)](https://github.com/GVP04/TE/blob/working-instance-composition/WORKING/TE_3.3.6_P.md#unit-k-a11).
+
+**Обоснование.** Ссылка связывает «Абстракции» с приведённым в «Проекциях» [принципом инкапсуляции различения (K-A11_RC·3)](https://github.com/GVP04/TE/blob/working-instance-composition/WORKING/TE_3.3.6_P.md#unit-k-a11).
+
+**Границы решения.** Запись имени в [§ 0.4](https://github.com/GVP04/TE/blob/working-instance-composition/WORKING/TE_3.3.6_P.md#sec-0-4) сохранена. У комментария нет отдельного идентификатора и статуса.
+
 <a id="decision-k-s04-act-composition"></a>
 ## Абстракции. Состав акта — 24.12.2026
 
