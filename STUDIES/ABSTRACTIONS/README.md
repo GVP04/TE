@@ -1,6 +1,6 @@
 # Пояснительные исследования к разделу «Абстракции»
 
-**Рабочая редакция приложения 1.2** · 25.12.2026
+**Рабочая редакция приложения 1.3** · 25.12.2026
 
 **GUID приложения** — `95b05f84-9740-4a66-a717-858e7f177957`
 
@@ -24,6 +24,19 @@
 
 [Редакция 1.1 от 20.12.2026](https://github.com/GVP04/TE/blob/8a868ce83c7f76404575332b13be3499de0cf447/STUDIES/ABSTRACTIONS/README.md) · [PDF исследования 1.1](001_Function.pdf) · [Сводный PDF 1.1](Abstractions_Studies.pdf). В этих файлах § 7 отсутствует.
 
+<a id="study-002"></a>
+### № 002. [Методы поиска новых знаний](002_Search.md)
+
+**GUID материала** — `0530abc8-d023-4d73-901a-81f45b85a486`
+
+**Рабочая редакция исследования 1.0** · 25.12.2026
+
+**Основания** — [ТЕ 3.4.0 C · Абстракции](https://github.com/GVP04/TE/blob/b9f78db5b00cf2b4e40466d520f95b6e7f7ec836/TE_3.4.0_C.md#level-abstractions), [Упорядоченность перечисления (K-S02·4)](https://github.com/GVP04/TE/blob/b9f78db5b00cf2b4e40466d520f95b6e7f7ec836/TE_3.4.0_C.md#unit-k-s02), [Количество (K-D25_R·4)](https://github.com/GVP04/TE/blob/b9f78db5b00cf2b4e40466d520f95b6e7f7ec836/TE_3.4.0_C.md#unit-k-d25). Для следующей редакции ТЕ согласованы [пояснение к термину «Метод аналогии»](https://github.com/GVP04/TE/blob/192fcbe216892ccd30da72af60b3d1bce0005f35/WORKING/TE_NEXT_REVISION.md#analogy-term) и [применение метода аналогии в поиске](https://github.com/GVP04/TE/blob/192fcbe216892ccd30da72af60b3d1bce0005f35/WORKING/TE_NEXT_REVISION.md#analogy-search).
+
+В разделе [«Применение метода аналогии в поиске»](002_Search.md#analogy-search) на примере восстановления порядка шаров в ряду рассмотрены границы переноса результата и возможность переноса способа поиска.
+
+**Файл исследования** — [Markdown](002_Search.md).
+
 ## Состав приложения и контрольные суммы
 
 Головной файл — `README.md`.
@@ -32,6 +45,7 @@
 |---|---|
 | [001_Function.md](001_Function.md) | `225c3e2bcb70ad2bb945d93cc3474cf27c10afbda31887978e19359f27de62f2` |
 | [001_Rectangle.svg](001_Rectangle.svg) | `8f560a70dee23f5cf39c089eee0820459f892fbd6aedb626670e1e4d4c41f743` |
+| [002_Search.md](002_Search.md) | `8f4b5a4b9965289c6d3bfafbedcf3769366a8774585027af060421f156629959` |
 
 **PDF предыдущей редакции 1.1**
 
