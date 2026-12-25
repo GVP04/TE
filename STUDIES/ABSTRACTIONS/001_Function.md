@@ -1,15 +1,16 @@
 # Функция. Непрозрачность и универсальность
 
-**Исследование № 001** · Редакция 1.1 · 20.12.2026  
+**Исследование № 001** · Рабочая редакция 1.2 · 25.12.2026  
 **Статус** — пояснительное исследование без канонического статуса.
 
 | Основание | Сведения |
 |---|---|
-| Редакция и раздел | [ТЕ 3.3.5 P · Абстракции](https://github.com/GVP04/TE/blob/51e3cf65b7023829c5fa7b0300aa629994b235a1/WORKING/TE_3.3.5_P.md#level-abstractions) |
+| Основание §§ 1–6 | [ТЕ 3.3.5 P · Абстракции](https://github.com/GVP04/TE/blob/51e3cf65b7023829c5fa7b0300aa629994b235a1/WORKING/TE_3.3.5_P.md#level-abstractions) |
+| Основание § 7 | [ТЕ 3.3.7 P · Абстракции](https://github.com/GVP04/TE/blob/4fc81bf62c6d7abc9420e3ee1e2db107f7abe092/WORKING/TE_3.3.7_P.md#level-abstractions) · [Принцип определения концепта (K-A4·4)](https://github.com/GVP04/TE/blob/4fc81bf62c6d7abc9420e3ee1e2db107f7abe092/WORKING/TE_3.3.7_P.md#unit-k-a4) · [Функция (K-D28_R·4)](https://github.com/GVP04/TE/blob/4fc81bf62c6d7abc9420e3ee1e2db107f7abe092/WORKING/TE_3.3.7_P.md#unit-k-d28) · [Макроуровень (N-21_R·4)](https://github.com/GVP04/TE/blob/4fc81bf62c6d7abc9420e3ee1e2db107f7abe092/WORKING/TE_3.3.7_P.md#unit-n-21) · [Значение (N-37_R·4)](https://github.com/GVP04/TE/blob/4fc81bf62c6d7abc9420e3ee1e2db107f7abe092/WORKING/TE_3.3.7_P.md#unit-n-37) |
 | Предмет | [Функция (K-D28_R·4)](https://github.com/GVP04/TE/blob/51e3cf65b7023829c5fa7b0300aa629994b235a1/WORKING/TE_3.3.5_P.md#unit-k-d28) |
 | Положения проекта | [K-D30·4](https://github.com/GVP04/TE/blob/51e3cf65b7023829c5fa7b0300aa629994b235a1/WORKING/TE_3.3.5_P.md#unit-k-d30), [N-02_RC·4](https://github.com/GVP04/TE/blob/51e3cf65b7023829c5fa7b0300aa629994b235a1/WORKING/TE_3.3.5_P.md#unit-n-02), [N-21_R·4](https://github.com/GVP04/TE/blob/51e3cf65b7023829c5fa7b0300aa629994b235a1/WORKING/TE_3.3.5_P.md#unit-n-21), [N-11_RC·4](https://github.com/GVP04/TE/blob/51e3cf65b7023829c5fa7b0300aa629994b235a1/WORKING/TE_3.3.5_P.md#unit-n-11), [N-29_R·4](https://github.com/GVP04/TE/blob/51e3cf65b7023829c5fa7b0300aa629994b235a1/WORKING/TE_3.3.5_P.md#unit-n-29), [K-D29_R·4](https://github.com/GVP04/TE/blob/51e3cf65b7023829c5fa7b0300aa629994b235a1/WORKING/TE_3.3.5_P.md#unit-k-d29) |
 | Положения ТЕ 3.3.0 C | [K-D02·1](https://github.com/GVP04/TE/blob/51e3cf65b7023829c5fa7b0300aa629994b235a1/TE_3.3.0_C.md#unit-k-d02), [K-D12·1](https://github.com/GVP04/TE/blob/51e3cf65b7023829c5fa7b0300aa629994b235a1/TE_3.3.0_C.md#unit-k-d12), [K-A6·1](https://github.com/GVP04/TE/blob/51e3cf65b7023829c5fa7b0300aa629994b235a1/TE_3.3.0_C.md#unit-k-a6), [K-C22·3](https://github.com/GVP04/TE/blob/51e3cf65b7023829c5fa7b0300aa629994b235a1/TE_3.3.0_C.md#unit-k-c22) |
-| Источники текста | [Основа исследования](https://github.com/GVP04/TE/blob/51e3cf65b7023829c5fa7b0300aa629994b235a1/WORKING/RESEARCH.md#abstractions-function-plan) · [§ 2](https://github.com/GVP04/TE/blob/51e3cf65b7023829c5fa7b0300aa629994b235a1/WORKING/TE_NEXT_REVISION.md#decision-study-001-function-parameters) · [§ 4](https://github.com/GVP04/TE/blob/51e3cf65b7023829c5fa7b0300aa629994b235a1/WORKING/TE_NEXT_REVISION.md#decision-study-001-function-opacity) · [§ 6](https://github.com/GVP04/TE/blob/51e3cf65b7023829c5fa7b0300aa629994b235a1/WORKING/TE_NEXT_REVISION.md#decision-study-001-function-square-verdicts) |
+| Источники текста | [Основа исследования](https://github.com/GVP04/TE/blob/51e3cf65b7023829c5fa7b0300aa629994b235a1/WORKING/RESEARCH.md#abstractions-function-plan) · [§ 2](https://github.com/GVP04/TE/blob/51e3cf65b7023829c5fa7b0300aa629994b235a1/WORKING/TE_NEXT_REVISION.md#decision-study-001-function-parameters) · [§ 4](https://github.com/GVP04/TE/blob/51e3cf65b7023829c5fa7b0300aa629994b235a1/WORKING/TE_NEXT_REVISION.md#decision-study-001-function-opacity) · [§ 6](https://github.com/GVP04/TE/blob/51e3cf65b7023829c5fa7b0300aa629994b235a1/WORKING/TE_NEXT_REVISION.md#decision-study-001-function-square-verdicts) · [§ 7](https://github.com/GVP04/TE/blob/932423058c56c947f28eecd8af088bdfe678b555/WORKING/TE_NEXT_REVISION.md#decision-study-001-modelling) |
 
 **[Из определения Функции](https://github.com/GVP04/TE/blob/51e3cf65b7023829c5fa7b0300aa629994b235a1/WORKING/TE_3.3.5_P.md#unit-k-d28)**
 
@@ -130,6 +131,15 @@
 
 Пары (A, B) и (A, C) дают один и тот же вердикт о вершинах. Только для противоположных вершин правило проецирования позволяет установить различие сторон, не устанавливая каждую из них в отдельности.
 
+<a id="functions-in-modelling"></a>
+## 7. Функции при моделировании
+
+При моделировании могут быть определены Функции различных макроуровней, воспроизводящие установленные зависимости между параметрами.
+
+Концепты выхода одной Функции могут использоваться в качестве концептов входа другой Функции.
+
+Значения на входе Функций модели могут задаваться при моделировании.
+
 ## Файлы оснований
 
 | Файл | SHA-256 |
@@ -138,3 +148,5 @@
 | [TE_3.3.0_C.md](https://github.com/GVP04/TE/blob/51e3cf65b7023829c5fa7b0300aa629994b235a1/TE_3.3.0_C.md) | `8070a63f6541ecbdb3e77576f318fd39d3a67b77c7afee81dafada8d9e5f2d51` |
 | [TE_NEXT_REVISION.md](https://github.com/GVP04/TE/blob/51e3cf65b7023829c5fa7b0300aa629994b235a1/WORKING/TE_NEXT_REVISION.md) | `a95d9aba7104dd8aab5569e39dc70acc1706362b817560b1e75937f7c40e0826` |
 | [RESEARCH.md](https://github.com/GVP04/TE/blob/51e3cf65b7023829c5fa7b0300aa629994b235a1/WORKING/RESEARCH.md) | `b7f50c76040322a6733f5973f2c5161838db312af8b98044ce688d5e9fce8ce4` |
+| [TE_3.3.7_P.md](https://github.com/GVP04/TE/blob/4fc81bf62c6d7abc9420e3ee1e2db107f7abe092/WORKING/TE_3.3.7_P.md) | `f1f3dc883b1ca88665e8f586bdf908f279653906ac5c99590c6a2cb29888de85` |
+| [TE_NEXT_REVISION.md · § 7](https://github.com/GVP04/TE/blob/932423058c56c947f28eecd8af088bdfe678b555/WORKING/TE_NEXT_REVISION.md) | `4a3350cc11be028d70875c3b2365ad87a781fbe1f22b7bec9c8ae69f8f258149` |
