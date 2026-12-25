@@ -11,7 +11,7 @@
 | [ТЕ 3.3.7 P](https://github.com/GVP04/TE/blob/4fc81bf62c6d7abc9420e3ee1e2db107f7abe092/WORKING/TE_3.3.7_P.md) | Текущая рабочая основа от 24.12.2026, передана группе |
 | [ТЕ 3.3.6 P](https://github.com/GVP04/TE/blob/a8065713a805527d902ab5400ea669552de826b3/WORKING/TE_3.3.6_P.md) | Предыдущий проект от 23.12.2026, переданный группе |
 | [ТЕ 3.3.5 P](TE_3.3.5_P.md) | Предыдущий проект от 20.12.2026 |
-| [Передача по п. 11 в ходе пункта 1.3](HANDOFF_TE_INSTANCES_2026-12-23.md) | Состояние до завершения пункта 1.3. [Текущая точка продолжения](#handoff-q09-2026-12-25) |
+| [Передача по п. 11 в ходе пункта 1.3](HANDOFF_TE_INSTANCES_2026-12-23.md) | Состояние до завершения пункта 1.3. [Текущая точка продолжения](#handoff-function-modelling-2026-12-25) |
 | [Передача по п. 11 после ТЕ 3.3.6 P](HANDOFF_TE_3.3.6_P_2026-12-23.md) | Выдача проекта группе и начало пункта 1.3 |
 | [ТЕ 3.3.4 P](TE_3.3.4_P.md) | Проект от 17.12.2026 |
 | [ТЕ 3.3.3 P](TE_3.3.3_P.md) | Проект от 16.12.2026 |
@@ -38,6 +38,19 @@
 
 ## Текущая точка продолжения
 
+<a id="handoff-function-modelling-2026-12-25"></a>
+### 25.12.2026. Функции при моделировании
+
+[Решение Автора по предложению TE-LEMS № 7](TE_NEXT_REVISION.md#decision-study-001-modelling) · [Пункт 1.4](RESEARCH.md#development-1-4) · [§ 0.3 рабочего текста ТЕ](https://github.com/GVP04/TE/blob/working-q09-removal/WORKING/TE_3.3.7_P.md#decision-te-lems-7).
+
+В [рабочую редакцию 1.2 приложения к «Абстракциям»](https://github.com/GVP04/TE/blob/working-q09-removal/STUDIES/ABSTRACTIONS/README.md) включён [§ 7 исследования № 001 «Функции при моделировании»](https://github.com/GVP04/TE/blob/working-q09-removal/STUDIES/ABSTRACTIONS/001_Function.md#functions-in-modelling). Последняя выданная редакция приложения — [1.1](https://github.com/GVP04/TE/blob/8a868ce83c7f76404575332b13be3499de0cf447/STUDIES/ABSTRACTIONS/README.md). Решение об изменении исходного текста TE-LEMS принимает TE-LEMS.
+
+**Рабочая основа** — [текст в ветке `working-q09-removal`](https://github.com/GVP04/TE/blob/working-q09-removal/WORKING/TE_3.3.7_P.md) после [ТЕ 3.3.7 P](https://github.com/GVP04/TE/blob/4fc81bf62c6d7abc9420e3ee1e2db107f7abe092/WORKING/TE_3.3.7_P.md). Действует [ТЕ 3.3.0 C](../TE_CURRENT.md).
+
+**По плану** после пункта 1.4 предусмотрена [оценка готовности «Абстракций» к очередной канонической редакции](RESEARCH.md#development-sequence-2026-12-21).
+
+## История работы
+
 <a id="handoff-q09-2026-12-25"></a>
 ### 25.12.2026. Завершение исследования влияния
 
@@ -46,8 +59,6 @@
 **Рабочий текст** ведётся в ветке [`working-q09-removal`](https://github.com/GVP04/TE/blob/working-q09-removal/WORKING/TE_3.3.7_P.md) на основе [ТЕ 3.3.7 P](https://github.com/GVP04/TE/blob/4fc81bf62c6d7abc9420e3ee1e2db107f7abe092/WORKING/TE_3.3.7_P.md). Переданная группе редакция сохранена. Действует [ТЕ 3.3.0 C](../TE_CURRENT.md).
 
 **Точка продолжения.** В [пункте 1.4](RESEARCH.md#development-1-4) осталось [сопоставить макроуровни](RESEARCH.md#functions-macrolevels) и рассмотреть [предложение TE-LEMS № 7 «Функции проецирования и Функции модели»](https://github.com/GVP04/TE/issues/7). После завершения пункта предусмотрена [оценка готовности «Абстракций» к очередной канонической редакции](RESEARCH.md#development-sequence-2026-12-21).
-
-## История работы
 
 <a id="handoff-te-3-3-7-p"></a>
 ### 24.12.2026. ТЕ 3.3.7 P. Точка продолжения
