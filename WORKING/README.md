@@ -44,7 +44,9 @@
 
 [Решение Автора](TE_NEXT_REVISION.md#release-3-4-0-c) · [Действующая редакция](../TE_3.4.0_C.md) · [Реестр отклонений](../TE_3.4.0_C.md#sec-0-3) · [Указатель группы](https://github.com/GVP04/TE-GROUP/blob/main/README.md#te-3-4-0-c).
 
-**Для следующей редакции.** 25.12.2026 согласованы [пояснение к термину «Метод аналогии» (§ 0.5), источники (§ 0.6) и исследовательский текст о применении аналогии в поиске (§ 2.6.2)](TE_NEXT_REVISION.md#decision-analogy). В материале № 002 приложения к «Абстракциям» предстоит показать на примерах границы переносимости результатов.
+**Для следующей редакции.** 25.12.2026 согласованы [пояснение к термину «Метод аналогии» (§ 0.5), источники (§ 0.6) и исследовательский текст о применении аналогии в поиске (§ 2.6.2)](TE_NEXT_REVISION.md#decision-analogy).
+
+**Приложение к «Абстракциям».** По [решению Автора от 25.12.2026](TE_NEXT_REVISION.md#decision-study-002-analogy) в [рабочую редакцию приложения 1.3](https://github.com/GVP04/TE/blob/96b894baa8bc3e591cc84a5bee7f6f3b17aedad3/STUDIES/ABSTRACTIONS/README.md) включён [материал № 002 «Методы поиска новых знаний»](https://github.com/GVP04/TE/blob/96b894baa8bc3e591cc84a5bee7f6f3b17aedad3/STUDIES/ABSTRACTIONS/002_Search.md) в рабочей редакции 1.0. Согласован раздел [«Применение метода аналогии в поиске»](https://github.com/GVP04/TE/blob/96b894baa8bc3e591cc84a5bee7f6f3b17aedad3/STUDIES/ABSTRACTIONS/002_Search.md#analogy-search). Последняя выданная редакция приложения — [1.1](https://github.com/GVP04/TE/blob/8a868ce83c7f76404575332b13be3499de0cf447/STUDIES/ABSTRACTIONS/README.md).
 
 **Для следующей редакции.** 25.12.2026 Автор утвердил [«Идентичность на измерении» (N-44·1)](TE_NEXT_REVISION.md#decision-n44-identity-on-dimension) как каноническое имя уровня «Основание» для § 0.4 «Реестр имён TE».
 
@@ -63,7 +65,7 @@
 
 [Решение Автора по предложению TE-LEMS № 7](TE_NEXT_REVISION.md#decision-study-001-modelling) · [Пункт 1.4](RESEARCH.md#development-1-4) · [§ 0.3 рабочего текста ТЕ](https://github.com/GVP04/TE/blob/working-q09-removal/WORKING/TE_3.3.7_P.md#decision-te-lems-7).
 
-В [рабочую редакцию 1.2 приложения к «Абстракциям»](https://github.com/GVP04/TE/blob/working-q09-removal/STUDIES/ABSTRACTIONS/README.md) включён [§ 7 исследования № 001 «Функции при моделировании»](https://github.com/GVP04/TE/blob/working-q09-removal/STUDIES/ABSTRACTIONS/001_Function.md#functions-in-modelling). Последняя выданная редакция приложения — [1.1](https://github.com/GVP04/TE/blob/8a868ce83c7f76404575332b13be3499de0cf447/STUDIES/ABSTRACTIONS/README.md). Решение об изменении исходного текста TE-LEMS принимает TE-LEMS.
+В [рабочую редакцию 1.2 приложения к «Абстракциям»](https://github.com/GVP04/TE/blob/c3bda8231d0f9ceec197e57d8a0144879b351fb1/STUDIES/ABSTRACTIONS/README.md) включён [§ 7 исследования № 001 «Функции при моделировании»](https://github.com/GVP04/TE/blob/working-q09-removal/STUDIES/ABSTRACTIONS/001_Function.md#functions-in-modelling). Последняя выданная редакция приложения — [1.1](https://github.com/GVP04/TE/blob/8a868ce83c7f76404575332b13be3499de0cf447/STUDIES/ABSTRACTIONS/README.md). Решение об изменении исходного текста TE-LEMS принимает TE-LEMS.
 
 **Рабочая основа** — [текст в ветке `working-q09-removal`](https://github.com/GVP04/TE/blob/working-q09-removal/WORKING/TE_3.3.7_P.md) после [ТЕ 3.3.7 P](https://github.com/GVP04/TE/blob/4fc81bf62c6d7abc9420e3ee1e2db107f7abe092/WORKING/TE_3.3.7_P.md). Действует [ТЕ 3.3.0 C](../TE_CURRENT.md).
 
