@@ -42,6 +42,11 @@
 
 ## Текущая точка продолжения
 
+<a id="handoff-partially-resolved-questions"></a>
+### 26.12.2026. Реестр вопросов
+
+Для следующей редакции ТЕ согласовано [дополнение о частично решённых вопросах](TE_NEXT_REVISION.md#decision-partially-resolved-questions) в [§ 5.1 «Реестр вопросов»](../TE_3.5.0_C.md#sec-5-1).
+
 <a id="handoff-s-26-necessity"></a>
 ### 26.12.2026. Обоснование необходимости условия
 
