@@ -43,6 +43,13 @@
 
 ## Текущая точка продолжения
 
+<a id="handoff-operation-canon-2026-12-30"></a>
+### 30.12.2026. Операция
+
+[Решение Автора для следующей редакции ТЕ](TE_NEXT_REVISION.md#decision-operation-canon-2026-12-30). Канонизировано [M-04·4](TE_NEXT_REVISION.md#unit-m-04) без изменения формулировки. В [РВ-081](TE_NEXT_REVISION.md#rv-081) сохранены четыре основания. Слово «результат» в M-04·4 употреблено в общепринятом значении. Статус [M-09·4](https://github.com/GVP04/TE/blob/c918113ec1df17d49062851c9c2a11a5a3b2af8a/TE_3.5.0_C.md#rv-084) остаётся исследовательским.
+
+**Точка продолжения по п. 11.** Действующая редакция — [ТЕ 3.5.0 C](../TE_3.5.0_C.md). [Предыдущее решение о нормализации](#handoff-normalization-canon-2026-12-30). Далее рассмотреть [K-A1·4 «Определённость операции»](https://github.com/GVP04/TE/blob/c918113ec1df17d49062851c9c2a11a5a3b2af8a/TE_3.5.0_C.md#unit-k-a1), [РВ-082](https://github.com/GVP04/TE/blob/c918113ec1df17d49062851c9c2a11a5a3b2af8a/TE_3.5.0_C.md#rv-082), вместе с [примечанием в редакции от 22.12.2026](TE_NEXT_REVISION.md#decision-ka1-position). Учесть [N-21·4](TE_NEXT_REVISION.md#unit-n-21), [M-13·4](TE_NEXT_REVISION.md#unit-m-13) и [§ 4.2](https://github.com/GVP04/TE/blob/c918113ec1df17d49062851c9c2a11a5a3b2af8a/TE_3.5.0_C.md#sec-4-2). Статусы K-A1·4 и [K-A2·4](https://github.com/GVP04/TE/blob/c918113ec1df17d49062851c9c2a11a5a3b2af8a/TE_3.5.0_C.md#rv-083) пока исследовательские.
+
 <a id="handoff-normalization-canon-2026-12-30"></a>
 ### 30.12.2026. Нормализация исходного концепта
 
