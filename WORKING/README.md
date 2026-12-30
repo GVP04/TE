@@ -43,6 +43,13 @@
 
 ## Текущая точка продолжения
 
+<a id="handoff-macrolevel-elementarity-canon-2026-12-30"></a>
+### 30.12.2026. Макроуровень, неразличимость состава и элементарность
+
+[Решение Автора для следующей редакции ТЕ](TE_NEXT_REVISION.md#decision-macrolevel-elementarity-canon-2026-12-30). Канонизированы [N-21·4](TE_NEXT_REVISION.md#unit-n-21), [K-D04·4](TE_NEXT_REVISION.md#unit-k-d04) и [N-01·4](TE_NEXT_REVISION.md#unit-n-01). При сборке использовать [РВ-073](TE_NEXT_REVISION.md#rv-073) и [РВ-077](TE_NEXT_REVISION.md#rv-077). Имя «Элементарность» связано с РВ-077. Перечень ссылок для обновления приведён в решении.
+
+**Точка продолжения по п. 11.** Действующая редакция — [ТЕ 3.5.0 C](../TE_3.5.0_C.md). [Условие модели M-15·4](#handoff-initial-composition-canon-2026-12-30) и [решения по § 2.7](#handoff-quantitative-requirements-canon-2026-12-30) учтены в реестре решений. Далее рассмотреть [N-09_RC·4](https://github.com/GVP04/TE/blob/83b96f74a907a2d10d49beeb2879b95eb64c8f82/TE_3.5.0_C.md#unit-n-09) и [N-10_RC·4](https://github.com/GVP04/TE/blob/83b96f74a907a2d10d49beeb2879b95eb64c8f82/TE_3.5.0_C.md#unit-n-10) по [И-4](TE_NEXT_REVISION.md#decision-name-precedence-i4). В формулировке первого имени употреблено второе, введённое после [РВ-078](https://github.com/GVP04/TE/blob/83b96f74a907a2d10d49beeb2879b95eb64c8f82/TE_3.5.0_C.md#rv-078) в [РВ-079](https://github.com/GVP04/TE/blob/83b96f74a907a2d10d49beeb2879b95eb64c8f82/TE_3.5.0_C.md#rv-079). Изменение этих двух имён требует отдельного решения Автора.
+
 <a id="handoff-initial-composition-canon-2026-12-30"></a>
 ### 30.12.2026. Начальный состав модели
 
