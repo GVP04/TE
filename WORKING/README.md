@@ -43,6 +43,15 @@
 
 ## Текущая точка продолжения
 
+<a id="handoff-quantitative-requirements-canon-2026-12-30"></a>
+### 30.12.2026. Количественные требования
+
+[Решение Автора для следующей редакции ТЕ](TE_NEXT_REVISION.md#decision-quantitative-requirements-canon-2026-12-30). [M-18·4](TE_NEXT_REVISION.md#unit-m-18) канонизировано в исходной формулировке «Количественные требования — спецификация уровня». При сборке использовать [РВ-108](TE_NEXT_REVISION.md#rv-108) с основаниями N-21_R / РВ-073 и K-D25 / РВ-094.
+
+**Точка продолжения по п. 11.** Действующая редакция — [ТЕ 3.5.0 C](../TE_3.5.0_C.md). Решения для следующей редакции находятся выше [записи о выпуске](TE_NEXT_REVISION.md#release-3-5-0-c). По § 2.7 приняты [M-12·4](TE_NEXT_REVISION.md#unit-m-12), [классификация в Изоляте](TE_NEXT_REVISION.md#decision-instance-isolate-2026-12-30), [M-13·4 и M-14·4](TE_NEXT_REVISION.md#decision-system-distinctions-canon-2026-12-30), [M-16·4 и M-17·4](TE_NEXT_REVISION.md#decision-model-completion-canon-2026-12-30), а также M-18·4. Статус всего блока «Абстракции» не менялся.
+
+Следующий предмет рассмотрения — [условие модели M-15_R·4](https://github.com/GVP04/TE/blob/3ac57c278261e4857f04128664bb00324aec8350/TE_3.5.0_C.md#unit-m-15) во вводной части «Абстракций», [РВ-105](https://github.com/GVP04/TE/blob/3ac57c278261e4857f04128664bb00324aec8350/TE_3.5.0_C.md#rv-105). Сверить с [N-29·4](TE_NEXT_REVISION.md#unit-n-29) и [решением по M-20·4, M-21·4 и M-22·4](TE_NEXT_REVISION.md#decision-model-acceptance-canon-2026-12-30). Статус M-15_R·4 пока исследовательский.
+
 <a id="handoff-model-completion-canon-2026-12-30"></a>
 ### 30.12.2026. Достаточность Изолята и достройка модели
 
