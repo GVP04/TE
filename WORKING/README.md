@@ -43,6 +43,13 @@
 
 ## Текущая точка продолжения
 
+<a id="handoff-operational-criterion-canon-2026-12-30"></a>
+### 30.12.2026. Операционный критерий дополнительного измерения
+
+[Решение Автора для следующей редакции ТЕ](TE_NEXT_REVISION.md#decision-operational-criterion-canon-2026-12-30). Канонизирована [K-A2·4](TE_NEXT_REVISION.md#unit-k-a2) без изменения формулировки. В [РВ-083](TE_NEXT_REVISION.md#rv-083) меняется только статус. [K-A1·4](TE_NEXT_REVISION.md#unit-k-a1) и K-A2·4 остаются самостоятельными постулатами.
+
+**Точка продолжения по п. 11.** Действующая редакция — [ТЕ 3.5.0 C](../TE_3.5.0_C.md). [Предыдущее решение об определённости операции](#handoff-operation-definiteness-canon-2026-12-30). Далее рассмотреть [M-09·4 «Результат»](https://github.com/GVP04/TE/blob/17b2212ad4004ed7461f473759ee8aab453189d3/TE_3.5.0_C.md#unit-m-09), [РВ-084](https://github.com/GVP04/TE/blob/17b2212ad4004ed7461f473759ee8aab453189d3/TE_3.5.0_C.md#rv-084). Учитывать [M-04·4](TE_NEXT_REVISION.md#unit-m-04), [K-D02·1](https://github.com/GVP04/TE/blob/17b2212ad4004ed7461f473759ee8aab453189d3/TE_3.5.0_C.md#unit-k-d02), [N-21·4](TE_NEXT_REVISION.md#unit-n-21) и обе аксиомы. Статус M-09·4 пока исследовательский. Решения по [K-D07·4](TE_NEXT_REVISION.md#rv-085) и [M-07·4](TE_NEXT_REVISION.md#rv-086) уже приняты. Следующими остаются [M-06·4](https://github.com/GVP04/TE/blob/17b2212ad4004ed7461f473759ee8aab453189d3/TE_3.5.0_C.md#rv-087) и [K-D05·4](https://github.com/GVP04/TE/blob/17b2212ad4004ed7461f473759ee8aab453189d3/TE_3.5.0_C.md#rv-088).
+
 <a id="handoff-operation-definiteness-canon-2026-12-30"></a>
 ### 30.12.2026. Определённость операции
 
