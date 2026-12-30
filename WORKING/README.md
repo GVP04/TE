@@ -43,6 +43,13 @@
 
 ## Текущая точка продолжения
 
+<a id="handoff-composition-space-canon-2026-12-30"></a>
+### 30.12.2026. Состав и пространство
+
+[Решение Автора для следующей редакции ТЕ](TE_NEXT_REVISION.md#decision-composition-space-canon-2026-12-30). В § 2.7 канонизировано различение [«Состав и пространство» (M-12·4)](TE_NEXT_REVISION.md#unit-m-12). При сборке использовать [РВ-100](TE_NEXT_REVISION.md#rv-100) со ссылкой на [N-11 / РВ-075](TE_NEXT_REVISION.md#rv-075). Все три основания сохранены.
+
+**Точка продолжения.** Действующая редакция — [ТЕ 3.5.0 C](../TE_3.5.0_C.md). Решения для следующей редакции находятся выше [записи о выпуске](TE_NEXT_REVISION.md#release-3-5-0-c). В § 2.7 уже согласована [классификация в Изоляте](TE_NEXT_REVISION.md#decision-instance-isolate-2026-12-30). Осталось рассмотреть статус [M-13_R·4](https://github.com/GVP04/TE/blob/6b08df68cc2575e0ab011741ca206d17aca973bc/TE_3.5.0_C.md#rv-102) и [M-14_R·4](https://github.com/GVP04/TE/blob/6b08df68cc2575e0ab011741ca206d17aca973bc/TE_3.5.0_C.md#rv-103). Вопрос [Q-06](https://github.com/GVP04/TE/blob/6b08df68cc2575e0ab011741ca206d17aca973bc/TE_3.5.0_C.md#sec-5-1) об области последующих применений принципа самоопределения остаётся открытым.
+
 <a id="handoff-concept-composition-canon-2026-12-30"></a>
 ### 30.12.2026. Принцип определения концепта и имя «Состав»
 
