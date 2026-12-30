@@ -43,6 +43,11 @@
 
 ## Текущая точка продолжения
 
+<a id="handoff-instance-bottom-2026-12-30"></a>
+### 30.12.2026. Дно «Абстракций» и имя «Концепт-экземпляр»
+
+[Решение Автора для следующей редакции ТЕ](TE_NEXT_REVISION.md#decision-instance-bottom-2026-12-30). Вопрос, оставленный открытым при [уточнении классификации в Изоляте](#handoff-instance-isolate-2026-12-30), закрыт. [N-46·4](TE_NEXT_REVISION.md#unit-n-46) в [дно «Абстракций»](https://github.com/GVP04/TE/blob/381c6d46da81f3a3fca9efccb74ae740163ca6b7/TE_3.5.0_C.md#sec-iv) не включать. При сборке исключить [подпункт «Черновиков»](https://github.com/GVP04/TE/blob/381c6d46da81f3a3fca9efccb74ae740163ca6b7/TE_3.5.0_C.md#draft-bottom) и отсылку в [§ 3.1](https://github.com/GVP04/TE/blob/381c6d46da81f3a3fca9efccb74ae740163ca6b7/TE_3.5.0_C.md#sec-3-1), внести запись в § 0.3 со ссылками на [S-25.5](https://github.com/GVP04/TE/blob/381c6d46da81f3a3fca9efccb74ae740163ca6b7/TE_3.5.0_C.md#unit-s-25-5) и [РВ-101](TE_NEXT_REVISION.md#rv-101). [Q-13 и Q-16_R](https://github.com/GVP04/TE/blob/381c6d46da81f3a3fca9efccb74ae740163ca6b7/TE_3.5.0_C.md#sec-5-1) остаются открытыми.
+
 <a id="handoff-instance-isolate-2026-12-30"></a>
 ### 30.12.2026. Концепт-экземпляр и классификация в Изоляте
 
