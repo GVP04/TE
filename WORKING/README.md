@@ -43,10 +43,15 @@
 
 ## Текущая точка продолжения
 
+<a id="handoff-k-a11-bottom-2026-12-30"></a>
+### 30.12.2026. Дно «Проекций»
+
+[Решение Автора для следующей редакции](TE_NEXT_REVISION.md#decision-k-a11-bottom-2026-12-30). [Принцип инкапсуляции различения (K-A11·3)](TE_NEXT_REVISION.md#unit-k-a11) включён в [реестр дна «Проекций»](TE_NEXT_REVISION.md#bottom-projections). В [РВ-066](TE_NEXT_REVISION.md#rv-066) указан способ введения «Постулат» с пустым перечнем оснований вывода. [РВ-111](TE_NEXT_REVISION.md#rv-111) сохраняет ссылку на РВ-066.
+
 <a id="handoff-four-canon-2026-12-30"></a>
 ### 30.12.2026. Канонический статус трёх имён и принципа
 
-[Решение Автора для следующей редакции ТЕ](TE_NEXT_REVISION.md#decision-four-canon-2026-12-30). Без изменения формулировок канонизированы [«Пересечение» (N-38·1)](TE_NEXT_REVISION.md#unit-n-38), [«Принцип инкапсуляции различения» (K-A11·3)](TE_NEXT_REVISION.md#unit-k-a11), [«Значение» (N-37·4)](TE_NEXT_REVISION.md#unit-n-37) и [«Концепт-экземпляр» (N-25·4)](TE_NEXT_REVISION.md#unit-n-25). [«Уникальность позиции» (K-D03_RC·4)](https://github.com/GVP04/TE/blob/89c7b97c09f7777968e62bdc2fc277baf8947130/TE_3.5.0_C.md#unit-k-d03) остаётся подтверждённым исследовательским положением. Отдельно рассмотреть включение K-A11·3 в [дно «Проекций»](https://github.com/GVP04/TE/blob/89c7b97c09f7777968e62bdc2fc277baf8947130/TE_3.5.0_C.md#bottom-projections).
+[Решение Автора для следующей редакции ТЕ](TE_NEXT_REVISION.md#decision-four-canon-2026-12-30). Без изменения формулировок канонизированы [«Пересечение» (N-38·1)](TE_NEXT_REVISION.md#unit-n-38), [«Принцип инкапсуляции различения» (K-A11·3)](TE_NEXT_REVISION.md#unit-k-a11), [«Значение» (N-37·4)](TE_NEXT_REVISION.md#unit-n-37) и [«Концепт-экземпляр» (N-25·4)](TE_NEXT_REVISION.md#unit-n-25). [«Уникальность позиции» (K-D03_RC·4)](https://github.com/GVP04/TE/blob/89c7b97c09f7777968e62bdc2fc277baf8947130/TE_3.5.0_C.md#unit-k-d03) остаётся подтверждённым исследовательским положением.
 
 <a id="handoff-five-canon-2026-12-30"></a>
 ### 30.12.2026. Канонический статус пяти положений ТЕ
