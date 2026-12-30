@@ -43,6 +43,13 @@
 
 ## Текущая точка продолжения
 
+<a id="handoff-skill-canon-2026-12-30"></a>
+### 30.12.2026. Навык
+
+[Решение Автора для следующей редакции ТЕ](TE_NEXT_REVISION.md#decision-skill-canon-2026-12-30). Канонизированы [D2·4](TE_NEXT_REVISION.md#unit-d2) и [M-02·4](TE_NEXT_REVISION.md#unit-m-02) без изменения формулировок. В [РВ-069](TE_NEXT_REVISION.md#rv-069) и [РВ-070](TE_NEXT_REVISION.md#rv-070) меняется только статус. [Q-16_R](https://github.com/GVP04/TE/blob/61e0740ee9aa3295b62ab8f42770dc26a60fd050/TE_3.5.0_C.md#sec-4-3) остаётся открытым.
+
+**Точка продолжения по п. 11.** Действующая редакция — [ТЕ 3.5.0 C](../TE_3.5.0_C.md). [Предыдущее решение о постановке сравнения](#handoff-comparison-setting-canon-2026-12-30). Далее рассмотреть [M-03·4 «Нормализация исходного концепта»](https://github.com/GVP04/TE/blob/61e0740ee9aa3295b62ab8f42770dc26a60fd050/TE_3.5.0_C.md#unit-m-03), [РВ-071](https://github.com/GVP04/TE/blob/61e0740ee9aa3295b62ab8f42770dc26a60fd050/TE_3.5.0_C.md#rv-071), с учётом [§ 1.4](https://github.com/GVP04/TE/blob/61e0740ee9aa3295b62ab8f42770dc26a60fd050/TE_3.5.0_C.md#sec-1-4). Затем вернуться к [M-04·4 «Операция»](https://github.com/GVP04/TE/blob/61e0740ee9aa3295b62ab8f42770dc26a60fd050/TE_3.5.0_C.md#rv-081). Статусы M-03·4 и M-04·4 пока исследовательские.
+
 <a id="handoff-comparison-setting-canon-2026-12-30"></a>
 ### 30.12.2026. Постановка сравнения
 
