@@ -43,6 +43,13 @@
 
 ## Текущая точка продолжения
 
+<a id="handoff-initial-composition-canon-2026-12-30"></a>
+### 30.12.2026. Начальный состав модели
+
+[Решение Автора для следующей редакции ТЕ](TE_NEXT_REVISION.md#decision-initial-composition-canon-2026-12-30). Канонизировано условие модели [M-15·4](TE_NEXT_REVISION.md#unit-m-15) без изменения текста и статусов соседних положений. При сборке использовать [РВ-105](TE_NEXT_REVISION.md#rv-105) с основанием [N-29 / РВ-104](TE_NEXT_REVISION.md#rv-104) и сохранить согласованный порядок РВ-104, РВ-101, РВ-105.
+
+**Точка продолжения по п. 11.** Действующая редакция — [ТЕ 3.5.0 C](../TE_3.5.0_C.md). [Сводка решений по § 2.7](#handoff-quantitative-requirements-canon-2026-12-30). Следующий предмет рассмотрения — [«Макроуровень» (N-21_R·4)](https://github.com/GVP04/TE/blob/cab8aa96cbb7322c7afaabd7f5c815f7cd7eb031/TE_3.5.0_C.md#rv-073), затем [K-D04_RC·4](https://github.com/GVP04/TE/blob/cab8aa96cbb7322c7afaabd7f5c815f7cd7eb031/TE_3.5.0_C.md#rv-077) и связанное с ним имя [«Элементарность» (N-01_RC·4)](https://github.com/GVP04/TE/blob/cab8aa96cbb7322c7afaabd7f5c815f7cd7eb031/TE_3.5.0_C.md#unit-n-01). Учесть принятое имя [«Состав» (N-11·4)](TE_NEXT_REVISION.md#unit-n-11). Статусы этих трёх кандидатов решением по M-15·4 не изменены.
+
 <a id="handoff-quantitative-requirements-canon-2026-12-30"></a>
 ### 30.12.2026. Количественные требования
 
