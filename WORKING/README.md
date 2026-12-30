@@ -43,6 +43,13 @@
 
 ## Текущая точка продолжения
 
+<a id="handoff-system-distinctions-canon-2026-12-30"></a>
+### 30.12.2026. Системные различения в § 2.7
+
+[Решение Автора для следующей редакции ТЕ](TE_NEXT_REVISION.md#decision-system-distinctions-canon-2026-12-30). Канонизированы [M-13·4](TE_NEXT_REVISION.md#unit-m-13) и [M-14·4](TE_NEXT_REVISION.md#unit-m-14). Для сборки использовать [РВ-102](TE_NEXT_REVISION.md#rv-102) и [РВ-103](TE_NEXT_REVISION.md#rv-103) с девятью прежними основаниями. Сохранены статусы K-D04_RC·4, K-A1·4 и K-A2·4. [Q-06](https://github.com/GVP04/TE/blob/1158517f696a639a4d5085b3ad03300b38742709/TE_3.5.0_C.md#sec-5-1) остаётся открытым в части последующих применений общего принципа.
+
+**Точка продолжения.** Действующая редакция — [ТЕ 3.5.0 C](../TE_3.5.0_C.md). Решения для следующей редакции собраны выше [записи о выпуске](TE_NEXT_REVISION.md#release-3-5-0-c). Далее в § 2.7 рассмотреть [M-16_R·4](https://github.com/GVP04/TE/blob/1158517f696a639a4d5085b3ad03300b38742709/TE_3.5.0_C.md#unit-m-16) и [M-17_R·4](https://github.com/GVP04/TE/blob/1158517f696a639a4d5085b3ad03300b38742709/TE_3.5.0_C.md#unit-m-17) с учётом [условия модели M-15_R·4](https://github.com/GVP04/TE/blob/1158517f696a639a4d5085b3ad03300b38742709/TE_3.5.0_C.md#unit-m-15) и [принятого имени «Изолят» (N-29·4)](TE_NEXT_REVISION.md#unit-n-29). Статус [M-18_R·4](https://github.com/GVP04/TE/blob/1158517f696a639a4d5085b3ad03300b38742709/TE_3.5.0_C.md#unit-m-18) ещё не рассматривался в этом решении.
+
 <a id="handoff-composition-space-canon-2026-12-30"></a>
 ### 30.12.2026. Состав и пространство
 
