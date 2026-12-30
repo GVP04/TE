@@ -43,6 +43,13 @@
 
 ## Текущая точка продолжения
 
+<a id="handoff-comparison-setting-canon-2026-12-30"></a>
+### 30.12.2026. Постановка сравнения
+
+[Решение Автора для следующей редакции ТЕ](TE_NEXT_REVISION.md#decision-comparison-setting-canon-2026-12-30). Канонизированы [K-D07·4](TE_NEXT_REVISION.md#unit-k-d07) и [M-07·4](TE_NEXT_REVISION.md#unit-m-07). В [РВ-085](TE_NEXT_REVISION.md#rv-085) и [РВ-086](TE_NEXT_REVISION.md#rv-086) сохранены непосредственные основания. В [РВ-106](TE_NEXT_REVISION.md#rv-106) учитывать новые статусы обоих положений.
+
+**Точка продолжения по п. 11.** Действующая редакция — [ТЕ 3.5.0 C](../TE_3.5.0_C.md). [Предыдущее решение о комбинации](#handoff-combination-canon-2026-12-30). Далее рассмотреть [D2·4](https://github.com/GVP04/TE/blob/8633c4aca38c1c3b05f5d0b42f609ec41bba2264/TE_3.5.0_C.md#rv-069) и [M-02·4](https://github.com/GVP04/TE/blob/8633c4aca38c1c3b05f5d0b42f609ec41bba2264/TE_3.5.0_C.md#rv-070) о навыке. Оба положения входят в основания [M-04·4 «Операция»](https://github.com/GVP04/TE/blob/8633c4aca38c1c3b05f5d0b42f609ec41bba2264/TE_3.5.0_C.md#rv-081). Для [M-06·4 «Вердикт»](https://github.com/GVP04/TE/blob/8633c4aca38c1c3b05f5d0b42f609ec41bba2264/TE_3.5.0_C.md#rv-087) остаётся рассмотреть [M-09·4 «Результат»](https://github.com/GVP04/TE/blob/8633c4aca38c1c3b05f5d0b42f609ec41bba2264/TE_3.5.0_C.md#rv-084) и его основания.
+
 <a id="handoff-combination-canon-2026-12-30"></a>
 ### 30.12.2026. Комбинация как основание абстракции
 
