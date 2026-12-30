@@ -43,6 +43,11 @@
 
 ## Текущая точка продолжения
 
+<a id="handoff-model-acceptance-canon-2026-12-30"></a>
+### 30.12.2026. Описание Изолята и приёмка результатов моделирования сущего
+
+[Решение Автора для следующей редакции ТЕ](TE_NEXT_REVISION.md#decision-model-acceptance-canon-2026-12-30). Канонизированы [M-20·4](TE_NEXT_REVISION.md#unit-m-20), [M-21·4](TE_NEXT_REVISION.md#unit-m-21) и [M-22·4](TE_NEXT_REVISION.md#unit-m-22). В M-22·4 проверка оснований отнесена к приёмке результата моделирования сущего. При сборке сохранить места и основания [РВ-116](TE_NEXT_REVISION.md#rv-116), [РВ-117](TE_NEXT_REVISION.md#rv-117) и [РВ-118](TE_NEXT_REVISION.md#rv-118). Статусы Процесса ([N-39_R·4](https://github.com/GVP04/TE/blob/1ea2c690310994cd3fc08e916f6c462f9508f6b2/TE_3.5.0_C.md#unit-n-39)) и Функции ([K-D28_R·4](https://github.com/GVP04/TE/blob/1ea2c690310994cd3fc08e916f6c462f9508f6b2/TE_3.5.0_C.md#unit-k-d28)) остаются исследовательскими.
+
 <a id="handoff-isolate-canon-2026-12-30"></a>
 ### 30.12.2026. Канонический статус имени «Изолят»
 
