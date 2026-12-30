@@ -43,6 +43,13 @@
 
 ## Текущая точка продолжения
 
+<a id="handoff-model-completion-canon-2026-12-30"></a>
+### 30.12.2026. Достаточность Изолята и достройка модели
+
+[Решение Автора для следующей редакции ТЕ](TE_NEXT_REVISION.md#decision-model-completion-canon-2026-12-30). Канонизированы [M-16·4](TE_NEXT_REVISION.md#unit-m-16) и [M-17·4](TE_NEXT_REVISION.md#unit-m-17). При сборке использовать [РВ-106](TE_NEXT_REVISION.md#rv-106) со ссылкой на [N-29 / РВ-104](TE_NEXT_REVISION.md#rv-104) и [РВ-107](TE_NEXT_REVISION.md#rv-107) со ссылкой на M-16 / РВ-106. Сохранены исследовательские статусы [M-07·4](https://github.com/GVP04/TE/blob/a57882ecaa1f911f92907448c596399207baf6f1/TE_3.5.0_C.md#rv-086) и [K-D07·4](https://github.com/GVP04/TE/blob/a57882ecaa1f911f92907448c596399207baf6f1/TE_3.5.0_C.md#rv-085).
+
+**Точка продолжения.** Действующая редакция — [ТЕ 3.5.0 C](../TE_3.5.0_C.md). Решения для следующей редакции собраны выше [записи о выпуске](TE_NEXT_REVISION.md#release-3-5-0-c). Далее в § 2.7 рассмотреть [«Количественные требования» (M-18_R·4)](https://github.com/GVP04/TE/blob/a57882ecaa1f911f92907448c596399207baf6f1/TE_3.5.0_C.md#unit-m-18), [РВ-108](https://github.com/GVP04/TE/blob/a57882ecaa1f911f92907448c596399207baf6f1/TE_3.5.0_C.md#rv-108). Учитывать [историю решения Q-14](TE_NEXT_REVISION.md#decision-resolved-questions) и [принятый статус K-D25·4](TE_NEXT_REVISION.md#unit-k-d25). Статус [условия модели M-15_R·4](https://github.com/GVP04/TE/blob/a57882ecaa1f911f92907448c596399207baf6f1/TE_3.5.0_C.md#unit-m-15) этим решением не изменён.
+
 <a id="handoff-system-distinctions-canon-2026-12-30"></a>
 ### 30.12.2026. Системные различения в § 2.7
 
