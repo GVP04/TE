@@ -43,6 +43,13 @@
 
 ## Текущая точка продолжения
 
+<a id="handoff-verdict-canon-2026-12-30"></a>
+### 30.12.2026. Вердикт и локальность вердиктов
+
+[Решение Автора для следующей редакции ТЕ](TE_NEXT_REVISION.md#decision-verdict-canon-2026-12-30). Канонизированы [M-06·4](TE_NEXT_REVISION.md#unit-m-06) и [K-D05·4](TE_NEXT_REVISION.md#unit-k-d05) без изменения формулировок. Ссылка из M-06·4 на K-D05·4 навигационная. [Q-10](https://github.com/GVP04/TE/blob/9fb7dff0ee7a65e5d40b8b18a0b3d3c04ce551ce/TE_3.5.0_C.md#sec-5-1) остаётся открытым.
+
+**Точка продолжения по п. 11.** Действующая редакция — [ТЕ 3.5.0 C](../TE_3.5.0_C.md). [Предыдущее решение о результате](#handoff-result-canon-2026-12-30). [РВ-089](https://github.com/GVP04/TE/blob/9fb7dff0ee7a65e5d40b8b18a0b3d3c04ce551ce/TE_3.5.0_C.md#rv-089)–[РВ-092](https://github.com/GVP04/TE/blob/9fb7dff0ee7a65e5d40b8b18a0b3d3c04ce551ce/TE_3.5.0_C.md#rv-092) имеют канонический статус в действующей редакции. По [РВ-093–РВ-095](TE_NEXT_REVISION.md#decision-five-canon-2026-12-30) решения приняты для следующей редакции. Далее рассмотреть [K-D26_R·4 «Значение с признаком равенства»](https://github.com/GVP04/TE/blob/9fb7dff0ee7a65e5d40b8b18a0b3d3c04ce551ce/TE_3.5.0_C.md#unit-k-d26), [РВ-096](https://github.com/GVP04/TE/blob/9fb7dff0ee7a65e5d40b8b18a0b3d3c04ce551ce/TE_3.5.0_C.md#rv-096). Статус пока исследовательский. Учитывать [K-D27·4](TE_NEXT_REVISION.md#unit-k-d27), [K-D07·4](TE_NEXT_REVISION.md#unit-k-d07) и связь с [N-27·4 «Диапазон»](https://github.com/GVP04/TE/blob/9fb7dff0ee7a65e5d40b8b18a0b3d3c04ce551ce/TE_3.5.0_C.md#rv-097).
+
 <a id="handoff-result-canon-2026-12-30"></a>
 ### 30.12.2026. Результат
 
