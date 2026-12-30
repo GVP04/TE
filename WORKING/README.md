@@ -43,6 +43,11 @@
 
 ## Текущая точка продолжения
 
+<a id="handoff-instance-isolate-2026-12-30"></a>
+### 30.12.2026. Концепт-экземпляр и классификация в Изоляте
+
+[Решение Автора для следующей редакции ТЕ](TE_NEXT_REVISION.md#decision-instance-isolate-2026-12-30). Каноническое имя [«Концепт-экземпляр» (N-46·4)](TE_NEXT_REVISION.md#unit-n-46) заменяет [N-25·4](TE_NEXT_REVISION.md#unit-n-25). [Классификация в § 2.7](TE_NEXT_REVISION.md#classification-isolate) относится к Изоляту ([N-29_R·4](https://github.com/GVP04/TE/blob/4453b9f76c843d2d6ce9fa12f160802605e593bc/TE_3.5.0_C.md#unit-n-29)). [РВ-101](TE_NEXT_REVISION.md#rv-101) следует непосредственно за [РВ-104](https://github.com/GVP04/TE/blob/4453b9f76c843d2d6ce9fa12f160802605e593bc/TE_3.5.0_C.md#rv-104). В [РВ-119](TE_NEXT_REVISION.md#rv-119) и [M-23·4](https://github.com/GVP04/TE/blob/4453b9f76c843d2d6ce9fa12f160802605e593bc/TE_3.5.0_C.md#unit-m-23) обновляется ссылка на имя. [Вопрос о дне «Абстракций»](https://github.com/GVP04/TE/blob/4453b9f76c843d2d6ce9fa12f160802605e593bc/TE_3.5.0_C.md#draft-bottom) остаётся открытым.
+
 <a id="handoff-k-a11-bottom-2026-12-30"></a>
 ### 30.12.2026. Дно «Проекций»
 
