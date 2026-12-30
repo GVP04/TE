@@ -43,6 +43,13 @@
 
 ## Текущая точка продолжения
 
+<a id="handoff-operation-definiteness-canon-2026-12-30"></a>
+### 30.12.2026. Определённость операции
+
+[Решение Автора для следующей редакции ТЕ](TE_NEXT_REVISION.md#decision-operation-definiteness-canon-2026-12-30). Канонизирована [K-A1·4](TE_NEXT_REVISION.md#unit-k-a1) вместе с полным примечанием. Сохранено «если». Усиление условия до равносильности отозвано. В [РВ-082](TE_NEXT_REVISION.md#rv-082) сохранён способ введения «Постулат».
+
+**Точка продолжения по п. 11.** Действующая редакция — [ТЕ 3.5.0 C](../TE_3.5.0_C.md). [Предыдущее решение об операции](#handoff-operation-canon-2026-12-30). Далее отдельно рассмотреть [K-A2·4 «Операционный критерий дополнительного измерения»](https://github.com/GVP04/TE/blob/9d14172722a43fb8f81a05a11bb7151c62255fbb/TE_3.5.0_C.md#unit-k-a2), [РВ-083](https://github.com/GVP04/TE/blob/9d14172722a43fb8f81a05a11bb7151c62255fbb/TE_3.5.0_C.md#rv-083). Учесть [§ 4.2](https://github.com/GVP04/TE/blob/9d14172722a43fb8f81a05a11bb7151c62255fbb/TE_3.5.0_C.md#sec-4-2), [N-05·1](https://github.com/GVP04/TE/blob/9d14172722a43fb8f81a05a11bb7151c62255fbb/TE_3.5.0_C.md#unit-n-05), [M-13·4](TE_NEXT_REVISION.md#unit-m-13) и [M-17·4](TE_NEXT_REVISION.md#unit-m-17). Статусы K-A2·4 и [M-09·4](https://github.com/GVP04/TE/blob/9d14172722a43fb8f81a05a11bb7151c62255fbb/TE_3.5.0_C.md#rv-084) пока исследовательские.
+
 <a id="handoff-operation-canon-2026-12-30"></a>
 ### 30.12.2026. Операция
 
