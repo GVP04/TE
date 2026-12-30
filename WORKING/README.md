@@ -43,6 +43,11 @@
 
 ## Текущая точка продолжения
 
+<a id="handoff-process-block-canon-2026-12-30"></a>
+### 30.12.2026. Канонический статус подраздела «Процессы»
+
+[Решение Автора для следующей редакции ТЕ](TE_NEXT_REVISION.md#decision-process-block-canon-2026-12-30). В порядке вывода канонизированы [N-40·4](TE_NEXT_REVISION.md#unit-n-40), [M-19·4](TE_NEXT_REVISION.md#unit-m-19), [N-41·4](TE_NEXT_REVISION.md#unit-n-41), [N-42·4](TE_NEXT_REVISION.md#unit-n-42), [N-43·4](TE_NEXT_REVISION.md#unit-n-43) и [K-S04·4](TE_NEXT_REVISION.md#unit-k-s04). Сохранены формулировки, места и 16 связей с основаниями. При сборке использовать [обновлённую запись РВ-111](TE_NEXT_REVISION.md#rv-111-process-canon) для M-19·4. [Вопрос об инкапсуляции состава акта для других актов](TE_NEXT_REVISION.md#decision-k-s04-act-composition) остаётся открытым.
+
 <a id="handoff-process-canon-2026-12-30"></a>
 ### 30.12.2026. Канонический статус имени «Процесс»
 
