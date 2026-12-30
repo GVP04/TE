@@ -4,6 +4,50 @@
 
 **Источник фиксаций:** [рабочий контекст до разграничения документов](https://github.com/GVP04/TE/blob/72e9385b71c2c4c4a2e54654fb0bd94b704a09ee/WORKING/README.md). Текущий порядок работы — [README.md](README.md).
 
+<a id="decision-isolate-canon-2026-12-30"></a>
+## Абстракции. Канонический статус имени «Изолят» — 30.12.2026
+
+**Решение Автора для следующей редакции ТЕ.** Присвоить имени [«Изолят» (N-29·4)](#unit-n-29) канонический статус. По [S-08](https://github.com/GVP04/TE/blob/3b4cfa2c64e2c8f11b7adec8d653391716014b9a/TE_3.5.0_C.md#unit-s-08) снять суффикс `_R` с сохранением номера. В [§ 0.4](https://github.com/GVP04/TE/blob/3b4cfa2c64e2c8f11b7adec8d653391716014b9a/TE_3.5.0_C.md#sec-0-4) сохранить место и текст имени, дополнить его ссылками на элементарность и измерение.
+
+### § 0.4. Реестр имён ТЕ
+
+**Было. [N-29_R·4. Изолят](https://github.com/GVP04/TE/blob/3b4cfa2c64e2c8f11b7adec8d653391716014b9a/TE_3.5.0_C.md#unit-n-29)**
+
+> концепт-возможность ([K-D30·4](https://github.com/GVP04/TE/blob/3b4cfa2c64e2c8f11b7adec8d653391716014b9a/TE_3.5.0_C.md#unit-k-d30)) с неизменной совокупностью принятых элементарными концептов и исходных измерений.
+
+**Стало**
+
+| Идентификатор | Имя | Формулировка |
+|---|---|---|
+| N-29 | <a id="unit-n-29"></a>Изолят | концепт-возможность ([K-D30·4](https://github.com/GVP04/TE/blob/3b4cfa2c64e2c8f11b7adec8d653391716014b9a/TE_3.5.0_C.md#unit-k-d30)) с неизменной совокупностью принятых элементарными ([N-01_RC·4](https://github.com/GVP04/TE/blob/3b4cfa2c64e2c8f11b7adec8d653391716014b9a/TE_3.5.0_C.md#unit-n-01)) концептов и исходных измерений ([D3·1](https://github.com/GVP04/TE/blob/3b4cfa2c64e2c8f11b7adec8d653391716014b9a/TE_3.5.0_C.md#unit-d3)). |
+
+**Обоснование по [S-07](https://github.com/GVP04/TE/blob/3b4cfa2c64e2c8f11b7adec8d653391716014b9a/TE_3.5.0_C.md#unit-s-07).** Имя выделяет концепт-возможность по неизменности совокупности принятых элементарными концептов и исходных измерений. Элементарность принимается в пределах рассматриваемой модели. [Пояснение к имени](https://github.com/GVP04/TE/blob/3b4cfa2c64e2c8f11b7adec8d653391716014b9a/TE_3.5.0_C.md#unit-m-15) допускает построение дополнительных ортогональных измерений на собственных основаниях модели при сохранении совокупности исходных измерений. Все три непосредственных основания предшествуют [РВ-104](#rv-104) согласно [И-4](#decision-name-precedence-i4).
+
+### Реестр порядка вывода
+
+В [РВ-104](https://github.com/GVP04/TE/blob/3b4cfa2c64e2c8f11b7adec8d653391716014b9a/TE_3.5.0_C.md#rv-104) сохранить место, способ введения и непосредственные основания. Статус изменить с исследовательского на канонический.
+
+| Идентификатор записи | Смысловой идентификатор | Наименование | Способ введения | Непосредственные основания | Дата вывода |
+|---|---|---|---|---|---|
+| <a id="rv-104"></a>РВ-104 | [N-29](#unit-n-29) | Изолят<br>**К** | Именуемое содержание | [K-D30 / РВ-072](https://github.com/GVP04/TE/blob/3b4cfa2c64e2c8f11b7adec8d653391716014b9a/TE_3.5.0_C.md#rv-072)<br>[N-01_RC / РВ-077](https://github.com/GVP04/TE/blob/3b4cfa2c64e2c8f11b7adec8d653391716014b9a/TE_3.5.0_C.md#rv-077)<br>[D3 / РВ-003](https://github.com/GVP04/TE/blob/3b4cfa2c64e2c8f11b7adec8d653391716014b9a/TE_3.5.0_C.md#rv-003) | — |
+
+В семи записях заменить ссылку на основание «N-29_R / РВ-104» ссылкой [N-29 / РВ-104](#rv-104). Статусы зависимых положений сохраняются.
+
+| Записи | Положения | Статус |
+|---|---|---|
+| [РВ-101](#rv-101), [РВ-119](#rv-119) | [N-46·4](#unit-n-46), [M-23·4](https://github.com/GVP04/TE/blob/3b4cfa2c64e2c8f11b7adec8d653391716014b9a/TE_3.5.0_C.md#unit-m-23) | Канон |
+| [РВ-105](https://github.com/GVP04/TE/blob/3b4cfa2c64e2c8f11b7adec8d653391716014b9a/TE_3.5.0_C.md#rv-105), [РВ-106](https://github.com/GVP04/TE/blob/3b4cfa2c64e2c8f11b7adec8d653391716014b9a/TE_3.5.0_C.md#rv-106), [РВ-116](https://github.com/GVP04/TE/blob/3b4cfa2c64e2c8f11b7adec8d653391716014b9a/TE_3.5.0_C.md#rv-116), [РВ-117](https://github.com/GVP04/TE/blob/3b4cfa2c64e2c8f11b7adec8d653391716014b9a/TE_3.5.0_C.md#rv-117), [РВ-118](https://github.com/GVP04/TE/blob/3b4cfa2c64e2c8f11b7adec8d653391716014b9a/TE_3.5.0_C.md#rv-118) | [M-15_R·4](https://github.com/GVP04/TE/blob/3b4cfa2c64e2c8f11b7adec8d653391716014b9a/TE_3.5.0_C.md#unit-m-15), [M-16_R·4](https://github.com/GVP04/TE/blob/3b4cfa2c64e2c8f11b7adec8d653391716014b9a/TE_3.5.0_C.md#unit-m-16), [M-20_R·4](https://github.com/GVP04/TE/blob/3b4cfa2c64e2c8f11b7adec8d653391716014b9a/TE_3.5.0_C.md#unit-m-20), [M-21_R·4](https://github.com/GVP04/TE/blob/3b4cfa2c64e2c8f11b7adec8d653391716014b9a/TE_3.5.0_C.md#unit-m-21), [M-22_R·4](https://github.com/GVP04/TE/blob/3b4cfa2c64e2c8f11b7adec8d653391716014b9a/TE_3.5.0_C.md#unit-m-22) | Исследовательский |
+
+При сборке редакции обновить ссылки на [N-29·4](#unit-n-29) во всём актуальном тексте, включая [«Концепт-экземпляр» (N-46·4)](#unit-n-46), [§ 2.7](#classification-isolate), пояснение к имени, [«Итоги»](https://github.com/GVP04/TE/blob/3b4cfa2c64e2c8f11b7adec8d653391716014b9a/TE_3.5.0_C.md#semantic-summary) и [Q-21_R·4](https://github.com/GVP04/TE/blob/3b4cfa2c64e2c8f11b7adec8d653391716014b9a/TE_3.5.0_C.md#unit-q-21-r). В перечне канонических имён «Абстракций» указать «Изолят».
+
+**Граница решения.** [Вопрос о распространении требования неизменности на процессы и Функции](#decision-isolate-description) остаётся открытым.
+
+### Запись для [§ 0.3 «Реестр отклонений»](https://github.com/GVP04/TE/blob/3b4cfa2c64e2c8f11b7adec8d653391716014b9a/TE_3.5.0_C.md#sec-0-3) следующей редакции по [S-12](https://github.com/GVP04/TE/blob/3b4cfa2c64e2c8f11b7adec8d653391716014b9a/TE_3.5.0_C.md#unit-s-12)
+
+| Предмет | Изменение | Статус и основание |
+|---|---|---|
+| Абстракции. § 0.4. Реестр порядка вывода | [«Изолят» (N-29_R·4)](https://github.com/GVP04/TE/blob/3b4cfa2c64e2c8f11b7adec8d653391716014b9a/TE_3.5.0_C.md#unit-n-29) получил канонический статус [N-29·4](#unit-n-29). Добавлены ссылки на [N-01_RC·4](https://github.com/GVP04/TE/blob/3b4cfa2c64e2c8f11b7adec8d653391716014b9a/TE_3.5.0_C.md#unit-n-01) и [D3·1](https://github.com/GVP04/TE/blob/3b4cfa2c64e2c8f11b7adec8d653391716014b9a/TE_3.5.0_C.md#unit-d3). Место и основания [РВ-104](#rv-104) сохранены. | Канон. [Решение Автора от 30.12.2026](#decision-isolate-canon-2026-12-30). |
+
 <a id="decision-instance-bottom-2026-12-30"></a>
 ## Абстракции. Решение о месте имени «Концепт-экземпляр» — 30.12.2026
 

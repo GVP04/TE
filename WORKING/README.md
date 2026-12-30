@@ -43,6 +43,11 @@
 
 ## Текущая точка продолжения
 
+<a id="handoff-isolate-canon-2026-12-30"></a>
+### 30.12.2026. Канонический статус имени «Изолят»
+
+[Решение Автора для следующей редакции ТЕ](TE_NEXT_REVISION.md#decision-isolate-canon-2026-12-30). В § 0.4 принято имя [«Изолят» (N-29·4)](TE_NEXT_REVISION.md#unit-n-29) со ссылками на [N-01_RC·4](https://github.com/GVP04/TE/blob/3b4cfa2c64e2c8f11b7adec8d653391716014b9a/TE_3.5.0_C.md#unit-n-01) и [D3·1](https://github.com/GVP04/TE/blob/3b4cfa2c64e2c8f11b7adec8d653391716014b9a/TE_3.5.0_C.md#unit-d3). Место и основания [РВ-104](TE_NEXT_REVISION.md#rv-104) сохранены. При сборке обновить ссылки в РВ-101, РВ-105, РВ-106, РВ-116–РВ-119 и в тексте. Статусы зависимых положений сохраняются. [Вопрос о неизменности процессов и Функций](TE_NEXT_REVISION.md#decision-isolate-description) остаётся открытым.
+
 <a id="handoff-instance-bottom-2026-12-30"></a>
 ### 30.12.2026. Дно «Абстракций» и имя «Концепт-экземпляр»
 
