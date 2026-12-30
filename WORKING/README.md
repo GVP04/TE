@@ -43,6 +43,13 @@
 
 ## Текущая точка продолжения
 
+<a id="handoff-result-canon-2026-12-30"></a>
+### 30.12.2026. Результат
+
+[Решение Автора для следующей редакции ТЕ](TE_NEXT_REVISION.md#decision-result-canon-2026-12-30). Канонизировано [M-09·4](TE_NEXT_REVISION.md#unit-m-09) без изменения формулировки. Сохранены пять непосредственных оснований [РВ-084](TE_NEXT_REVISION.md#rv-084).
+
+**Точка продолжения по п. 11.** Действующая редакция — [ТЕ 3.5.0 C](../TE_3.5.0_C.md). [Предыдущее решение о K-A2·4](#handoff-operational-criterion-canon-2026-12-30). По [РВ-085 и РВ-086](TE_NEXT_REVISION.md#decision-comparison-setting-canon-2026-12-30) решения уже приняты. Далее рассмотреть [M-06·4 «Вердикт»](https://github.com/GVP04/TE/blob/8782bbba223f5aad3fa71dd0acdf0636e480f4e6/TE_3.5.0_C.md#rv-087) и [K-D05·4 «Локальность вердиктов»](https://github.com/GVP04/TE/blob/8782bbba223f5aad3fa71dd0acdf0636e480f4e6/TE_3.5.0_C.md#rv-088) в порядке вывода. Оба положения пока исследовательские. Учесть [решение о формулировке M-06·4](TE_NEXT_REVISION.md#decision-m06-m07-comparison), [S-25.5](https://github.com/GVP04/TE/blob/8782bbba223f5aad3fa71dd0acdf0636e480f4e6/TE_3.5.0_C.md#unit-s-25-5) и открытый вопрос [Q-10](https://github.com/GVP04/TE/blob/8782bbba223f5aad3fa71dd0acdf0636e480f4e6/TE_3.5.0_C.md#sec-5-1).
+
 <a id="handoff-operational-criterion-canon-2026-12-30"></a>
 ### 30.12.2026. Операционный критерий дополнительного измерения
 
