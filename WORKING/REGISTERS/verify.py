@@ -1,4 +1,4 @@
-"""Независимая сверка JSON с Реестром порядка вывода ТЕ 3.5.0 C."""
+"""Независимая сверка JSON с Реестрами порядка вывода ТЕ 3.5.0 и 3.6.0."""
 
 import argparse
 import hashlib
@@ -97,6 +97,10 @@ def verify_sections(lines, data):
     for section in data["bottom_registers"].values():
         check(section)
     for name in ("bottom_draft", "level_index", "application_register", "sources"):
+        if name == "bottom_draft" and data["source"]["edition"] == "3.6.0":
+            require(data[name] is None and '<a id="draft-bottom"></a>' not in lines,
+                    "Черновик о включении имени в дно исключён")
+            continue
         check(data[name])
     for item in [data["question_impact"]] + [q["detail"] for q in data["questions"] if "detail" in q]:
         compare(item["line"], item["markdown"])
@@ -110,8 +114,21 @@ def verify_register(source, data):
     body = [(i + 1, lines[i]) for i in range(start, end)
             if lines[i].startswith("|") and not lines[i].startswith(("|---", "| Идентификатор "))]
     records, aliases = data["records"], data["aliases"]
-    require(len(records) == 125 and len(aliases) == 4 and len(body) == 129,
-            "Ожидаются 125 записей и 4 привязки имён")
+    edition = data["source"]["edition"]
+    count = {"3.5.0": 125, "3.6.0": 128}[edition]
+    require(lines[2].strip() == f"**Редакция:** {edition}.", "Редакция JSON не совпадает с Markdown")
+    require(len(records) == count and len(aliases) == 4 and len(body) == count + 4,
+            f"Ожидаются {count} записей и 4 привязки имён")
+    if edition == "3.6.0":
+        require(all(r["status"] == "К" for r in records)
+                and sum(len(r["bases"]) for r in records) == 351, "Статусы или основания ТЕ 3.6.0")
+        order = list(range(1, 126))
+        order.remove(101)
+        order.insert(order.index(105), 101)
+        order.remove(76)
+        order[67:67] = [126, 127, 128, 129]
+        require([r["id"] for r in records] == [f"РВ-{n:03}" for n in order],
+                "Нарушена последовательность записей ТЕ 3.6.0")
     anchors = Counter(re.findall(r'<a id="([^"]+)"></a>', source))
     locations = {key: n for n, line in enumerate(lines, 1)
                  for key in re.findall(r'<a id="([^"]+)"></a>', line)}
@@ -121,7 +138,7 @@ def verify_register(source, data):
         require(fragment in locations, f"Неразрешённая ссылка #{fragment}")
     units = {r["unit"]: r["id"] for r in records}
     units.update({r["id"]: r["record"] for r in aliases})
-    require(len(units) == 129, "Повтор смыслового идентификатора")
+    require(len(units) == count + 4, "Повтор смыслового идентификатора")
     targets = {r["id"]: r["anchor"] for r in records}
     earlier = set()
     levels = {lines.index(f'<a id="derivation-{n}"></a>', start, end) + 1: n for n in range(1, 5)}

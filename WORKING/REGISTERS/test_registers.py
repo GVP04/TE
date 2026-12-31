@@ -1,4 +1,4 @@
-"""Проверки на закреплённой редакции ТЕ 3.5.0 C. Изменяем только копии в памяти."""
+"""Проверки на закреплённой редакции ТЕ 3.5.0 C и 3.6.0 C. Изменяем только копии в памяти."""
 
 import contextlib
 import copy
@@ -124,6 +124,49 @@ class Registers(unittest.TestCase):
                            str(self.path), "--output", str(dest)]
                 self.assertNotEqual(subprocess.run(command, capture_output=True).returncode, 0)
                 self.assertEqual(dest.read_bytes(), b"untouched")
+
+
+
+class Edition360(unittest.TestCase):
+    def test_release(self):
+        root = generate.HERE.parents[1]
+        path = root / "TE_3.6.0_C.md"
+        source = path.read_text(encoding="utf-8")
+        data = generate.build(path.name, source)
+        snapshot = generate.HERE / "TE_3.6.0_C_REGISTERS.json"
+        self.assertEqual(generate.serialize(data), snapshot.read_bytes())
+        with contextlib.redirect_stdout(io.StringIO()):
+            verify.verify_register(source, data)
+        self.assertEqual(len(data["records"]), 128)
+        self.assertEqual(sum(len(r["bases"]) for r in data["records"]), 351)
+        self.assertTrue(all(r["status"] == "К" for r in data["records"]))
+        self.assertIsNone(data["bottom_draft"])
+        self.assertEqual(len(data["questions"]), 10)
+        self.assertEqual(len(data["bottom_registers"]["projections"]["rows"]), 1)
+        self.assertNotIn("rv-076", data["anchors"])
+        self.assertEqual(data["bottom_registers"]["projections"]["rows"][0]["units"],
+                         "[K-A11](#unit-k-a11)")
+        units = {r["unit"]: r for r in data["records"]}
+        self.assertEqual(units["K-A11"]["method"], "Постулат")
+        self.assertEqual(units["N-46"]["id"], "РВ-101")
+        self.assertEqual(units["N-47"]["id"], "РВ-078")
+        self.assertIn(["K-M3", "РВ-022"], units["K-M10"]["bases"])
+        self.assertNotIn("N-12_R", units)
+        self.assertNotIn("K-C01", units)
+        for text in (source.replace("351 пару", "350 пар", 1),
+                     source.replace("[N-47 / РВ-078]", "[N-09_RC / РВ-078]", 1)):
+            self.assertNotEqual(source, text)
+            with self.assertRaises((ValueError, KeyError)):
+                generate.build(path.name, text)
+
+    def test_canonical_text(self):
+        root = generate.HERE.parents[1]
+        def content(filename):
+            lines = (root / filename).read_text(encoding="utf-8").splitlines()
+            start = lines.index('<a id="sec-0-3"></a>')
+            end = lines.index('<a id="sec-0-4"></a>')
+            return lines[:4] + lines[5:start] + lines[end:]
+        self.assertEqual(content("TE_3.6.0_C.md"), content("TE_3.6.0_CF.md"))
 
 
 if __name__ == "__main__":

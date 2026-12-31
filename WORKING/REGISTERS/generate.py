@@ -212,7 +212,7 @@ def question_impact(lines, anchors):
 
 
 def build(filename, source):
-    edition, presentation = parse(r"TE_(\d+\.\d+\.\d+)_([CP])\.md", filename, 1)
+    edition, presentation = parse(r"TE_(\d+\.\d+\.\d+)_(CF|C|P)\.md", filename, 1)
     lines = source.splitlines()
     require(lines[2].strip() == f"**Редакция:** {edition}."
             and lines[4].startswith(f"**Представление:** {presentation} "), "Проверьте редакцию и имя файла")
@@ -222,6 +222,8 @@ def build(filename, source):
                for n, (s, c, t) in tables(lines, anchors["sec-0-3"], anchors["sec-0-4"], CHANGE)]
     for row in changes:
         counts = re.search(r"Приняты (\d+) записей, (\d+) пар непосредственных оснований", row["change"])
+        if not counts:
+            counts = re.search(r"Реестр содержит (\d+) записей, (\d+) пар(?:у|ы)? непосредственных оснований", row["change"])
         if counts:
             require((len(records), sum(len(r["bases"]) for r in records)) == tuple(map(int, counts.groups())),
                     "Число записей или оснований расходится с § 0.3")
@@ -230,12 +232,12 @@ def build(filename, source):
                 records=records, aliases=aliases, names=names(lines, anchors, records, aliases, changes),
                 questions=questions(lines, anchors), question_impact=question_impact(lines, anchors),
                 deviations=changes, anchors=anchors,
-                **extract_sections(lines))
+                **extract_sections(lines, edition))
 
 
 def current(root):
     pointer = (root / "TE_CURRENT.md").read_text(encoding="utf-8")
-    files = re.findall(r"\*\*Единственный действующий текст\*\* — \[(TE_[0-9.]+_[CP]\.md)\]\(\1\)", pointer)
+    files = re.findall(r"\*\*(?:Единственный действующий текст|Чистое представление канона)\*\* — \[(TE_[0-9.]+_[CP]\.md)\]\(\1\)", pointer)
     require(len(files) == 1, "Не определён единственный действующий текст в TE_CURRENT.md")
     return root / files[0]
 

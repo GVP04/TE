@@ -37,7 +37,7 @@ def _rows(lines, indexes, schema):
     return rows
 
 
-def extract_sections(lines: list[str]) -> dict:
+def extract_sections(lines: list[str], edition: str = "3.5.0") -> dict:
     """Номера строк считаются от единицы. Статусы из соседних разделов не переносятся."""
     def anchor(name):
         tag = f'<a id="{name}"></a>'
@@ -72,7 +72,8 @@ def extract_sections(lines: list[str]) -> dict:
     registers = {
         "foundation": section("bottom-foundation", "foundation-summary", _BASES),
         "beginning": section("bottom-beginning", "beginning-summary", _BASES),
-        "projections": section("bottom-projections", "projections-summary"),
+        "projections": section("bottom-projections", "projections-summary",
+                               _BASES if edition == "3.6.0" else None),
         "abstractions": section("sec-iv", "sec-4-1",
                                 children=("sec-4-2", "sec-4-3", "abstractions-processes")),
         "applications": section("bottom-applications", "semantic-summary"),
@@ -82,7 +83,7 @@ def extract_sections(lines: list[str]) -> dict:
         raise ValueError("Изменён состав реестров дна")
     return {
         "bottom_registers": registers,
-        "bottom_draft": section("draft-bottom", "draft-terms"),
+        "bottom_draft": None if edition == "3.6.0" else section("draft-bottom", "draft-terms"),
         "level_index": section("sec-3-1", "sec-3-2", _LEVELS),
         "application_register": section("application-registry", "adapter-folding-4plus", _DIRECTIONS),
         "sources": section("sec-0-6", "sec-iii", _SOURCES),
